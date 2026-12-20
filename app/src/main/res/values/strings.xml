@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Adly</string>
+    <string name="today">Сегодня</string>
+    <string name="start">Попробовать задание</string>
+    <string name="submit">Проверить</string>
+    <string name="again">Попробовать ещё раз</string>
+    <string name="correct">Верно!</string>
+    <string name="your_answer">Твой ответ</string>
+    <string name="incorrect">Пока неверно</string>
+    <string name="solution">Правильный ответ — %1$s</string>
+    <string name="back">Назад</string>
+    <string name="eagle">Орёл приветствует тебя</string>
+    <string name="blank">пропуск</string>
+    <string name="error_course">Не удалось прочитать курс. Проверьте данные (%1$s).</string>
+    <string name="error_progress">Не удалось открыть или сохранить прогресс. Попробуйте снова.</string>
+    <string name="retry">Повторить</string>
+</resources>

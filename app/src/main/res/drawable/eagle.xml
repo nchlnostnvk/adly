@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="159dp" android:height="138dp"
+    android:viewportWidth="212" android:viewportHeight="184">
+    <path android:fillColor="#FFE8BE"
+        android:pathData="M30,94a76,76 0,1 0,152 0a76,76 0,1 0,-152 0"/>
+    <path android:fillColor="#F4B238"
+        android:pathData="M27,45Q28,35 36,34Q28,33 27,23Q26,33 18,34Q26,35 27,45M183,132Q184,123 192,122Q184,121 183,112Q182,121 174,122Q182,123 183,132M152,24l3,-8l3,8l8,3l-8,3l-3,8l-3,-8l-8,-3z"/>
+    <path android:fillColor="#E4D6BF" android:pathData="M42,163a62,6 0,1 0,124 0a62,6 0,1 0,-124 0"/>
+    <!-- Raised wing and tail -->
+    <path android:fillColor="#191B23"
+        android:pathData="M120,91Q153,84 166,54C170,43 180,46 178,59L174,72Q188,52 193,59Q198,66 184,84Q201,74 201,83Q198,102 171,115Q147,125 128,115ZM76,123Q51,145 31,144Q30,153 54,153L45,159Q74,164 93,147Z"/>
+    <path android:fillColor="#3B3C49"
+        android:pathData="M145,97Q166,91 177,81Q171,98 147,105ZM149,108L183,96Q168,111 149,113Z"/>
+    <!-- Scarlet legs and curled talons -->
+    <path android:strokeColor="#C92336" android:strokeWidth="10" android:strokeLineCap="round"
+        android:pathData="M87,141L86,156M122,140L123,156"/>
+    <path android:fillColor="#D52236"
+        android:pathData="M70,162Q70,149 88,150Q107,150 105,165Q99,159 94,160L94,167Q88,161 83,161L80,166L78,160ZM109,162Q108,149 125,150Q144,150 143,165Q138,159 132,160L132,167Q126,161 122,161L119,166L116,160Z"/>
+    <!-- Body, head and swept feathers -->
+    <path android:fillColor="#15171E"
+        android:pathData="M62,85C41,58 60,29 83,25L73,16Q92,12 101,22Q105,15 121,17L116,24C144,27 158,51 148,80C141,95 157,116 143,137C127,160 77,157 62,138Q43,119 62,85Z"/>
+    <path android:fillColor="#2C2F3B"
+        android:pathData="M85,103Q114,86 136,103Q155,134 124,145Q91,155 79,131ZM58,66Q55,34 85,30L99,32Q68,36 58,66Z"/>
+    <path android:fillColor="#444652" android:pathData="M103,111l9,5l9,-5l-9,11ZM120,124l7,3l7,-3l-7,8Z"/>
+    <path android:fillColor="#191B23"
+        android:pathData="M72,84Q36,86 34,126Q34,134 47,124Q42,147 59,134Q63,151 78,131Q92,102 72,84Z"/>
+    <path android:fillColor="#393C48" android:pathData="M41,117Q45,94 68,91Q51,98 41,117M53,130Q54,112 72,108Z"/>
+    <!-- Eyes -->
+    <path android:fillColor="#FFFCF5"
+        android:pathData="M76,63a18,22 0,1 0,36 0a18,22 0,1 0,-36 0M115,60a15,20 0,1 0,30 0a15,20 0,1 0,-30 0"/>
+    <path android:fillColor="#13151B"
+        android:pathData="M89,64a10,14 0,1 0,20 0a10,14 0,1 0,-20 0M122,62a9,13 0,1 0,18 0a9,13 0,1 0,-18 0"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M92,58a4,4 0,1 0,8 0a4,4 0,1 0,-8 0M125,56a4,4 0,1 0,8 0a4,4 0,1 0,-8 0"/>
+    <!-- Hooked beak and tongue -->
+    <path android:fillColor="#BE192D" android:pathData="M96,78Q98,100 116,99Q127,96 131,80Z"/>
+    <path android:fillColor="#6C1422" android:pathData="M99,79Q105,97 118,94Q125,92 129,80Z"/>
+    <path android:fillColor="#FF3749" android:pathData="M104,89Q112,81 124,90Q116,100 104,89Z"/>
+    <path android:fillColor="#E92639" android:pathData="M95,78Q105,64 122,68Q139,70 130,89Q127,79 117,81Q104,84 95,78Z"/>
+    <path android:fillColor="#FF685A" android:pathData="M103,76Q118,65 128,75Q120,72 103,76Z"/>
+</vector>
