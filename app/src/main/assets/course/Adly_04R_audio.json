@@ -1,0 +1,133 @@
+{
+  "version": "04R.1",
+  "daily_version": "04.1",
+  "rules": [
+    {
+      "rule_id": "ich",
+      "words": [
+        {
+          "text_de": "ich",
+          "path": "audio/grammar/ich.wav"
+        }
+      ],
+      "examples": [
+        {
+          "text_de": "Ich bin Lea.",
+          "path": "audio/grammar/ich_bin_lea.wav"
+        },
+        {
+          "text_de": "Ich heiße Ben.",
+          "path": "audio/grammar/ich_heisse_ben.wav"
+        }
+      ]
+    },
+    {
+      "rule_id": "ie_ei",
+      "words": [
+        {
+          "text_de": "wie",
+          "path": "audio/A0.02.03_2.wav"
+        },
+        {
+          "text_de": "Sie",
+          "path": "audio/A0.02.03_0.wav"
+        },
+        {
+          "text_de": "mein",
+          "path": "audio/A0.02.03_1.wav"
+        },
+        {
+          "text_de": "klein",
+          "path": "audio/A0.02.03_3.wav"
+        }
+      ],
+      "examples": [
+        {
+          "text_de": "Wie bitte?",
+          "path": "audio/words/pardon.wav"
+        },
+        {
+          "text_de": "Mein Name ist Klein.",
+          "path": "audio/grammar/mein_name_ist_klein.wav"
+        }
+      ]
+    },
+    {
+      "rule_id": "numbers_sound",
+      "words": [
+        {
+          "text_de": "vier",
+          "path": "audio/A0.03.03_0.wav"
+        },
+        {
+          "text_de": "fünf",
+          "path": "audio/A0.03.03_1.wav"
+        },
+        {
+          "text_de": "zehn",
+          "path": "audio/A0.03.03_3.wav"
+        }
+      ],
+      "examples": [
+        {
+          "text_de": "vier und fünf",
+          "path": "audio/grammar/vier_und_fuenf.wav"
+        },
+        {
+          "text_de": "zehn",
+          "path": "audio/A0.03.03_3.wav"
+        }
+      ]
+    },
+    {
+      "rule_id": "length",
+      "words": [
+        {
+          "text_de": "Tee",
+          "path": "audio/A0.04.03_0.wav"
+        },
+        {
+          "text_de": "bitte",
+          "path": "audio/A0.04.03_2.wav"
+        }
+      ],
+      "examples": [
+        {
+          "text_de": "Tee, bitte.",
+          "path": "audio/grammar/tee_bitte.wav"
+        },
+        {
+          "text_de": "Bitte langsam.",
+          "path": "audio/words/slowly.wav"
+        }
+      ]
+    },
+    {
+      "rule_id": "w",
+      "words": [
+        {
+          "text_de": "Wien",
+          "path": "audio/A1.01.03_0.wav"
+        },
+        {
+          "text_de": "wohnen",
+          "path": "audio/A1.01.03_1.wav"
+        },
+        {
+          "text_de": "woher",
+          "path": "audio/A1.01.03_2.wav"
+        }
+      ],
+      "examples": [
+        {
+          "text_de": "Woher kommst du?",
+          "path": "audio/words/origin_q.wav"
+        },
+        {
+          "text_de": "Ich wohne in Wien.",
+          "path": "audio/grammar/ich_wohne_in_wien.wav"
+        }
+      ]
+    }
+  ]
+}

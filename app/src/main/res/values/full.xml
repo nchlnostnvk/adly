@@ -1,0 +1,28 @@
+<resources>
+    <string name="course_done">Учебный маршрут A0–B1 завершён!</string>
+    <string name="course_level">Прохождение курса не подтверждает экзаменационный уровень B1.</string>
+    <string name="check_level">Проверка %1$s</string>
+    <string name="summary_level">Итоги проверки %1$s</string>
+    <string name="play_scene">Слушать сцену</string>
+    <string name="listen_first">Аудирование · вопрос 1</string>
+    <string name="listen_second">Аудирование · вопрос 2</string>
+    <string name="read_first">Чтение · вопрос 1</string>
+    <string name="read_second">Чтение · вопрос 2</string>
+    <string name="old_notice">В объявлении остался прежний план. Учти изменения из сообщения.</string>
+    <string name="word_count">Слов — %1$d · цель %2$d–%3$d</string>
+    <string name="count_rule">Считаем группы символов между пробелами и переносами, если в группе есть буква или цифра.</string>
+    <string name="add_detail">Добавь конкретную деталь или пример.</string>
+    <string name="shorten">Попробуй убрать повторы.</string>
+    <string name="viewing_time">Просмотр в 16 часов слишком рано. Ты можешь прийти только с 18 часов.</string>
+    <string name="unfurnished">Unmöbliert означает «без мебели». Нужна комната с мебелью.</string>
+    <string name="jacket_size">Размер 38 слишком мал. Нужен 40.</string>
+    <string name="jacket_color">Schwarz означает «чёрный». Нужна синяя куртка.</string>
+    <string name="shift_start">Смена начинается в 16 часов. Ты свободен только с 17.</string>
+    <string name="shift_day">Sa — суббота. Ты можешь работать в среду и пятницу.</string>
+    <string name="group_early">В 08:50 группа ещё не готова. Выезд возможен с 9 часов.</string>
+    <string name="group_late">Прибытие в 12:05. Нужно приехать до полудня.</string>
+    <string name="transfer">1 Umstieg означает одну пересадку. С багажом нужен прямой рейс.</string>
+    <string name="departure">Поезд уходит в 10:15. Ты будешь на вокзале только в 10:30.</string>
+    <string name="hall_time">Halle свободна лишь с 17 часов. Встреча начинается в 16.</string>
+    <string name="hall_capacity">В шатре 25 мест. Для 30 гостей не хватает пяти.</string>
+</resources>

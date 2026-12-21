@@ -1,0 +1,124 @@
+﻿path,role,speaker,spoken_de
+audio/A1.02.01_0.wav,lesson,A,Ist das deine Tasche?
+audio/A1.02.01_1.wav,lesson,B,"Nein, das ist Miras Tasche. Das Buch ist von meinem Bruder Ben."
+audio/A1.02.03_0.wav,lesson,A,Bruder
+audio/A1.02.03_1.wav,lesson,A,Brüder
+audio/A1.02.03_2.wav,lesson,A,Buch
+audio/A1.02.03_3.wav,lesson,A,Bücher
+audio/A1.03.01_0.wav,lesson,A,Was möchten Sie?
+audio/A1.03.01_1.wav,lesson,B,"Einen Kaffee mit Milch und ein Brötchen, bitte."
+audio/A1.03.01_2.wav,lesson,A,Mit Zucker?
+audio/A1.03.01_3.wav,lesson,B,"Nein, ohne Zucker."
+audio/A1.03.03_0.wav,lesson,A,Milch
+audio/A1.03.03_1.wav,lesson,A,möchte
+audio/A1.03.03_2.wav,lesson,A,Zucker
+audio/A1.04.01_0.wav,lesson,A,Was kostet ein Kilo Äpfel?
+audio/A1.04.01_1.wav,lesson,B,Zwei Euro vierzig.
+audio/A1.04.01_2.wav,lesson,A,"Dann zwei Kilo, bitte."
+audio/A1.04.01_3.wav,lesson,B,Das macht vier Euro achtzig.
+audio/A1.04.03_0.wav,lesson,A,vierzehn
+audio/A1.04.03_1.wav,lesson,A,vierzig
+audio/A1.04.03_2.wav,lesson,A,vierundzwanzig
+audio/A1.05.01_0.wav,lesson,A,Treffen wir uns am Freitag um sieben Uhr morgens?
+audio/A1.05.01_1.wav,lesson,B,Lieber um halb acht.
+audio/A1.05.01_2.wav,lesson,A,"Gut, dann um halb acht."
+audio/A1.05.03_0.wav,lesson,A,halb acht
+audio/A1.05.03_1.wav,lesson,A,acht Uhr
+audio/A1.05.03_2.wav,lesson,A,halb neun
+audio/A1.06.01_0.wav,lesson,A,Ich stehe um sechs auf. Um halb sieben frühstücke ich. Dann arbeite ich bis drei. Danach kaufe ich ein.
+audio/A1.06.03_0.wav,lesson,A,aufstehen
+audio/A1.06.03_1.wav,lesson,A,einkaufen
+audio/A1.06.03_2.wav,lesson,A,frühstücken
+audio/A1.07.01_0.wav,lesson,A,"Entschuldigung, wie komme ich zum Bahnhof?"
+audio/A1.07.01_1.wav,lesson,B,Gehen Sie geradeaus und dann nach links. Der Bahnhof ist rechts.
+audio/A1.07.03_0.wav,lesson,A,rechts
+audio/A1.07.03_1.wav,lesson,A,links
+audio/A1.07.03_2.wav,lesson,A,geradeaus
+audio/A1.08.01_0.wav,lesson,A,"Einmal nach Bonn, bitte."
+audio/A1.08.01_1.wav,lesson,B,Hin und zurück?
+audio/A1.08.01_2.wav,lesson,A,"Nein, einfach."
+audio/A1.08.01_3.wav,lesson,B,Der Zug fährt heute von Gleis sieben.
+audio/A1.08.03_0.wav,lesson,A,Zug
+audio/A1.08.03_1.wav,lesson,A,Züge
+audio/A1.08.03_2.wav,lesson,A,Gleis
+audio/A1.09.01_0.wav,lesson,A,Wo ist der Schlüssel?
+audio/A1.09.01_1.wav,lesson,B,Auf dem Tisch?
+audio/A1.09.01_2.wav,lesson,A,"Nein, da liegt nur das Handy. Der Schlüssel liegt unter dem Stuhl in der Küche."
+audio/A1.09.03_0.wav,lesson,A,Küche
+audio/A1.09.03_1.wav,lesson,A,Kuchen
+audio/A1.09.03_2.wav,lesson,A,Schlüssel
+audio/A1.10.01_0.wav,lesson,A,Kannst du am Samstag mitkommen?
+audio/A1.10.01_1.wav,lesson,B,Leider nicht. Ich muss arbeiten. Geht es am Sonntag?
+audio/A1.10.01_2.wav,lesson,A,"Ja, gern. Dann gehen wir in den Park."
+audio/A1.10.03_0.wav,lesson,A,Heute?
+audio/A1.10.03_1.wav,lesson,A,Heute leider nicht.
+audio/A1.10.03_2.wav,lesson,A,Und morgen?
+audio/A1.11.01_0.wav,lesson,A,"Praxis Berger, guten Tag."
+audio/A1.11.01_1.wav,lesson,B,Ich habe Halsschmerzen. Haben Sie heute noch einen Termin?
+audio/A1.11.01_2.wav,lesson,A,"Heute nicht, aber morgen um zehn."
+audio/A1.11.01_3.wav,lesson,B,"Ja, danke."
+audio/A1.11.03_0.wav,lesson,A,Kopf
+audio/A1.11.03_1.wav,lesson,A,Hoffnung
+audio/A1.11.03_2.wav,lesson,A,Schmerzen
+audio/A1.12.01_0.wav,lesson,A,"Guten Tag, ist im Fotokurs noch ein Platz frei?"
+audio/A1.12.01_1.wav,lesson,B,"Ja, am Mittwoch um sechs. Bitte bringen Sie Ihr Handy mit. Eine Kamera brauchen Sie nicht."
+audio/A1.12.03_0.wav,lesson,A,mitbringen
+audio/A1.12.03_1.wav,lesson,A,Bringen Sie Ihr Handy mit.
+audio/A1.check_0.wav,lesson,A,"Hallo, hier ist Lina vom Buchclub. Wir treffen uns am Samstag nicht um elf, sondern schon um halb elf. Der Raum ist im ersten Stock, gleich links. Bitte bringt ein Buch und etwas zu trinken mit. Bis Samstag!"
+audio/words/a1_brother.wav,word,A,"der Bruder, die Brüder"
+audio/words/a1_sister.wav,word,A,"die Schwester, die Schwestern"
+audio/words/a1_book.wav,word,A,"das Buch, die Bücher"
+audio/words/a1_bag.wav,word,A,"die Tasche, die Taschen"
+audio/grammar/sound_mine_0.wav,phonetics,A,Das ist mein Bruder.
+audio/grammar/sound_mine_1.wav,phonetics,A,Ich habe zwei Brüder.
+audio/words/a1_coffee.wav,word,A,"der Kaffee, die Kaffees"
+audio/words/a1_roll.wav,word,A,"das Brötchen, die Brötchen"
+audio/words/a1_milk.wav,word,A,die Milch
+audio/words/a1_no_sugar.wav,word,A,ohne Zucker
+audio/grammar/sound_breakfast_0.wav,phonetics,A,"Mit Milch, bitte."
+audio/grammar/sound_breakfast_1.wav,phonetics,A,Ich möchte einen Tee.
+audio/words/a1_apple.wav,word,A,"der Apfel, die Äpfel"
+audio/words/a1_kilo.wav,word,A,"das Kilo, die Kilos"
+audio/words/a1_price.wav,word,A,Was kostet das?
+audio/words/a1_total.wav,word,A,zusammen
+audio/grammar/sound_prices_0.wav,phonetics,A,Das kostet vierzehn Euro.
+audio/grammar/sound_prices_1.wav,phonetics,A,Das kostet vierzig Euro.
+audio/words/a1_monday.wav,word,A,am Montag
+audio/words/a1_friday.wav,word,A,am Freitag
+audio/words/a1_seven.wav,word,A,um sieben
+audio/grammar/sound_clock_0.wav,phonetics,A,Es ist halb acht.
+audio/grammar/sound_clock_1.wav,phonetics,A,Es ist halb neun.
+audio/words/a1_work.wav,word,A,arbeiten
+audio/grammar/sound_morning_0.wav,phonetics,A,Ich muss früh aufstehen.
+audio/grammar/sound_morning_1.wav,phonetics,A,Wir gehen einkaufen.
+audio/words/a1_station.wav,word,A,"der Bahnhof, die Bahnhöfe"
+audio/grammar/zum.wav,phonetics,A,zum
+audio/grammar/sound_directions_0.wav,phonetics,A,"Erst links, dann rechts."
+audio/grammar/sound_directions_1.wav,phonetics,A,Gehen Sie zum Bahnhof.
+audio/words/a1_ticket.wav,word,A,"die Fahrkarte, die Fahrkarten"
+audio/words/a1_one_way.wav,word,A,einfach
+audio/words/a1_round_trip.wav,word,A,hin und zurück
+audio/words/a1_track.wav,word,A,"das Gleis, die Gleise"
+audio/grammar/sound_train_0.wav,phonetics,A,Der Zug kommt.
+audio/grammar/sound_train_1.wav,phonetics,A,Die Züge kommen.
+audio/words/a1_key.wav,word,A,"der Schlüssel, die Schlüssel"
+audio/words/a1_table.wav,word,A,"der Tisch, die Tische"
+audio/words/a1_kitchen.wav,word,A,"die Küche, die Küchen"
+audio/words/a1_chair.wav,word,A,unter dem Stuhl
+audio/grammar/sound_location_0.wav,phonetics,A,Das ist die Küche.
+audio/grammar/sound_location_1.wav,phonetics,A,Das ist der Kuchen.
+audio/words/a1_cinema.wav,word,A,ins Kino gehen
+audio/words/a1_walk.wav,word,A,spazieren gehen
+audio/words/a1_sorry.wav,word,A,leider
+audio/words/a1_glad.wav,word,A,gern
+audio/words/a1_appointment.wav,word,A,"der Termin, die Termine"
+audio/words/a1_head.wav,word,A,"der Kopf, die Köpfe"
+audio/words/a1_throat.wav,word,A,Halsschmerzen
+audio/words/a1_afternoon.wav,word,A,heute Nachmittag
+audio/grammar/sound_appointment_0.wav,phonetics,A,Mein Kopf tut weh.
+audio/grammar/sound_appointment_1.wav,phonetics,A,Ich habe Schmerzen.
+audio/words/a1_course.wav,word,A,"der Kurs, die Kurse"
+audio/words/a1_register.wav,word,A,sich anmelden
+audio/words/a1_free.wav,word,A,frei
+audio/grammar/sound_course_0.wav,phonetics,A,Ich kann ein Buch mitbringen.
+audio/grammar/sound_course_1.wav,phonetics,A,Bringen Sie ein Buch mit.

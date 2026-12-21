@@ -1,0 +1,1957 @@
+{
+  "base_version": "0.1.0",
+  "revision": "02R.1",
+  "replacements": [
+    {
+      "id": "A0.01.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "speaker": "Мира",
+      "line_de": "Hallo! Ich heiße Mira. Und du?",
+      "prompt_ru": "Поздоровайся и представься как Алекс",
+      "tiles": [
+        "Hallo!",
+        "Tschüss!",
+        "Alex.",
+        "bin",
+        "bist",
+        "heiße",
+        "Mira.",
+        "Ich"
+      ],
+      "pick": 4,
+      "accepted_orders": [
+        [
+          "Hallo!",
+          "Ich",
+          "bin",
+          "Alex."
+        ],
+        [
+          "Hallo!",
+          "Ich",
+          "heiße",
+          "Alex."
+        ]
+      ],
+      "explanation_ru": "Hallo! — приветствие. Представиться можно двумя способами — Ich bin Alex или Ich heiße Alex.",
+      "feedback": [
+        {
+          "contains": "Tschüss!",
+          "message_ru": "Tschüss! говорят на прощание. Вы только знакомитесь."
+        },
+        {
+          "contains": "Mira.",
+          "message_ru": "Мира уже представилась. Ты отвечаешь за Алекса."
+        },
+        {
+          "contains": "bist",
+          "message_ru": "Bist подходит к du. После ich можно выбрать bin или heiße."
+        },
+        {
+          "position": 0,
+          "expected": "Hallo!",
+          "message_ru": "Начни с приветствия."
+        },
+        {
+          "position": 1,
+          "expected": "Ich",
+          "message_ru": "После приветствия начни представление со слова Ich."
+        },
+        {
+          "position": 3,
+          "expected": "Alex.",
+          "message_ru": "Поставь имя Алекс в конец фразы."
+        }
+      ]
+    },
+    {
+      "id": "A0.02.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Попроси говорить медленнее. Начни с «пожалуйста», затем поблагодари.",
+      "tiles": [
+        "Bitte",
+        "schneller.",
+        "Tschüss!",
+        "langsam.",
+        "Danke!"
+      ],
+      "pick": 3,
+      "accepted_orders": [
+        [
+          "Bitte",
+          "langsam.",
+          "Danke!"
+        ]
+      ],
+      "explanation_ru": "Langsam означает «медленно», schneller — «быстрее». Danke! — «Спасибо!»"
+    },
+    {
+      "id": "A0.03.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Собери код 4520 по одной цифре слева направо.",
+      "tiles": [
+        "acht",
+        "vier",
+        "zwei",
+        "eins",
+        "null",
+        "fünf"
+      ],
+      "pick": 4,
+      "accepted_orders": [
+        [
+          "vier",
+          "fünf",
+          "zwei",
+          "null"
+        ]
+      ],
+      "explanation_ru": "В начале стоят vier и fünf. Окончание 20 по цифрам — zwei, null."
+    },
+    {
+      "id": "A0.04.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Закажи чай. Начни с напитка, добавь «пожалуйста», а когда получишь заказ, поблагодари.",
+      "tiles": [
+        "Danke!",
+        "Tschüss!",
+        "Einen Tee,",
+        "Ein Wasser,",
+        "bitte."
+      ],
+      "pick": 3,
+      "accepted_orders": [
+        [
+          "Einen Tee,",
+          "bitte.",
+          "Danke!"
+        ]
+      ],
+      "explanation_ru": "Einen Tee — чай, ein Wasser — вода. Bitte сопровождает просьбу, Danke — благодарность."
+    },
+    {
+      "id": "A1.01.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Ты родом из Граца и живёшь в Бонне. Начни с Ich komme, сообщи оба факта и спроси в ответ «А ты?».",
+      "tiles": [
+        "aus Graz",
+        "Und du?",
+        "in Bonn.",
+        "aus Bonn",
+        "in Graz.",
+        "und wohne",
+        "Ich komme"
+      ],
+      "pick": 5,
+      "accepted_orders": [
+        [
+          "Ich komme",
+          "aus Graz",
+          "und wohne",
+          "in Bonn.",
+          "Und du?"
+        ]
+      ],
+      "explanation_ru": "Aus обозначает происхождение, in — место жительства."
+    },
+    {
+      "id": "A1.02.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "Представь Лею как свою сестру, а Бена как брата.",
+      "choices": [
+        "Das ist meine Schwester Lea und das ist mein Bruder Ben.",
+        "Das ist meine Schwester Lea und das ist mein Freund Ben.",
+        "Das ist meine Freundin Lea und das ist mein Bruder Ben."
+      ],
+      "correct_index": 0,
+      "explanation_ru": "Schwester — сестра, Bruder — брат. Freund и Freundin не указывают на родство."
+    },
+    {
+      "id": "A1.03.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Закажи кофе без молока и булочку. Начни с Ich möchte, первым назови кофе.",
+      "tiles": [
+        "Ich möchte",
+        "ein Brötchen, bitte.",
+        "und",
+        "einen Kaffee",
+        "mit Milch",
+        "einen Tee",
+        "ohne Milch"
+      ],
+      "pick": 5,
+      "accepted_orders": [
+        [
+          "Ich möchte",
+          "einen Kaffee",
+          "ohne Milch",
+          "und",
+          "ein Brötchen, bitte."
+        ]
+      ],
+      "explanation_ru": "Ohne означает «без». Mit Milch — с молоком."
+    },
+    {
+      "id": "A1.04.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "Спроси цену одного килограмма яблок, затем закажи два.",
+      "choices": [
+        "Was kosten zwei Kilo Äpfel? Ein Kilo, bitte.",
+        "Was kostet ein Kilo Äpfel? Zwei Kilo, bitte.",
+        "Was kostet ein Kilo Birnen? Zwei Kilo, bitte."
+      ],
+      "correct_index": 1,
+      "explanation_ru": "В вопросе нужно ein Kilo Äpfel, а в заказе — zwei Kilo. Birnen — груши."
+    },
+    {
+      "id": "A1.05.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "Предложи встречу во вторник в 18:30.",
+      "choices": [
+        "Treffen wir uns am Dienstag um halb sieben abends?",
+        "Treffen wir uns am Donnerstag um halb sieben abends?",
+        "Treffen wir uns am Dienstag um halb sechs abends?"
+      ],
+      "correct_index": 0,
+      "explanation_ru": "Halb sieben — половина седьмого. Dienstag — вторник."
+    },
+    {
+      "id": "A1.06.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Собери рассказ по порядку. Подъём в 7, завтрак в 8, учёба в 9.",
+      "tiles": [
+        "lerne ich.",
+        "stehe ich auf.",
+        "Um sieben",
+        "Um zehn",
+        "Um neun",
+        "frühstücke ich.",
+        "arbeite ich.",
+        "Um acht"
+      ],
+      "pick": 6,
+      "accepted_orders": [
+        [
+          "Um sieben",
+          "stehe ich auf.",
+          "Um acht",
+          "frühstücke ich.",
+          "Um neun",
+          "lerne ich."
+        ]
+      ],
+      "explanation_ru": "В stehe … auf вторая часть глагола стоит в конце. Frühstücken означает «завтракать»."
+    },
+    {
+      "id": "A1.07.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Начни с извинения, спроси дорогу на вокзал и поблагодари.",
+      "tiles": [
+        "Danke!",
+        "zum Bahnhof?",
+        "woher komme ich",
+        "zur Post?",
+        "Entschuldigung,",
+        "wie komme ich"
+      ],
+      "pick": 4,
+      "accepted_orders": [
+        [
+          "Entschuldigung,",
+          "wie komme ich",
+          "zum Bahnhof?",
+          "Danke!"
+        ]
+      ],
+      "explanation_ru": "Zum Bahnhof — на вокзал, zur Post — на почту."
+    },
+    {
+      "id": "A1.08.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "Купи один билет в Кёльн туда и обратно. Уточни путь отправления.",
+      "choices": [
+        "Einmal nach Köln und zurück, bitte. Wann fährt der Zug?",
+        "Einmal nach Köln, nur hin, bitte. Von welchem Gleis fährt der Zug?",
+        "Einmal nach Köln und zurück, bitte. Von welchem Gleis fährt der Zug?"
+      ],
+      "correct_index": 2,
+      "explanation_ru": "Und zurück включает обратную поездку. Von welchem Gleis — вопрос о пути, wann — о времени."
+    },
+    {
+      "id": "A1.09.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Сначала спроси, где телефон, потом скажи, что ключ лежит на столе.",
+      "tiles": [
+        "liegt",
+        "auf dem Tisch.",
+        "unter dem Tisch.",
+        "steht",
+        "Der Schlüssel",
+        "das Handy?",
+        "Wo ist"
+      ],
+      "pick": 5,
+      "accepted_orders": [
+        [
+          "Wo ist",
+          "das Handy?",
+          "Der Schlüssel",
+          "liegt",
+          "auf dem Tisch."
+        ]
+      ],
+      "explanation_ru": "Das Handy — телефон. Auf dem Tisch означает «на столе»."
+    },
+    {
+      "id": "A1.10.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "Предложи Мире завтра прогуляться и спроси, есть ли у неё время.",
+      "choices": [
+        "Mira, gehen wir morgen ins Kino? Hast du Zeit?",
+        "Mira, gehen wir heute spazieren? Hast du Zeit?",
+        "Mira, gehen wir morgen spazieren? Hast du Zeit?"
+      ],
+      "correct_index": 2,
+      "explanation_ru": "Morgen — завтра. Spazieren gehen — гулять."
+    },
+    {
+      "id": "A1.11.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "Позвони в регистратуру. Поздоровайся, сообщи о головной боли и попроси запись на завтра.",
+      "choices": [
+        "Guten Tag. Mir tut der Kopf weh. Haben Sie morgen einen Termin frei?",
+        "Guten Tag. Mir tut der Bauch weh. Haben Sie morgen einen Termin frei?",
+        "Guten Tag. Mir tut der Kopf weh. Haben Sie heute einen Termin frei?"
+      ],
+      "correct_index": 0,
+      "explanation_ru": "Kopf — голова, Bauch — живот. Просьба на завтра содержит morgen."
+    },
+    {
+      "id": "A1.12.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Сначала узнай, есть ли место на фотокурсе, затем спроси, что взять с собой.",
+      "tiles": [
+        "bezahlen?",
+        "Ist im Kochkurs",
+        "Was muss ich",
+        "mitbringen?",
+        "Ist im Fotokurs",
+        "noch ein Platz frei?"
+      ],
+      "pick": 4,
+      "accepted_orders": [
+        [
+          "Ist im Fotokurs",
+          "noch ein Platz frei?",
+          "Was muss ich",
+          "mitbringen?"
+        ]
+      ],
+      "explanation_ru": "Fotokurs — курс фотографии. Mitbringen означает «принести с собой»."
+    },
+    {
+      "id": "A2.01.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "По порядку расскажи о поездке в Бонн, фотографировании на месте и возвращении вечером.",
+      "tiles": [
+        "zurückgekommen.",
+        "nach Bonn gefahren.",
+        "eingekauft.",
+        "Ich bin",
+        "nach Köln gefahren.",
+        "Dort habe ich",
+        "Fotos gemacht.",
+        "Abends bin ich"
+      ],
+      "pick": 6,
+      "accepted_orders": [
+        [
+          "Ich bin",
+          "nach Bonn gefahren.",
+          "Dort habe ich",
+          "Fotos gemacht.",
+          "Abends bin ich",
+          "zurückgekommen."
+        ]
+      ],
+      "explanation_ru": "Поездка и возвращение образуют Perfekt с sein, а Fotos machen — с haben."
+    },
+    {
+      "id": "A2.02.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "Автобус отменили. Предупреди коллег об опоздании и предложи начать без тебя.",
+      "choices": [
+        "Ich komme später, weil mein Bus ausfällt. Fangt bitte ohne mich an.",
+        "Ich komme später, weil mein Bus ausfällt. Wartet bitte auf mich.",
+        "Ich komme später, weil ich den Bus verpasst habe. Fangt bitte ohne mich an."
+      ],
+      "correct_index": 0,
+      "explanation_ru": "Ausfallen — рейс отменён. Ohne mich — без меня. Wartet auf mich означает «подождите меня»."
+    },
+    {
+      "id": "A2.03.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "Комната у парка дороже и тише. Выбери её ради тишины.",
+      "choices": [
+        "Das Zimmer am Park ist teurer, aber ruhiger. Deshalb nehme ich es.",
+        "Das Zimmer am Park ist günstiger und ruhiger. Deshalb nehme ich es.",
+        "Das Zimmer am Park ist teurer, aber ruhiger. Ich nehme das andere."
+      ],
+      "correct_index": 0,
+      "explanation_ru": "Teurer — дороже, ruhiger — тише. Das andere указывает на другой вариант."
+    },
+    {
+      "id": "A2.04.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Попроси поставить лампу на стол, затем подтверди, что теперь она там стоит.",
+      "tiles": [
+        "unter den Tisch.",
+        "auf dem Tisch.",
+        "Stell die Lampe bitte",
+        "Jetzt steht sie",
+        "neben dem Tisch.",
+        "auf den Tisch."
+      ],
+      "pick": 4,
+      "accepted_orders": [
+        [
+          "Stell die Lampe bitte",
+          "auf den Tisch.",
+          "Jetzt steht sie",
+          "auf dem Tisch."
+        ]
+      ],
+      "explanation_ru": "Куда поставить? Auf den Tisch. Где стоит? Auf dem Tisch."
+    },
+    {
+      "id": "A2.05.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Сначала вежливо попроси помочь с уборкой, затем предложи взамен приготовить ужин.",
+      "tiles": [
+        "morgen früh.",
+        "beim Putzen helfen?",
+        "Dafür koche ich",
+        "beim Kochen helfen?",
+        "Könntest du mir",
+        "heute Abend."
+      ],
+      "pick": 4,
+      "accepted_orders": [
+        [
+          "Könntest du mir",
+          "beim Putzen helfen?",
+          "Dafür koche ich",
+          "heute Abend."
+        ]
+      ],
+      "explanation_ru": "Beim Putzen — с уборкой. Dafür вводит встречное предложение, heute Abend — сегодня вечером."
+    },
+    {
+      "id": "A2.06.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "Куртка тесная. Вежливо попроси в магазине размер побольше.",
+      "choices": [
+        "Die Jacke ist mir zu eng. Könnte ich sie eine Nummer kleiner haben?",
+        "Die Jacke ist mir zu weit. Könnte ich sie eine Nummer größer haben?",
+        "Die Jacke ist mir zu eng. Könnte ich sie eine Nummer größer haben?"
+      ],
+      "correct_index": 2,
+      "explanation_ru": "Zu eng означает «слишком тесная». Нужен размер больше — eine Nummer größer."
+    },
+    {
+      "id": "A2.07.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Сначала предложи прогулку при солнце, затем кино на случай дождя. Начни оба предложения с условия.",
+      "tiles": [
+        "Wenn es schneit,",
+        "gehen wir ins Kino.",
+        "Wenn die Sonne scheint,",
+        "bleiben wir zu Hause.",
+        "gehen wir spazieren.",
+        "Wenn es regnet,"
+      ],
+      "pick": 4,
+      "accepted_orders": [
+        [
+          "Wenn die Sonne scheint,",
+          "gehen wir spazieren.",
+          "Wenn es regnet,",
+          "gehen wir ins Kino."
+        ]
+      ],
+      "explanation_ru": "После условия с wenn сразу идёт глагол главной части. Regnet обозначает дождь."
+    },
+    {
+      "id": "A2.08.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "В бюро находок опиши зелёный рюкзак с жёлтым карманом спереди. В последний раз он был в кафе.",
+      "choices": [
+        "Mein Rucksack ist grün und hat vorne eine gelbe Tasche. Zuletzt hatte ich ihn im Zug.",
+        "Mein Rucksack ist grün und hat vorne eine gelbe Tasche. Zuletzt hatte ich ihn im Café.",
+        "Mein Rucksack ist gelb und hat vorne eine grüne Tasche. Zuletzt hatte ich ihn im Café."
+      ],
+      "correct_index": 1,
+      "explanation_ru": "Grün относится к рюкзаку, gelb — к карману. Zuletzt указывает на последнее известное место."
+    },
+    {
+      "id": "A2.09.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "Ты работаешь в кафе уже год. Свободные вечера — каждую среду и пятницу.",
+      "choices": [
+        "Ich arbeite seit einem Jahr im Café. Mittwochs und freitags habe ich morgens Zeit.",
+        "Ich arbeite seit einem Jahr im Café. Mittwochs und freitags habe ich abends Zeit.",
+        "Ich habe vor einem Jahr im Café aufgehört. Mittwochs und freitags habe ich abends Zeit."
+      ],
+      "correct_index": 1,
+      "explanation_ru": "Seit einem Jahr описывает продолжающееся действие. Abends — по вечерам."
+    },
+    {
+      "id": "A2.10.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Вежливо спроси, когда начинается курс и остались ли места. Начни с Können Sie.",
+      "tiles": [
+        "beginnt",
+        "wann der Kurs",
+        "wann beginnt",
+        "und ob es",
+        "noch freie Plätze gibt?",
+        "Können Sie mir sagen,",
+        "noch freie Plätze hat?"
+      ],
+      "pick": 5,
+      "accepted_orders": [
+        [
+          "Können Sie mir sagen,",
+          "wann der Kurs",
+          "beginnt",
+          "und ob es",
+          "noch freie Plätze gibt?"
+        ]
+      ],
+      "explanation_ru": "В косвенном вопросе wann der Kurs beginnt глагол стоит в конце. Вопрос о наличии мест начинается с ob."
+    },
+    {
+      "id": "A2.11.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Поблагодари госпожу Рот, затем вежливо попроси передать тебе посылку.",
+      "tiles": [
+        "die Rechnung geben?",
+        "Frau Roth.",
+        "das Paket geben?",
+        "Könnten Sie mir bitte",
+        "Herr Roth.",
+        "Vielen Dank,"
+      ],
+      "pick": 4,
+      "accepted_orders": [
+        [
+          "Vielen Dank,",
+          "Frau Roth.",
+          "Könnten Sie mir bitte",
+          "das Paket geben?"
+        ]
+      ],
+      "explanation_ru": "Frau Roth — обращение к госпоже Рот. Das Paket — посылка."
+    },
+    {
+      "id": "A2.12.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "Передай, что Лее нельзя орехи, и узнай, есть ли десерт без них.",
+      "choices": [
+        "Lea hat gesagt, dass sie keine Nüsse essen darf. Haben Sie ein Dessert mit Nüssen?",
+        "Lea hat gesagt, dass sie keine Nüsse essen darf. Haben Sie ein Dessert ohne Nüsse?",
+        "Lea hat gesagt, dass sie keine Nüsse mag. Haben Sie ein Dessert ohne Nüsse?"
+      ],
+      "correct_index": 1,
+      "explanation_ru": "Nicht dürfen передаёт ограничение. Nicht mögen означает «не любить». Ohne Nüsse — без орехов."
+    },
+    {
+      "id": "A2.13.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Сначала сообщи, что сообщение тебя рассердило, затем предложи обсудить это сегодня.",
+      "tiles": [
+        "gefreut.",
+        "über die Nachricht",
+        "darüber sprechen?",
+        "Können wir heute",
+        "Ich habe mich",
+        "geärgert.",
+        "Können wir morgen"
+      ],
+      "pick": 5,
+      "accepted_orders": [
+        [
+          "Ich habe mich",
+          "über die Nachricht",
+          "geärgert.",
+          "Können wir heute",
+          "darüber sprechen?"
+        ]
+      ],
+      "explanation_ru": "Sich ärgern über — сердиться из-за чего-то. Darüber sprechen — говорить об этом."
+    },
+    {
+      "id": "A2.14.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "Предложи более ранний поезд из-за цены и спроси мнение собеседника.",
+      "choices": [
+        "Ich schlage den späteren Zug vor. Er ist günstiger. Was meinst du dazu?",
+        "Ich schlage den frühen Zug vor. Er ist günstiger. Was meinst du dazu?",
+        "Ich schlage den frühen Zug vor. Er ist schneller. Was meinst du dazu?"
+      ],
+      "correct_index": 1,
+      "explanation_ru": "Früh — рано, günstiger — выгоднее по цене. Schneller относится к скорости."
+    },
+    {
+      "id": "B1.01.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Покажи, как изменилось понимание языка. Начни с приезда, затем опиши трудность при быстрой речи и закончи тем, что теперь можешь объяснить дорогу.",
+      "tiles": [
+        "Wenn ich hier ankomme,",
+        "Inzwischen verstehe ich noch weniger.",
+        "Inzwischen kann ich selbst anderen den Weg erklären.",
+        "musste ich nachfragen.",
+        "verstand ich wenig.",
+        "Als ich hier ankam,",
+        "Immer wenn jemand schnell sprach,"
+      ],
+      "pick": 5,
+      "accepted_orders": [
+        [
+          "Als ich hier ankam,",
+          "verstand ich wenig.",
+          "Immer wenn jemand schnell sprach,",
+          "musste ich nachfragen.",
+          "Inzwischen kann ich selbst anderen den Weg erklären."
+        ]
+      ],
+      "explanation_ru": "Als вводит разовое событие в прошлом, immer wenn — повторявшуюся ситуацию. Inzwischen показывает, что изменилось."
+    },
+    {
+      "id": "B1.02.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "Лея уже бывает во дворе по утрам, а вечером занята. На вопрос «Und abends?» предложи дежурить по очереди.",
+      "choices": [
+        "Ich würde Lea fragen, die morgens sowieso hier ist. Abends hat sie Zeit. Könnten wir uns dann abwechseln?",
+        "Ich würde Lea fragen, die morgens sowieso hier ist. Abends hat sie keine Zeit. Könntest du jeden Abend übernehmen?",
+        "Ich würde Lea fragen, die morgens sowieso hier ist. Abends hat sie keine Zeit. Könnten wir uns dann abwechseln?"
+      ],
+      "correct_index": 2,
+      "explanation_ru": "Keine Zeit передаёт ограничение. Uns abwechseln означает «сменять друг друга»."
+    },
+    {
+      "id": "B1.03.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Мастер спрашивает «Geht es ab acht?» Сначала объясни, что в восемь ты на работе. Затем уточни, что дома с десяти, и предложи 10:30.",
+      "tiles": [
+        "noch bei der Arbeit.",
+        "Erst ab elf bin ich",
+        "zu Hause.",
+        "Könnten Sie um halb zehn kommen?",
+        "Um acht bin ich",
+        "Ab zehn bin ich",
+        "Könnten Sie um halb elf kommen?"
+      ],
+      "pick": 5,
+      "accepted_orders": [
+        [
+          "Um acht bin ich",
+          "noch bei der Arbeit.",
+          "Ab zehn bin ich",
+          "zu Hause.",
+          "Könnten Sie um halb elf kommen?"
+        ]
+      ],
+      "explanation_ru": "Ab zehn — начиная с десяти. Halb elf — 10:30, через полчаса после возвращения."
+    },
+    {
+      "id": "B1.04.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "Переспроси, есть ли риск пропустить пересадку, и попроси прямой маршрут. Сохрани неопределённость.",
+      "choices": [
+        "Habe ich Sie richtig verstanden, dass ich den Anschluss auf jeden Fall verpasse? Gibt es eine direkte Verbindung?",
+        "Habe ich Sie richtig verstanden, dass ich den Anschluss wahrscheinlich verpasse? Wo steige ich dann um?",
+        "Habe ich Sie richtig verstanden, dass ich den Anschluss wahrscheinlich verpasse? Gibt es eine direkte Verbindung?"
+      ],
+      "correct_index": 2,
+      "explanation_ru": "Wahrscheinlich оставляет вероятность, auf jeden Fall выражает уверенность. Eine direkte Verbindung — маршрут без пересадок."
+    },
+    {
+      "id": "B1.05.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Сопоставь два способа учёбы. Сначала назови плюс занятий в одиночку, затем требование группы. В конце выбери работу в паре ради уверенности в разговоре.",
+      "tiles": [
+        "Deshalb übe ich zu zweit,",
+        "In der Gruppe muss ich spontan reagieren.",
+        "um schneller lesen zu können.",
+        "Deshalb übe ich nur allein,",
+        "Allein kann ich Wörter in Ruhe wiederholen.",
+        "um im Gespräch sicherer zu werden."
+      ],
+      "pick": 4,
+      "accepted_orders": [
+        [
+          "Allein kann ich Wörter in Ruhe wiederholen.",
+          "In der Gruppe muss ich spontan reagieren.",
+          "Deshalb übe ich zu zweit,",
+          "um im Gespräch sicherer zu werden."
+        ]
+      ],
+      "explanation_ru": "Zu zweit — вдвоём. Конструкция um … zu сообщает цель, здесь это уверенность в разговоре."
+    },
+    {
+      "id": "B1.06.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "«Wie gehen Sie mit Stress um?» Выбери ответ, где есть стратегия, конкретный случай в прошлом и результат для гостей.",
+      "choices": [
+        "Ich verteile die Aufgaben. Letzten Samstag nahm ich Bestellungen auf, während Ben die Getränke machte. So mussten die Gäste kaum warten.",
+        "Ich verteile die Aufgaben. Wenn es morgen voll wird, nehme ich Bestellungen auf und Ben macht die Getränke. So müssen die Gäste kaum warten.",
+        "Ich verteile die Aufgaben. Letzten Samstag nahm ich Bestellungen auf, während Ben die Getränke machte. Am Sonntag hatten wir frei."
+      ],
+      "correct_index": 0,
+      "explanation_ru": "Letzten Samstag привязывает пример к прошлому. So mussten die Gäste kaum warten показывает эффект для гостей."
+    },
+    {
+      "id": "B1.07.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Восстанови показания. Начни с того, что увидел по прибытии, затем упомяни более ранний звонок, отъезд фургона и в конце обозначь, чего не знаешь.",
+      "tiles": [
+        "Jemand hatte den Hausmeister gerufen.",
+        "Wer das Rad umgestoßen hat, weiß ich nicht.",
+        "Der Fahrer hat das Rad bestimmt umgestoßen.",
+        "Danach rief ich den Hausmeister.",
+        "Als ich ankam, lag das Rad schon da.",
+        "Ich sah einen Lieferwagen wegfahren."
+      ],
+      "pick": 4,
+      "accepted_orders": [
+        [
+          "Als ich ankam, lag das Rad schon da.",
+          "Jemand hatte den Hausmeister gerufen.",
+          "Ich sah einen Lieferwagen wegfahren.",
+          "Wer das Rad umgestoßen hat, weiß ich nicht."
+        ]
+      ],
+      "explanation_ru": "Hatte … gerufen показывает, что звонок уже состоялся. Отъезд фургона сам по себе не доказывает вину."
+    },
+    {
+      "id": "B1.08.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "В понедельник главный вход закрыт. Направь посетителя через Gartenstraße. Открытие в четверг пока ожидается.",
+      "choices": [
+        "Am Montag ist der Haupteingang zu. Gehen Sie bitte über die Gartenstraße. Am Donnerstag ist er garantiert wieder offen.",
+        "Am Montag ist der Haupteingang zu. Gehen Sie bitte über die Gartenstraße. Am Donnerstag ist der Haupteingang wahrscheinlich wieder offen.",
+        "Am Montag ist der Haupteingang zu. Gehen Sie bitte über die Gartenstraße. Am Donnerstag bleibt der Eingang wahrscheinlich geschlossen."
+      ],
+      "correct_index": 1,
+      "explanation_ru": "Wahrscheinlich wieder offen выражает ожидаемое открытие. Garantiert создаёт необоснованную уверенность."
+    },
+    {
+      "id": "B1.09.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "В сети пишут о закрытии кафе. Владелица говорит только о сокращении часов. Сохрани оба источника и предложи уточнить расписание у неё.",
+      "choices": [
+        "Im Netz ist von einer Schließung die Rede. Die Besitzerin spricht nur von kürzeren Öffnungszeiten. Ich würde die Schließung sofort ankündigen.",
+        "Die Besitzerin spricht von einer Schließung. Im Netz ist nur von kürzeren Öffnungszeiten die Rede. Ich würde sie nach dem genauen Plan fragen.",
+        "Im Netz ist von einer Schließung die Rede. Die Besitzerin spricht nur von kürzeren Öffnungszeiten. Ich würde sie nach dem genauen Plan fragen."
+      ],
+      "correct_index": 2,
+      "explanation_ru": "Im Netz обозначает источник слуха. Sie nach dem Plan fragen предлагает проверить сведения у владелицы."
+    },
+    {
+      "id": "B1.10.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Обоснуй переход на многоразовые стаканы. Сначала укажи пользу, потом затраты времени. Закончи предложением измерить и возврат, и время мытья.",
+      "tiles": [
+        "Ich würde zählen, wie viele Becher zurückkommen,",
+        "und die Farbe der Becher vergleichen.",
+        "Allerdings müssen wir Zeit fürs Spülen einplanen.",
+        "Ich würde zählen, wie viele Gäste kommen,",
+        "Mit Mehrwegbechern vermeiden wir Müll.",
+        "und messen, wie lange das Spülen dauert."
+      ],
+      "pick": 4,
+      "accepted_orders": [
+        [
+          "Mit Mehrwegbechern vermeiden wir Müll.",
+          "Allerdings müssen wir Zeit fürs Spülen einplanen.",
+          "Ich würde zählen, wie viele Becher zurückkommen,",
+          "und messen, wie lange das Spülen dauert."
+        ]
+      ],
+      "explanation_ru": "Allerdings вводит ограничение. Количество гостей не показывает, сколько стаканов вернулось."
+    },
+    {
+      "id": "B1.11.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "Получили 12 стульев, в счёте 20. Без обвинений назови расхождение, предложи прислать накладную и попроси перепроверить сумму.",
+      "choices": [
+        "Wir haben zwanzig Stühle erhalten, auf der Rechnung stehen aber zwölf. Ich kann Ihnen den Lieferschein schicken. Könnten Sie den Betrag bitte prüfen?",
+        "Wir haben zwölf Stühle erhalten, auf der Rechnung stehen aber zwanzig. Könnten Sie uns den Lieferschein schicken und den Betrag prüfen?",
+        "Wir haben zwölf Stühle erhalten, auf der Rechnung stehen aber zwanzig. Ich kann Ihnen den Lieferschein schicken. Könnten Sie den Betrag bitte prüfen?"
+      ],
+      "correct_index": 2,
+      "explanation_ru": "Erhalten — фактически получено. Ich kann Ihnen … schicken означает, что подтверждение отправишь ты."
+    },
+    {
+      "id": "B1.12.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Поддержи друга. Начни с сочувствия, мягко посоветуй попросить более раннюю смену и уточни, подойдёт ли это.",
+      "tiles": [
+        "nach einer früheren Schicht fragen.",
+        "Das musst du auf jeden Fall machen.",
+        "Wäre das eine Möglichkeit für dich?",
+        "An deiner Stelle würde ich",
+        "Das klingt wirklich anstrengend.",
+        "nach einer späteren Schicht fragen."
+      ],
+      "pick": 4,
+      "accepted_orders": [
+        [
+          "Das klingt wirklich anstrengend.",
+          "An deiner Stelle würde ich",
+          "nach einer früheren Schicht fragen.",
+          "Wäre das eine Möglichkeit für dich?"
+        ]
+      ],
+      "explanation_ru": "An deiner Stelle würde ich смягчает совет. Последний вопрос оставляет выбор другу."
+    },
+    {
+      "id": "B1.13.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "«Wie sollen wir dann schwere Sachen liefern?» Признай проблему, разреши доставку только до десяти утра и запроси согласие.",
+      "choices": [
+        "Das ist ein guter Punkt. Wir könnten Lieferungen bis zehn Uhr morgens erlauben. Danach bleibt der Hof frei. Wäre das für euch in Ordnung?",
+        "Das ist ein guter Punkt. Wir könnten Lieferungen ab zehn Uhr morgens erlauben. Davor bleibt der Hof frei. Wäre das für euch in Ordnung?",
+        "Das ist ein guter Punkt. Wir könnten Lieferungen bis zehn Uhr morgens erlauben. Danach bleibt der Hof frei. Das ist jetzt endgültig entschieden."
+      ],
+      "correct_index": 0,
+      "explanation_ru": "Bis zehn — до десяти, ab zehn — с десяти. Wäre das … in Ordnung? приглашает к согласованию."
+    },
+    {
+      "id": "B1.14.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "На вопрос «Wer soll das bezahlen?» ответь по плану. Сначала личный опыт ремонта, затем экономия и стоимость инструмента, добровольный взнос и его польза для доступности мастерской.",
+      "tiles": [
+        "Ich schlage einen freiwilligen Beitrag vor.",
+        "So können wir weniger Leute aufnehmen.",
+        "So können auch Leute mit wenig Geld mitmachen.",
+        "Das spart Geld, aber Werkzeug kostet etwas.",
+        "Ich schlage einen festen Pflichtbeitrag vor.",
+        "In unserer Werkstatt habe ich gelernt, mein Rad zu reparieren."
+      ],
+      "pick": 4,
+      "accepted_orders": [
+        [
+          "In unserer Werkstatt habe ich gelernt, mein Rad zu reparieren.",
+          "Das spart Geld, aber Werkzeug kostet etwas.",
+          "Ich schlage einen freiwilligen Beitrag vor.",
+          "So können auch Leute mit wenig Geld mitmachen."
+        ]
+      ],
+      "explanation_ru": "Freiwillig означает «добровольный». So связывает предложение с возможностью участвовать при небольшом доходе."
+    },
+    {
+      "id": "B1.15.07",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "Бен говорит «Ich kann erst um fünf». Начало в 16:00. Предложи самому стоять у входа до его прихода, попроси сменить тебя и уточни, кто займётся напитками в первый час.",
+      "choices": [
+        "Wir fangen um vier an. Ich bleibe ab fünf am Eingang. Könntest du vorher übernehmen? Wer kümmert sich in der ersten Stunde um die Getränke?",
+        "Wir fangen um vier an. Ich bleibe bis fünf am Eingang. Könntest du dann übernehmen? Wer kümmert sich in der ersten Stunde um die Getränke?",
+        "Wir fangen um vier an. Ich bleibe bis fünf am Eingang. Könntest du dann übernehmen? Wer kümmert sich ab fünf um die Getränke?"
+      ],
+      "correct_index": 1,
+      "explanation_ru": "Bis fünf закрывает промежуток с четырёх до пяти. Die erste Stunde — тот же первый час."
+    },
+    {
+      "id": "B1.16.07",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "«Dann streichen wir die Musik ganz!» Сначала сообщи об остатке в 50 €, затем назови успех и жалобы после девяти. Сохрани музыку и предложи проверить возможность раннего выступления у группы, затем обсудить её с соседями.",
+      "tiles": [
+        "Ganz streichen würde ich sie nicht.",
+        "und danach mit den Nachbarn sprechen.",
+        "Die Musik kam gut an, obwohl es nach neun Beschwerden gab.",
+        "Uns bleiben 50 Euro.",
+        "Ich würde zuerst die Band fragen, ob sie früher spielen kann,",
+        "Ich würde zuerst einen späteren Auftritt buchen,",
+        "Ganz streichen würde ich sie auf jeden Fall."
+      ],
+      "pick": 5,
+      "accepted_orders": [
+        [
+          "Uns bleiben 50 Euro.",
+          "Die Musik kam gut an, obwohl es nach neun Beschwerden gab.",
+          "Ganz streichen würde ich sie nicht.",
+          "Ich würde zuerst die Band fragen, ob sie früher spielen kann,",
+          "und danach mit den Nachbarn sprechen."
+        ]
+      ],
+      "explanation_ru": "Obwohl сохраняет два факта. Ganz streichen würde ich sie nicht отвергает полную отмену. Zuerst и danach задают порядок."
+    },
+    {
+      "id": "A0.check.5",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "Ты Леа. Поздоровайся и назовись. Номер прозвучал неясно. Переспроси и только после повтора поблагодари.",
+      "tiles": [
+        "Hallo!",
+        "Ich bin Lea.",
+        "Tschüss!",
+        "Wie bitte?",
+        "Ich bin Tom.",
+        "Danke!",
+        "Ich heiße Lea."
+      ],
+      "pick": 4,
+      "accepted_orders": [
+        [
+          "Hallo!",
+          "Ich bin Lea.",
+          "Wie bitte?",
+          "Danke!"
+        ],
+        [
+          "Hallo!",
+          "Ich heiße Lea.",
+          "Wie bitte?",
+          "Danke!"
+        ]
+      ],
+      "explanation_ru": "Wie bitte? просит повторить. Danke! уместно после повтора."
+    },
+    {
+      "id": "A1.check.5",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "Ты Алекс. Познакомься, спроси о любимой книге и попроси показать комнату. На «Was liest du gern?» назови свой любимый жанр.",
+      "choices": [
+        "Hallo, ich bin Alex. Was ist dein Lieblingsbuch? Zeigst du mir bitte den Raum? Ich lese gern kurze Geschichten.",
+        "Hallo, ich bin Alex. Was ist dein Lieblingsbuch? Soll ich dir den Raum zeigen? Ich lese gern kurze Geschichten.",
+        "Hallo, ich bin Alex. Was ist dein Lieblingsbuch? Zeigst du mir bitte den Raum? Ich lese gern am Abend."
+      ],
+      "correct_index": 0,
+      "explanation_ru": "Вопрос Was liest du gern? относится к выбору чтения. Kurze Geschichten называет жанр. Zeigst du mir …? — просьба показать комнату тебе."
+    },
+    {
+      "id": "A2.check.5",
+      "grading": "key",
+      "type": "chat",
+      "prompt": "«Vor neun schaffe ich es nicht.» Ты можешь начать с табличек в кафе в 8:30. Назначь напарнику установку столов с девяти и предложи встречу перед школой в девять.",
+      "choices": [
+        "Dann schreibst du ab halb neun die Schilder im Café. Ich helfe ab neun beim Aufbau. Treffen wir uns um neun vor der Schule?",
+        "Dann schreibe ich ab halb neun die Schilder im Café. Du hilfst ab neun beim Aufbau. Treffen wir uns um neun vor der Schule?",
+        "Dann schreibe ich ab halb neun die Schilder im Café. Du hilfst ab neun beim Aufbau. Treffen wir uns um neun im Café?"
+      ],
+      "correct_index": 1,
+      "explanation_ru": "До девяти напарник занят. В 8:30 таблички берёшь на себя, встреча в 9:00 перед школой."
+    },
+    {
+      "id": "B1.check.5",
+      "grading": "key",
+      "type": "reply_tiles",
+      "prompt_ru": "«Wir haben aber keinen Lagerraum.» Сначала предложи выдавать вещи частями, затем реши вопрос хранения без отдельного помещения. Возьми первый час, попроси напарника о втором и договорись написать команде сегодня.",
+      "tiles": [
+        "Ich übernehme die erste Stunde.",
+        "Dann warten wir bis nächste Woche.",
+        "Dann schreiben wir dem Team heute noch.",
+        "Damit später noch etwas übrig ist, legen wir die Sachen nach und nach aus.",
+        "Kannst du die zweite übernehmen?",
+        "Die Kisten könnten unter den Tischen bleiben.",
+        "Die Kisten stellen wir in den zweiten Raum."
+      ],
+      "pick": 5,
+      "accepted_orders": [
+        [
+          "Damit später noch etwas übrig ist, legen wir die Sachen nach und nach aus.",
+          "Die Kisten könnten unter den Tischen bleiben.",
+          "Ich übernehme die erste Stunde.",
+          "Kannst du die zweite übernehmen?",
+          "Dann schreiben wir dem Team heute noch."
+        ]
+      ],
+      "explanation_ru": "Nach und nach означает «постепенно». Unter den Tischen решает вопрос хранения. Heute noch закрепляет срок."
+    }
+  ],
+  "writing": [
+    {
+      "id": "A0.01.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "В сообщении есть приветствие?",
+          "tip_ru": "Начни, например, с Hallo! Подойдёт и Hi!"
+        },
+        {
+          "key": "c2",
+          "question_ru": "Понятно, что тебя зовут Лина?",
+          "tip_ru": "Представься от первого лица. Подойдут и Ich bin Lina, и Ich heiße Lina."
+        }
+      ],
+      "prompt_ru": "Напиши первое сообщение в чат от имени Лины. Поздоровайся и представься.",
+      "examples_de": [
+        "Hallo! Ich heiße Lina.",
+        "Hallo, ich bin Lina."
+      ]
+    },
+    {
+      "id": "A0.02.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Все пять букв фамилии на месте и в нужном порядке?",
+          "tip_ru": "Сверь по буквам — M, e, i, e, r."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Фамилия начинается с заглавной M?",
+          "tip_ru": "В немецком имена и фамилии пишут с большой буквы."
+        }
+      ]
+    },
+    {
+      "id": "A0.03.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Первые две цифры — 6 и 1?",
+          "tip_ru": "Sechs — шесть, eins — один."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Последние две цифры — 9 и 4?",
+          "tip_ru": "Neun — девять, vier — четыре."
+        }
+      ]
+    },
+    {
+      "id": "A0.04.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Ты заказал одну воду?",
+          "tip_ru": "Для одной порции подойдёт ein Wasser."
+        },
+        {
+          "key": "c2",
+          "question_ru": "В заказе есть вежливая просьба?",
+          "tip_ru": "Можно добавить bitte в конце."
+        }
+      ]
+    },
+    {
+      "id": "A1.01.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "В поле Name стоит Eva?",
+          "tip_ru": "Впиши имя Евы латиницей."
+        },
+        {
+          "key": "c2",
+          "question_ru": "В Wohnort указан Кёльн?",
+          "tip_ru": "Wohnort — где живёшь сейчас. Напиши Köln."
+        }
+      ]
+    },
+    {
+      "id": "A1.02.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "В ответе понятно, что книга твоя?",
+          "tip_ru": "На вопрос можно ответить Ja, das ist mein Buch."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Понятно, что сумка Миры?",
+          "tip_ru": "Miras Tasche означает «сумка Миры»."
+        }
+      ]
+    },
+    {
+      "id": "A1.03.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Ты выбрал чай?",
+          "tip_ru": "Чай по-немецки — Tee."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Понятно, что сахар не нужен?",
+          "tip_ru": "Добавь ohne Zucker."
+        }
+      ]
+    },
+    {
+      "id": "A1.04.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Понятно, что речь о яблоках?",
+          "tip_ru": "Äpfel — яблоки, Birnen — груши."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Цена указана за один килограмм и равна 2,40 €?",
+          "tip_ru": "Можно написать 2,40 Euro pro Kilo."
+        }
+      ]
+    },
+    {
+      "id": "A1.05.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Ответ подтверждает встречу?",
+          "tip_ru": "Для согласия достаточно Ja или Das passt."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Указаны пятница и восемь часов?",
+          "tip_ru": "День вводится через am, время — через um."
+        }
+      ]
+    },
+    {
+      "id": "A1.06.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Покупки запланированы на пятницу?",
+          "tip_ru": "Добавь am Freitag."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Указаны четыре часа?",
+          "tip_ru": "Подойдёт um vier Uhr."
+        },
+        {
+          "key": "c3",
+          "question_ru": "В главном предложении ein стоит в конце?",
+          "tip_ru": "В главном предложении подойдёт ich kaufe … ein."
+        }
+      ],
+      "prompt_ru": "«Wann kaufst du ein?» Напиши, что идёшь за покупками в пятницу в четыре. Используй глагол einkaufen в простом предложении в настоящем времени."
+    },
+    {
+      "id": "A1.07.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Сначала нужно повернуть направо, потом идти прямо?",
+          "tip_ru": "Свяжи nach rechts и geradeaus словами zuerst и dann."
+        },
+        {
+          "key": "c2",
+          "question_ru": "К гостю обращаются на Вы?",
+          "tip_ru": "Начни с Gehen Sie …"
+        }
+      ]
+    },
+    {
+      "id": "A1.08.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Для поезда в Бонн указано 17:10?",
+          "tip_ru": "Укажи цель nach Bonn и время um 17:10 Uhr."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Указан путь 3?",
+          "tip_ru": "Подойдёт von Gleis 3."
+        }
+      ]
+    },
+    {
+      "id": "A1.09.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Сумка находится под стулом?",
+          "tip_ru": "Проверь сочетание unter dem Stuhl."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Указана кухня?",
+          "tip_ru": "На кухне — in der Küche."
+        }
+      ]
+    },
+    {
+      "id": "A1.10.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Ты объяснил, что в субботу работаешь?",
+          "tip_ru": "Укажи am Samstag и причину — работа."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Ты предложил воскресенье?",
+          "tip_ru": "Можно спросить Geht es am Sonntag?"
+        }
+      ]
+    },
+    {
+      "id": "A1.11.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Есть благодарность?",
+          "tip_ru": "Подойдёт Danke или Vielen Dank."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Ты подтвердил среду, 10 часов?",
+          "tip_ru": "Соедини am Mittwoch и um zehn Uhr."
+        }
+      ]
+    },
+    {
+      "id": "A1.12.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Есть полное имя Леа Майер?",
+          "tip_ru": "Напиши Lea Meier в начале или подписи."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Ты просишь записать тебя на пятничный кулинарный курс?",
+          "tip_ru": "Уточни Kochkurs am Freitag."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Ты спросил о цене?",
+          "tip_ru": "Например, Was kostet der Kurs?"
+        }
+      ]
+    },
+    {
+      "id": "A2.01.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Ты назвал два события выходных?",
+          "tip_ru": "Упомяни два разных действия в прошлом."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Ты передал своё впечатление?",
+          "tip_ru": "Добавь короткую оценку, например Es war schön!"
+        }
+      ]
+    },
+    {
+      "id": "A2.02.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Есть извинение?",
+          "tip_ru": "Подойдёт Tut mir leid."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Указана задержка поезда?",
+          "tip_ru": "Скажи, что поезд опаздывает — mein Zug hat Verspätung."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Понятно, во сколько ты будешь у кинотеатра?",
+          "tip_ru": "Назови новое время прибытия с um."
+        }
+      ]
+    },
+    {
+      "id": "A2.03.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Ты уточнил время просмотра в пятницу?",
+          "tip_ru": "Свяжи um wie viel Uhr с am Freitag."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Ты спросил, включены ли дополнительные расходы?",
+          "tip_ru": "Уточни, входят ли Nebenkosten в цену."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Обращение вежливое?",
+          "tip_ru": "Добавь приветствие и используй Sie при обращении."
+        }
+      ]
+    },
+    {
+      "id": "A2.04.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Понятно, что ты положил книги на полку?",
+          "tip_ru": "Для действия подойдёт ins Regal gelegt."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Понятно, где книги лежат сейчас?",
+          "tip_ru": "Для положения используй im Regal."
+        }
+      ]
+    },
+    {
+      "id": "A2.05.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Названо, кто моет посуду и кто выносит мусор?",
+          "tip_ru": "Укажи исполнителя для каждого из двух дел."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Ты предложил завтра поменяться?",
+          "tip_ru": "Можно спросить Wollen wir morgen tauschen?"
+        }
+      ]
+    },
+    {
+      "id": "A2.06.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Ты назвал цвет куртки?",
+          "tip_ru": "Уточни цвет, например die blaue Jacke."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Есть размер?",
+          "tip_ru": "Подойдёт in Größe 40 или другой размер."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Ты спросил о цене?",
+          "tip_ru": "Например, Wie viel kostet sie?"
+        }
+      ]
+    },
+    {
+      "id": "A2.07.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Дождь назван причиной смены плана?",
+          "tip_ru": "Уточни, что дождь начнётся с двух."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Встреча назначена в кафе у парка?",
+          "tip_ru": "Укажи im Café am Park."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Время встречи — 15:00?",
+          "tip_ru": "Укажи um drei или um 15 Uhr."
+        }
+      ]
+    },
+    {
+      "id": "A2.08.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "В полях указана синяя сумка?",
+          "tip_ru": "Gegenstand — Tasche, Farbe — blau."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Указано, что это было вчера?",
+          "tip_ru": "В поле Wann подходит gestern."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Последнее место — поезд?",
+          "tip_ru": "Впиши im Zug."
+        }
+      ]
+    },
+    {
+      "id": "A2.09.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Ты представился и назвал вакансию?",
+          "tip_ru": "Укажи имя и интерес к работе в кафе."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Понятно, какой у тебя есть опыт?",
+          "tip_ru": "Приведи один пример работы или укажи срок."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Ты спросил, когда можно начать?",
+          "tip_ru": "Например, Wann kann ich anfangen?"
+        }
+      ]
+    },
+    {
+      "id": "A2.10.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Срок регистрации — до 20 апреля?",
+          "tip_ru": "Для крайнего срока подойдёт bis zum 20. April."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Курс начинается 2 мая?",
+          "tip_ru": "Укажи am 2. Mai."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Цена — 80 €?",
+          "tip_ru": "Свяжи 80 Euro с глаголом kosten."
+        }
+      ]
+    },
+    {
+      "id": "A2.11.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Посылка у госпожи Рот?",
+          "tip_ru": "Используй bei Frau Roth."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Указан второй этаж?",
+          "tip_ru": "Проверь im zweiten Stock."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Ты предложил забрать её вместе?",
+          "tip_ru": "Например, Wollen wir es zusammen abholen?"
+        }
+      ]
+    },
+    {
+      "id": "A2.12.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Друзей приглашают в кафе?",
+          "tip_ru": "Укажи ins Café."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Указаны суббота и три часа?",
+          "tip_ru": "Соедини am Samstag и um drei."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Ты попросил сообщить о том, что друзья не едят?",
+          "tip_ru": "Обратись ко всей группе, например Sagt mir bitte, was ihr nicht esst."
+        }
+      ]
+    },
+    {
+      "id": "A2.13.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Ты отреагировал с пониманием?",
+          "tip_ru": "Подойдёт Kein Problem."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Ты предложил конкретное время завтра?",
+          "tip_ru": "Укажи morgen и время с um."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Собеседнику понятно, что время нужно подтвердить?",
+          "tip_ru": "Достаточно предложения в форме вопроса. Можно добавить Passt dir das?"
+        }
+      ]
+    },
+    {
+      "id": "A2.14.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Встреча назначена у пути 4 в 9:00?",
+          "tip_ru": "Отдельно укажи um neun an Gleis 4."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Понятно, что 9:15 — время отправления?",
+          "tip_ru": "Используй fährt um 9:15 Uhr ab."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Названа цена 19 €?",
+          "tip_ru": "Добавь стоимость поездки."
+        }
+      ]
+    },
+    {
+      "id": "B1.01.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Понятно, что сначала было трудно?",
+          "tip_ru": "Дай контекст, например Am Anfang fiel es mir schwer …"
+        },
+        {
+          "key": "c2",
+          "question_ru": "Есть конкретный пример помощи?",
+          "tip_ru": "Опиши, кто и что сделал."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Видно, что изменилось после этого?",
+          "tip_ru": "Свяжи помощь с результатом через Seitdem или Dadurch."
+        }
+      ],
+      "prompt_ru": "«Was hat dir am Anfang geholfen?» Напиши в блоге, что сначала было трудно, кто помог и что изменилось."
+    },
+    {
+      "id": "B1.02.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Понятно, кого ты рекомендуешь?",
+          "tip_ru": "Назови человека и объясни, почему на него можно положиться."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Приведён пример из его опыта?",
+          "tip_ru": "Добавь конкретное поручение из прошлого."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Ты уточнил время работы в субботу?",
+          "tip_ru": "Спроси, к какому часу нужно прийти."
+        }
+      ]
+    },
+    {
+      "id": "B1.03.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Указано, что отопление в спальне не работает со вчерашнего дня?",
+          "tip_ru": "Проверь im Schlafzimmer и seit gestern."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Названо последствие?",
+          "tip_ru": "Опиши, к чему привела поломка."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Ты вежливо попросил назначить ремонт?",
+          "tip_ru": "Запроси дату визита через Könnten Sie …?"
+        }
+      ]
+    },
+    {
+      "id": "B1.04.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Ты рекомендуешь прямой поезд?",
+          "tip_ru": "Назови den direkten Zug."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Отправление в 11:00 с пути 6?",
+          "tip_ru": "Сверь um elf и von Gleis sechs."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Понятно, что потеря пересадки в Брюле возможна, но не гарантирована?",
+          "tip_ru": "Передай риск с помощью wahrscheinlich или könnte."
+        }
+      ]
+    },
+    {
+      "id": "B1.05.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Понятно, достаточно ли, по-твоему, одного телефона?",
+          "tip_ru": "Сформулируй своё мнение прямо или через пример ограничения."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Назван плюс занятий с телефона?",
+          "tip_ru": "Приведи удобную ситуацию использования."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Ты предложил дополнительное занятие?",
+          "tip_ru": "Дай конкретный вариант, например разговорную встречу."
+        }
+      ]
+    },
+    {
+      "id": "B1.06.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Есть благодарность за приглашение?",
+          "tip_ru": "Поблагодари за die Einladung."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Встреча подтверждена на четверг в 14:00?",
+          "tip_ru": "Проверь Donnerstag и 14 Uhr."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Ты спросил, какие документы принести?",
+          "tip_ru": "Например, Welche Unterlagen soll ich mitbringen?"
+        }
+      ]
+    },
+    {
+      "id": "B1.07.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Ты вежливо указал, что вина пока не доказана?",
+          "tip_ru": "Подойдёт Das wissen wir noch nicht."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Ты назвал только то, что видел сам?",
+          "tip_ru": "Отдели наблюдение от догадки."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Ты предложил поискать свидетелей?",
+          "tip_ru": "Уточни, кого можно расспросить."
+        }
+      ]
+    },
+    {
+      "id": "B1.08.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Назван вход через Gartenstraße с понедельника?",
+          "tip_ru": "Сверь ab Montag и über die Gartenstraße."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Открытие в четверг обозначено как предварительное?",
+          "tip_ru": "Сохрани оговорку wahrscheinlich."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Соседи знают, где и когда проверить изменения?",
+          "tip_ru": "Назови объявление в среду — am Mittwoch и Aushang."
+        }
+      ]
+    },
+    {
+      "id": "B1.09.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Понятно, что о сокращении часов сообщила владелица?",
+          "tip_ru": "Укажи источник, например Nach Aussage der Besitzerin …"
+        },
+        {
+          "key": "c2",
+          "question_ru": "Ты отметил, что точные часы пока неизвестны?",
+          "tip_ru": "Напиши, какие сведения ещё не подтверждены."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Ты подсказал, где проверить новости?",
+          "tip_ru": "Предложи уточнить сведения в самом кафе."
+        }
+      ]
+    },
+    {
+      "id": "B1.10.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Ты предложил конкретный вариант возврата стаканов?",
+          "tip_ru": "Обозначь, нужен ли залог, или предложи другую схему."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Ты объяснил, почему это поможет?",
+          "tip_ru": "Свяжи решение с ожидаемым результатом."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Есть способ проверить результат?",
+          "tip_ru": "Укажи измеримый показатель, например долю возвращённых стаканов."
+        }
+      ]
+    },
+    {
+      "id": "B1.11.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Есть номер R17 и обе суммы — 80 € и 48 €?",
+          "tip_ru": "Раздели фактическое списание и верную сумму."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Разница указана верно?",
+          "tip_ru": "80 минус 48 даёт 32 евро."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Ты попросил вернуть переплату?",
+          "tip_ru": "Подойдёт Bitte erstatten Sie uns die Differenz."
+        }
+      ],
+      "prompt_ru": "Напиши в прокат по счёту R17. Списали 80 € вместо 48 €. Укажи обе суммы, вычисли разницу и попроси вернуть её."
+    },
+    {
+      "id": "B1.12.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Назван конкретный день?",
+          "tip_ru": "Укажи день или дату нужной смены."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Ты попросил подменить тебя?",
+          "tip_ru": "Уточни, какую работу нужно взять на себя."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Ты объяснил причину?",
+          "tip_ru": "Напиши, почему сам не сможешь выйти."
+        }
+      ]
+    },
+    {
+      "id": "B1.13.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Есть позиция и пример из жизни двора?",
+          "tip_ru": "Свяжи своё мнение с конкретной ситуацией."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Учтено возражение?",
+          "tip_ru": "Укажи, кому и почему запрет может помешать."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Предложено исключение?",
+          "tip_ru": "Уточни, в каких случаях разрешить въезд."
+        }
+      ]
+    },
+    {
+      "id": "B1.14.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Ты назвал конкретный понятный фрагмент?",
+          "tip_ru": "Упомяни эпизод или пример из выступления."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Есть уточняющий вопрос?",
+          "tip_ru": "Спроси об одной недостающей детали."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Ты объяснил важность ответа?",
+          "tip_ru": "Напиши, на какое решение повлияет эта деталь."
+        }
+      ]
+    },
+    {
+      "id": "B1.15.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Встреча начинается в 16:00, а Бен у входа с 17:00?",
+          "tip_ru": "Отдели время начала от времени смены."
+        },
+        {
+          "key": "c2",
+          "question_ru": "На случай дождя указан зал?",
+          "tip_ru": "Например, Falls es regnet, gehen wir in den Saal."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Ты обратился к Лее за подтверждением, что у неё есть ключ?",
+          "tip_ru": "Назови Лею и спроси про Schlüssel."
+        }
+      ]
+    },
+    {
+      "id": "B1.16.08",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Названы начало в 17:00 и перерыв в 18:00?",
+          "tip_ru": "Передай оба условия группы раздельно."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Ты предложил занятие на время перерыва?",
+          "tip_ru": "Назови конкретное мероприятие."
+        },
+        {
+          "key": "c3",
+          "question_ru": "У организаторов запрошено решение?",
+          "tip_ru": "Попроси подтвердить план или выбрать другой вариант."
+        }
+      ]
+    },
+    {
+      "id": "A0.check.6",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "В анкете стоит фамилия Mai?",
+          "tip_ru": "Сверь написание фамилии с карточкой."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Указан стол 5?",
+          "tip_ru": "В поле Tisch должна стоять цифра 5."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Есть прощание с Томом?",
+          "tip_ru": "Например, Tschüss, Tom!"
+        }
+      ]
+    },
+    {
+      "id": "A1.check.6",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Ты указал вымышленные имя и телефон?",
+          "tip_ru": "Используй данные придуманного участника."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Понятно, что ты записываешься на встречу книжного клуба?",
+          "tip_ru": "Укажи Buchclub и желание участвовать."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Ты спросил, можно ли взять друга?",
+          "tip_ru": "Подойдёт Kann ich einen Freund mitbringen?"
+        }
+      ],
+      "prompt_ru": "Напиши письмо для записи в книжный клуб. Укажи вымышленные имя и телефон. Спроси, можно ли прийти с другом."
+    },
+    {
+      "id": "A2.check.6",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Ты подтвердил участие в воскресенье?",
+          "tip_ru": "Сообщи Йонасу, что готов помочь."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Указано, с какого времени ты свободен?",
+          "tip_ru": "Назови точное время начала помощи."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Ты спросил, нужна ли помощь после продажи?",
+          "tip_ru": "Уточни, нужна ли помощь с уборкой после 15:00."
+        },
+        {
+          "key": "c4",
+          "question_ru": "В сообщении от 30 до 45 слов?",
+          "tip_ru": "Добавь нужные подробности или сократи повторы."
+        }
+      ]
+    },
+    {
+      "id": "B1.check.6",
+      "checks": [
+        {
+          "key": "c1",
+          "question_ru": "Ты объяснил, зачем менять выдачу вещей?",
+          "tip_ru": "Напиши, как это поможет поздним посетителям."
+        },
+        {
+          "key": "c2",
+          "question_ru": "Учтена нехватка места и предложен способ проверить идею?",
+          "tip_ru": "Укажи способ хранения и что поможет оценить результат."
+        },
+        {
+          "key": "c3",
+          "question_ru": "Есть конкретное время твоей помощи?",
+          "tip_ru": "Выбери промежуток между 18 и 20 часами."
+        },
+        {
+          "key": "c4",
+          "question_ru": "Текст содержит от 80 до 100 слов?",
+          "tip_ru": "При необходимости добавь пример или убери повторы."
+        }
+      ]
+    }
+  ]
+}

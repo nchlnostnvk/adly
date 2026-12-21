@@ -1,0 +1,2954 @@
+{
+  "version": "05.1",
+  "base_version": "0.1.0",
+  "addon_revision": "02R.1",
+  "pilot_revision": "03.1",
+  "daily_version": "04.1",
+  "grammar_audio_version": "04R.1",
+  "route": [
+    "A0.01",
+    "A0.02",
+    "A0.03",
+    "A0.04",
+    "A0.check",
+    "A1.01",
+    "A1.02",
+    "A1.03",
+    "A1.04",
+    "A1.05",
+    "A1.06",
+    "A1.07",
+    "A1.08",
+    "A1.09",
+    "A1.10",
+    "A1.11",
+    "A1.12",
+    "A1.check"
+  ],
+  "words": [
+    {
+      "id": "a1_brother",
+      "module_id": "A1.02",
+      "lexicon_index": 0,
+      "de": "der Bruder, die Brüder",
+      "ru": "брат, братья",
+      "example_de": "Das ist mein Bruder.",
+      "example_ru": "Это мой брат.",
+      "rule_id": "a1_mine",
+      "audio_path": "audio/words/a1_brother.wav",
+      "spoken_de": "der Bruder, die Brüder"
+    },
+    {
+      "id": "a1_sister",
+      "module_id": "A1.02",
+      "lexicon_index": 1,
+      "de": "die Schwester, die Schwestern",
+      "ru": "сестра, сёстры",
+      "example_de": "Das ist meine Schwester.",
+      "example_ru": "Это моя сестра.",
+      "rule_id": "a1_mine",
+      "audio_path": "audio/words/a1_sister.wav",
+      "spoken_de": "die Schwester, die Schwestern"
+    },
+    {
+      "id": "a1_book",
+      "module_id": "A1.02",
+      "lexicon_index": 2,
+      "de": "das Buch, die Bücher",
+      "ru": "книга, книги",
+      "example_de": "Wo ist mein Buch?",
+      "example_ru": "Где моя книга?",
+      "rule_id": "a1_mine",
+      "audio_path": "audio/words/a1_book.wav",
+      "spoken_de": "das Buch, die Bücher"
+    },
+    {
+      "id": "a1_bag",
+      "module_id": "A1.02",
+      "lexicon_index": 3,
+      "de": "die Tasche, die Taschen",
+      "ru": "сумка, сумки",
+      "example_de": "Das ist Miras Tasche.",
+      "example_ru": "Это сумка Миры.",
+      "rule_id": "a1_mine",
+      "audio_path": "audio/words/a1_bag.wav",
+      "spoken_de": "die Tasche, die Taschen"
+    },
+    {
+      "id": "a1_coffee",
+      "module_id": "A1.03",
+      "lexicon_index": 0,
+      "de": "der Kaffee, die Kaffees",
+      "ru": "кофе, порции кофе",
+      "example_de": "Ich möchte einen Kaffee.",
+      "example_ru": "Я хочу кофе.",
+      "rule_id": "a1_breakfast",
+      "audio_path": "audio/words/a1_coffee.wav",
+      "spoken_de": "der Kaffee, die Kaffees"
+    },
+    {
+      "id": "a1_roll",
+      "module_id": "A1.03",
+      "lexicon_index": 1,
+      "de": "das Brötchen, die Brötchen",
+      "ru": "булочка, булочки",
+      "example_de": "Ich möchte ein Brötchen.",
+      "example_ru": "Я хочу булочку.",
+      "rule_id": "a1_breakfast",
+      "audio_path": "audio/words/a1_roll.wav",
+      "spoken_de": "das Brötchen, die Brötchen"
+    },
+    {
+      "id": "a1_milk",
+      "module_id": "A1.03",
+      "lexicon_index": 2,
+      "de": "die Milch",
+      "ru": "молоко",
+      "example_de": "Den Kaffee bitte mit Milch.",
+      "example_ru": "Кофе с молоком, пожалуйста.",
+      "rule_id": "a1_breakfast",
+      "audio_path": "audio/words/a1_milk.wav",
+      "spoken_de": "die Milch"
+    },
+    {
+      "id": "a1_no_sugar",
+      "module_id": "A1.03",
+      "lexicon_index": 3,
+      "de": "ohne Zucker",
+      "ru": "без сахара",
+      "example_de": "Einen Tee ohne Zucker, bitte.",
+      "example_ru": "Чай без сахара, пожалуйста.",
+      "rule_id": "a1_breakfast",
+      "audio_path": "audio/words/a1_no_sugar.wav",
+      "spoken_de": "ohne Zucker"
+    },
+    {
+      "id": "a1_apple",
+      "module_id": "A1.04",
+      "lexicon_index": 0,
+      "de": "der Apfel, die Äpfel",
+      "ru": "яблоко, яблоки",
+      "example_de": "Die Äpfel sind frisch.",
+      "example_ru": "Яблоки свежие.",
+      "rule_id": "a1_prices",
+      "audio_path": "audio/words/a1_apple.wav",
+      "spoken_de": "der Apfel, die Äpfel"
+    },
+    {
+      "id": "a1_kilo",
+      "module_id": "A1.04",
+      "lexicon_index": 1,
+      "de": "das Kilo, die Kilos",
+      "ru": "килограмм, килограммы",
+      "example_de": "Ein Kilo Birnen, bitte.",
+      "example_ru": "Килограмм груш, пожалуйста.",
+      "rule_id": "a1_prices",
+      "audio_path": "audio/words/a1_kilo.wav",
+      "spoken_de": "das Kilo, die Kilos"
+    },
+    {
+      "id": "a1_price",
+      "module_id": "A1.04",
+      "lexicon_index": 2,
+      "de": "Was kostet …?",
+      "ru": "Сколько стоит …?",
+      "example_de": "Was kostet ein Kilo Äpfel?",
+      "example_ru": "Сколько стоит килограмм яблок?",
+      "rule_id": "a1_prices",
+      "audio_path": "audio/words/a1_price.wav",
+      "spoken_de": "Was kostet das?"
+    },
+    {
+      "id": "a1_total",
+      "module_id": "A1.04",
+      "lexicon_index": 3,
+      "de": "zusammen",
+      "ru": "вместе, всего",
+      "example_de": "Das macht zusammen vier Euro zwanzig.",
+      "example_ru": "Всего четыре евро двадцать центов.",
+      "rule_id": "a1_prices",
+      "audio_path": "audio/words/a1_total.wav",
+      "spoken_de": "zusammen"
+    },
+    {
+      "id": "a1_monday",
+      "module_id": "A1.05",
+      "lexicon_index": 0,
+      "de": "am Montag",
+      "ru": "в понедельник",
+      "example_de": "Am Montag habe ich Zeit.",
+      "example_ru": "В понедельник у меня есть время.",
+      "rule_id": "a1_clock",
+      "audio_path": "audio/words/a1_monday.wav",
+      "spoken_de": "am Montag"
+    },
+    {
+      "id": "a1_friday",
+      "module_id": "A1.05",
+      "lexicon_index": 1,
+      "de": "am Freitag",
+      "ru": "в пятницу",
+      "example_de": "Wir kommen am Freitag.",
+      "example_ru": "Мы придём в пятницу.",
+      "rule_id": "a1_clock",
+      "audio_path": "audio/words/a1_friday.wav",
+      "spoken_de": "am Freitag"
+    },
+    {
+      "id": "a1_seven",
+      "module_id": "A1.05",
+      "lexicon_index": 2,
+      "de": "um sieben",
+      "ru": "в семь",
+      "example_de": "Der Kurs beginnt um sieben.",
+      "example_ru": "Курс начинается в семь.",
+      "rule_id": "a1_clock",
+      "audio_path": "audio/words/a1_seven.wav",
+      "spoken_de": "um sieben"
+    },
+    {
+      "id": "a1_half",
+      "module_id": "A1.05",
+      "lexicon_index": 3,
+      "de": "halb acht",
+      "ru": "половина восьмого",
+      "example_de": "Wir treffen uns um halb acht.",
+      "example_ru": "Мы встречаемся в половине восьмого.",
+      "rule_id": "a1_clock",
+      "audio_path": "audio/A1.05.03_0.wav",
+      "spoken_de": "halb acht"
+    },
+    {
+      "id": "a1_rise",
+      "module_id": "A1.06",
+      "lexicon_index": 0,
+      "de": "aufstehen",
+      "ru": "вставать",
+      "example_de": "Ich stehe um acht auf.",
+      "example_ru": "Я встаю в восемь.",
+      "rule_id": "a1_morning",
+      "audio_path": "audio/A1.06.03_0.wav",
+      "spoken_de": "aufstehen"
+    },
+    {
+      "id": "a1_breakfast",
+      "module_id": "A1.06",
+      "lexicon_index": 1,
+      "de": "frühstücken",
+      "ru": "завтракать",
+      "example_de": "Wir frühstücken zusammen.",
+      "example_ru": "Мы завтракаем вместе.",
+      "rule_id": "a1_morning",
+      "audio_path": "audio/A1.06.03_2.wav",
+      "spoken_de": "frühstücken"
+    },
+    {
+      "id": "a1_work",
+      "module_id": "A1.06",
+      "lexicon_index": 2,
+      "de": "arbeiten",
+      "ru": "работать",
+      "example_de": "Ich arbeite bis vier.",
+      "example_ru": "Я работаю до четырёх.",
+      "rule_id": "a1_morning",
+      "audio_path": "audio/words/a1_work.wav",
+      "spoken_de": "arbeiten"
+    },
+    {
+      "id": "a1_shop",
+      "module_id": "A1.06",
+      "lexicon_index": 3,
+      "de": "einkaufen",
+      "ru": "делать покупки",
+      "example_de": "Nach der Arbeit kaufe ich ein.",
+      "example_ru": "После работы я иду за покупками.",
+      "rule_id": "a1_morning",
+      "audio_path": "audio/A1.06.03_1.wav",
+      "spoken_de": "einkaufen"
+    },
+    {
+      "id": "a1_straight",
+      "module_id": "A1.07",
+      "lexicon_index": 0,
+      "de": "geradeaus",
+      "ru": "прямо",
+      "example_de": "Gehen Sie geradeaus.",
+      "example_ru": "Идите прямо.",
+      "rule_id": "a1_directions",
+      "audio_path": "audio/A1.07.03_2.wav",
+      "spoken_de": "geradeaus"
+    },
+    {
+      "id": "a1_left",
+      "module_id": "A1.07",
+      "lexicon_index": 1,
+      "de": "links",
+      "ru": "налево",
+      "example_de": "Dann nach links.",
+      "example_ru": "Затем налево.",
+      "rule_id": "a1_directions",
+      "audio_path": "audio/A1.07.03_1.wav",
+      "spoken_de": "links"
+    },
+    {
+      "id": "a1_right",
+      "module_id": "A1.07",
+      "lexicon_index": 2,
+      "de": "rechts",
+      "ru": "направо",
+      "example_de": "Die Post ist rechts.",
+      "example_ru": "Почта справа.",
+      "rule_id": "a1_directions",
+      "audio_path": "audio/A1.07.03_0.wav",
+      "spoken_de": "rechts"
+    },
+    {
+      "id": "a1_station",
+      "module_id": "A1.07",
+      "lexicon_index": 3,
+      "de": "der Bahnhof, die Bahnhöfe",
+      "ru": "вокзал, вокзалы",
+      "example_de": "Wie komme ich zum Bahnhof?",
+      "example_ru": "Как мне пройти на вокзал?",
+      "rule_id": "a1_directions",
+      "audio_path": "audio/words/a1_station.wav",
+      "spoken_de": "der Bahnhof, die Bahnhöfe"
+    },
+    {
+      "id": "a1_ticket",
+      "module_id": "A1.08",
+      "lexicon_index": 0,
+      "de": "die Fahrkarte, die Fahrkarten",
+      "ru": "билет, билеты",
+      "example_de": "Eine Fahrkarte nach Bonn, bitte.",
+      "example_ru": "Билет до Бонна, пожалуйста.",
+      "rule_id": "a1_train",
+      "audio_path": "audio/words/a1_ticket.wav",
+      "spoken_de": "die Fahrkarte, die Fahrkarten"
+    },
+    {
+      "id": "a1_one_way",
+      "module_id": "A1.08",
+      "lexicon_index": 1,
+      "de": "einfach",
+      "ru": "в одну сторону",
+      "example_de": "Einfach nach Berlin, bitte.",
+      "example_ru": "В одну сторону до Берлина, пожалуйста.",
+      "rule_id": "a1_train",
+      "audio_path": "audio/words/a1_one_way.wav",
+      "spoken_de": "einfach"
+    },
+    {
+      "id": "a1_round_trip",
+      "module_id": "A1.08",
+      "lexicon_index": 2,
+      "de": "hin und zurück",
+      "ru": "туда и обратно",
+      "example_de": "Hin und zurück, bitte.",
+      "example_ru": "Туда и обратно, пожалуйста.",
+      "rule_id": "a1_train",
+      "audio_path": "audio/words/a1_round_trip.wav",
+      "spoken_de": "hin und zurück"
+    },
+    {
+      "id": "a1_track",
+      "module_id": "A1.08",
+      "lexicon_index": 3,
+      "de": "das Gleis, die Gleise",
+      "ru": "путь, пути",
+      "example_de": "Ich fahre mit dem Zug von Gleis drei.",
+      "example_ru": "Я еду поездом с третьего пути.",
+      "rule_id": "a1_train",
+      "audio_path": "audio/words/a1_track.wav",
+      "spoken_de": "das Gleis, die Gleise"
+    },
+    {
+      "id": "a1_key",
+      "module_id": "A1.09",
+      "lexicon_index": 0,
+      "de": "der Schlüssel, die Schlüssel",
+      "ru": "ключ, ключи",
+      "example_de": "Wo ist der Schlüssel?",
+      "example_ru": "Где ключ?",
+      "rule_id": "a1_location",
+      "audio_path": "audio/words/a1_key.wav",
+      "spoken_de": "der Schlüssel, die Schlüssel"
+    },
+    {
+      "id": "a1_table",
+      "module_id": "A1.09",
+      "lexicon_index": 1,
+      "de": "der Tisch, die Tische",
+      "ru": "стол, столы",
+      "example_de": "Die Tasche liegt auf dem Tisch.",
+      "example_ru": "Сумка лежит на столе.",
+      "rule_id": "a1_location",
+      "audio_path": "audio/words/a1_table.wav",
+      "spoken_de": "der Tisch, die Tische"
+    },
+    {
+      "id": "a1_kitchen",
+      "module_id": "A1.09",
+      "lexicon_index": 2,
+      "de": "die Küche, die Küchen",
+      "ru": "кухня, кухни",
+      "example_de": "Der Tisch steht in der Küche.",
+      "example_ru": "Стол стоит на кухне.",
+      "rule_id": "a1_location",
+      "audio_path": "audio/words/a1_kitchen.wav",
+      "spoken_de": "die Küche, die Küchen"
+    },
+    {
+      "id": "a1_chair",
+      "module_id": "A1.09",
+      "lexicon_index": 3,
+      "de": "unter dem Stuhl",
+      "ru": "под стулом",
+      "example_de": "Das Buch liegt unter dem Stuhl.",
+      "example_ru": "Книга лежит под стулом.",
+      "rule_id": "a1_location",
+      "audio_path": "audio/words/a1_chair.wav",
+      "spoken_de": "unter dem Stuhl"
+    },
+    {
+      "id": "a1_cinema",
+      "module_id": "A1.10",
+      "lexicon_index": 0,
+      "de": "ins Kino gehen",
+      "ru": "идти в кино",
+      "example_de": "Kannst du heute ins Kino gehen?",
+      "example_ru": "Можешь сегодня пойти в кино?",
+      "rule_id": "a1_plans",
+      "audio_path": "audio/words/a1_cinema.wav",
+      "spoken_de": "ins Kino gehen"
+    },
+    {
+      "id": "a1_walk",
+      "module_id": "A1.10",
+      "lexicon_index": 1,
+      "de": "spazieren gehen",
+      "ru": "идти гулять",
+      "example_de": "Wir können morgen spazieren gehen.",
+      "example_ru": "Мы можем завтра пойти гулять.",
+      "rule_id": "a1_plans",
+      "audio_path": "audio/words/a1_walk.wav",
+      "spoken_de": "spazieren gehen"
+    },
+    {
+      "id": "a1_sorry",
+      "module_id": "A1.10",
+      "lexicon_index": 2,
+      "de": "leider",
+      "ru": "к сожалению",
+      "example_de": "Heute geht es leider nicht.",
+      "example_ru": "Сегодня, к сожалению, не получится.",
+      "rule_id": "a1_plans",
+      "audio_path": "audio/words/a1_sorry.wav",
+      "spoken_de": "leider"
+    },
+    {
+      "id": "a1_glad",
+      "module_id": "A1.10",
+      "lexicon_index": 3,
+      "de": "gern",
+      "ru": "охотно",
+      "example_de": "Ja, gern!",
+      "example_ru": "Да, с удовольствием!",
+      "rule_id": "a1_plans",
+      "audio_path": "audio/words/a1_glad.wav",
+      "spoken_de": "gern"
+    },
+    {
+      "id": "a1_appointment",
+      "module_id": "A1.11",
+      "lexicon_index": 0,
+      "de": "der Termin, die Termine",
+      "ru": "встреча по записи, встречи",
+      "example_de": "Haben Sie morgen einen Termin frei?",
+      "example_ru": "У вас есть свободное время для записи на завтра?",
+      "rule_id": "a1_appointment",
+      "audio_path": "audio/words/a1_appointment.wav",
+      "spoken_de": "der Termin, die Termine"
+    },
+    {
+      "id": "a1_head",
+      "module_id": "A1.11",
+      "lexicon_index": 1,
+      "de": "der Kopf, die Köpfe",
+      "ru": "голова, головы",
+      "example_de": "Mir tut der Kopf weh.",
+      "example_ru": "У меня болит голова.",
+      "rule_id": "a1_appointment",
+      "audio_path": "audio/words/a1_head.wav",
+      "spoken_de": "der Kopf, die Köpfe"
+    },
+    {
+      "id": "a1_throat",
+      "module_id": "A1.11",
+      "lexicon_index": 2,
+      "de": "Halsschmerzen",
+      "ru": "боль в горле",
+      "example_de": "Ich habe Halsschmerzen.",
+      "example_ru": "У меня болит горло.",
+      "rule_id": "a1_appointment",
+      "audio_path": "audio/words/a1_throat.wav",
+      "spoken_de": "Halsschmerzen"
+    },
+    {
+      "id": "a1_afternoon",
+      "module_id": "A1.11",
+      "lexicon_index": 3,
+      "de": "heute Nachmittag",
+      "ru": "сегодня после обеда",
+      "example_de": "Heute Nachmittag habe ich Zeit.",
+      "example_ru": "Сегодня после обеда у меня есть время.",
+      "rule_id": "a1_appointment",
+      "audio_path": "audio/words/a1_afternoon.wav",
+      "spoken_de": "heute Nachmittag"
+    },
+    {
+      "id": "a1_course",
+      "module_id": "A1.12",
+      "lexicon_index": 0,
+      "de": "der Kurs, die Kurse",
+      "ru": "курс, курсы",
+      "example_de": "Wann beginnt der Kurs?",
+      "example_ru": "Когда начинается курс?",
+      "rule_id": "a1_course",
+      "audio_path": "audio/words/a1_course.wav",
+      "spoken_de": "der Kurs, die Kurse"
+    },
+    {
+      "id": "a1_register",
+      "module_id": "A1.12",
+      "lexicon_index": 1,
+      "de": "sich anmelden",
+      "ru": "записываться",
+      "example_de": "Ich möchte mich für den Kurs anmelden.",
+      "example_ru": "Я хочу записаться на курс.",
+      "rule_id": "a1_course",
+      "audio_path": "audio/words/a1_register.wav",
+      "spoken_de": "sich anmelden"
+    },
+    {
+      "id": "a1_bring",
+      "module_id": "A1.12",
+      "lexicon_index": 2,
+      "de": "mitbringen",
+      "ru": "приносить с собой",
+      "example_de": "Was muss ich mitbringen?",
+      "example_ru": "Что мне нужно принести с собой?",
+      "rule_id": "a1_course",
+      "audio_path": "audio/A1.12.03_0.wav",
+      "spoken_de": "mitbringen"
+    },
+    {
+      "id": "a1_free",
+      "module_id": "A1.12",
+      "lexicon_index": 3,
+      "de": "frei",
+      "ru": "свободно",
+      "example_de": "Ist noch ein Platz frei?",
+      "example_ru": "Ещё есть свободное место?",
+      "rule_id": "a1_course",
+      "audio_path": "audio/words/a1_free.wav",
+      "spoken_de": "frei"
+    }
+  ],
+  "rules": [
+    {
+      "id": "a1_mine",
+      "module_id": "A1.02",
+      "category": "grammar",
+      "title_ru": "Чьи это вещи?",
+      "body_ru": "Учи существительное с артиклем и множественным числом. В именительном падеже der и das дают mein, а die даёт meine. Во множественном числе тоже meine. Принадлежность можно показать именем с окончанием -s. Bens Tasche — сумка Бена.",
+      "examples": [
+        {
+          "de": "Das ist mein Bruder.",
+          "ru": "Это мой брат."
+        },
+        {
+          "de": "Das ist meine Schwester.",
+          "ru": "Это моя сестра."
+        }
+      ],
+      "practice": {
+        "id": "practice.a1_mine",
+        "prompt": "Das sind ___ Bücher.",
+        "choices": [
+          "mein",
+          "meine",
+          "meinen"
+        ],
+        "correct_index": 1,
+        "explanation_ru": "Bücher стоит во множественном числе. Здесь подходит meine."
+      }
+    },
+    {
+      "id": "sound_mine",
+      "module_id": "A1.02",
+      "category": "phonetics",
+      "title_ru": "Гласные u и ü",
+      "body_ru": "Сравни Bruder и Brüder. Для ü сохрани округление губ, как при u, и перемести язык вперёд. Сравни также Buch и Bücher.",
+      "examples": [
+        {
+          "de": "Das ist mein Bruder.",
+          "ru": "Это мой брат."
+        },
+        {
+          "de": "Ich habe zwei Brüder.",
+          "ru": "У меня два брата."
+        }
+      ],
+      "practice": {
+        "id": "practice.sound_mine",
+        "prompt": "В какой паре сначала слышно u, затем ü?",
+        "choices": [
+          "Bücher – Buch",
+          "Brüder – Bücher",
+          "Buch – Bücher"
+        ],
+        "correct_index": 2,
+        "explanation_ru": "В Buch слышно u, во множественном числе Bücher — ü."
+      }
+    },
+    {
+      "id": "a1_breakfast",
+      "module_id": "A1.03",
+      "category": "grammar",
+      "title_ru": "Заказ в кафе",
+      "body_ru": "После ich möchte предмет заказа обычно стоит в Akkusativ. Для der это einen или keinen, для die — eine или keine, для das — ein или kein.",
+      "examples": [
+        {
+          "de": "Ich möchte einen Kaffee.",
+          "ru": "Я хочу кофе."
+        },
+        {
+          "de": "Ich möchte ein Brötchen.",
+          "ru": "Я хочу булочку."
+        }
+      ],
+      "practice": {
+        "id": "practice.a1_breakfast",
+        "prompt": "Ich möchte ___ Brötchen.",
+        "choices": [
+          "ein",
+          "einen",
+          "eine"
+        ],
+        "correct_index": 0,
+        "explanation_ru": "Brötchen среднего рода. В заказе форма ein сохраняется."
+      }
+    },
+    {
+      "id": "sound_breakfast",
+      "module_id": "A1.03",
+      "category": "phonetics",
+      "title_ru": "Мягкий ch в Milch и möchte",
+      "body_ru": "В Milch и möchte пропусти воздух между серединой языка и нёбом. После ch в Milch нет дополнительного гласного. В Zucker в начале слышится [ts].",
+      "examples": [
+        {
+          "de": "Mit Milch, bitte.",
+          "ru": "С молоком, пожалуйста."
+        },
+        {
+          "de": "Ich möchte einen Tee.",
+          "ru": "Я хочу чай."
+        }
+      ],
+      "practice": {
+        "id": "practice.sound_breakfast",
+        "prompt": "Где слышен такой же ch, как в ich?",
+        "choices": [
+          "Zucker",
+          "Milch",
+          "Kaffee"
+        ],
+        "correct_index": 1,
+        "explanation_ru": "В Milch и ich слышно [ç]."
+      }
+    },
+    {
+      "id": "a1_prices",
+      "module_id": "A1.04",
+      "category": "grammar",
+      "title_ru": "Числа, вес и цена",
+      "body_ru": "От 21 до 99 у чисел с единицами сначала звучат единицы. Vierundzwanzig — 24. Сравни vierzehn и vierzig. С деньгами два числа часто означают евро и центы.",
+      "examples": [
+        {
+          "de": "Was kostet ein Kilo Äpfel?",
+          "ru": "Сколько стоит килограмм яблок?"
+        },
+        {
+          "de": "Das macht zusammen vier Euro zwanzig.",
+          "ru": "Всего четыре евро двадцать центов."
+        }
+      ],
+      "practice": {
+        "id": "practice.a1_prices",
+        "prompt": "Как записать dreiundvierzig?",
+        "choices": [
+          "34",
+          "43",
+          "13"
+        ],
+        "correct_index": 1,
+        "explanation_ru": "Сначала drei, затем vierzig. Это 3 и 40, вместе 43."
+      }
+    },
+    {
+      "id": "sound_prices",
+      "module_id": "A1.04",
+      "category": "phonetics",
+      "title_ru": "Как различить vierzehn и vierzig",
+      "body_ru": "Вслушайся в конец слова. В vierzehn слышно zehn, в vierzig — zig. В vierundzwanzig единицы звучат перед десятками.",
+      "examples": [
+        {
+          "de": "Das kostet vierzehn Euro.",
+          "ru": "Это стоит четырнадцать евро."
+        },
+        {
+          "de": "Das kostet vierzig Euro.",
+          "ru": "Это стоит сорок евро."
+        }
+      ],
+      "practice": {
+        "id": "practice.sound_prices",
+        "prompt": "Какое слово оканчивается на -zehn?",
+        "choices": [
+          "vierundzwanzig",
+          "vierzig",
+          "vierzehn"
+        ],
+        "correct_index": 2,
+        "explanation_ru": "Четырнадцать звучит как vierzehn."
+      }
+    },
+    {
+      "id": "a1_clock",
+      "module_id": "A1.05",
+      "category": "grammar",
+      "title_ru": "День и время встречи",
+      "body_ru": "Am соединяет фразу с днём, um — с точным временем. Halb acht означает половину восьмого, то есть 7:30 или 19:30 по контексту.",
+      "examples": [
+        {
+          "de": "Wir kommen am Freitag.",
+          "ru": "Мы придём в пятницу."
+        },
+        {
+          "de": "Wir treffen uns um halb acht.",
+          "ru": "Мы встречаемся в половине восьмого."
+        }
+      ],
+      "practice": {
+        "id": "practice.a1_clock",
+        "prompt": "Wann? ___ Dienstag um acht.",
+        "choices": [
+          "Am",
+          "Um",
+          "Im"
+        ],
+        "correct_index": 0,
+        "explanation_ru": "Для дня недели выбери am. Время вводит um."
+      }
+    },
+    {
+      "id": "sound_clock",
+      "module_id": "A1.05",
+      "category": "phonetics",
+      "title_ru": "Конец слова halb",
+      "body_ru": "На конце halb буква b звучит как [p]. Сравни halb acht и acht Uhr. В первом случае до восьми ещё полчаса.",
+      "examples": [
+        {
+          "de": "Es ist halb acht.",
+          "ru": "Сейчас половина восьмого."
+        },
+        {
+          "de": "Es ist halb neun.",
+          "ru": "Сейчас половина девятого."
+        }
+      ],
+      "practice": {
+        "id": "practice.sound_clock",
+        "prompt": "Как звучит b на конце halb?",
+        "choices": [
+          "[b]",
+          "[p]",
+          "[f]"
+        ],
+        "correct_index": 1,
+        "explanation_ru": "В конце слова звонкий согласный оглушается."
+      }
+    },
+    {
+      "id": "a1_morning",
+      "module_id": "A1.06",
+      "category": "grammar",
+      "title_ru": "Отделяемые приставки",
+      "body_ru": "У aufstehen спрягаемая часть стоит на второй позиции, приставка уходит в конец. Um sieben занимает одну позицию. Сначала идёт zuerst, затем dann, в конце zum Schluss.",
+      "examples": [
+        {
+          "de": "Ich stehe um acht auf.",
+          "ru": "Я встаю в восемь."
+        },
+        {
+          "de": "Nach der Arbeit kaufe ich ein.",
+          "ru": "После работы я иду за покупками."
+        }
+      ],
+      "practice": {
+        "id": "practice.a1_morning",
+        "prompt": "Um acht kaufe ich ___.",
+        "choices": [
+          "auf",
+          "um",
+          "ein"
+        ],
+        "correct_index": 2,
+        "explanation_ru": "У einkaufen приставка ein переходит в конец предложения."
+      }
+    },
+    {
+      "id": "sound_morning",
+      "module_id": "A1.06",
+      "category": "phonetics",
+      "title_ru": "Ударение в aufstehen и einkaufen",
+      "body_ru": "В инфинитиве выдели голосом отделяемую приставку. В aufstehen ударение падает на auf, в einkaufen — на ein.",
+      "examples": [
+        {
+          "de": "Ich muss früh aufstehen.",
+          "ru": "Мне нужно рано встать."
+        },
+        {
+          "de": "Wir gehen einkaufen.",
+          "ru": "Мы идём за покупками."
+        }
+      ],
+      "practice": {
+        "id": "practice.sound_morning",
+        "prompt": "Какую часть выделить в einkaufen?",
+        "choices": [
+          "ein",
+          "kauf",
+          "en"
+        ],
+        "correct_index": 0,
+        "explanation_ru": "В einkaufen ударная приставка ein."
+      }
+    },
+    {
+      "id": "a1_directions",
+      "module_id": "A1.07",
+      "category": "grammar",
+      "title_ru": "Как объяснить дорогу",
+      "body_ru": "В вежливой просьбе ставь глагол перед Sie. Сочетания zum Bahnhof и zur Post удобнее запомнить целиком. В маршруте сначала найди zuerst, затем dann и zum Schluss.",
+      "examples": [
+        {
+          "de": "Gehen Sie geradeaus.",
+          "ru": "Идите прямо."
+        },
+        {
+          "de": "Wie komme ich zum Bahnhof?",
+          "ru": "Как мне пройти на вокзал?"
+        }
+      ],
+      "practice": {
+        "id": "practice.a1_directions",
+        "prompt": "___ Sie bitte nach links!",
+        "choices": [
+          "Geht",
+          "Gehen",
+          "Gehst"
+        ],
+        "correct_index": 1,
+        "explanation_ru": "Вежливая просьба начинается с Gehen Sie."
+      }
+    },
+    {
+      "id": "sound_directions",
+      "module_id": "A1.07",
+      "category": "phonetics",
+      "title_ru": "Конец rechts и links, начало zum",
+      "body_ru": "В rechts и links сохрани согласные до последнего s, без добавочного гласного. В zum буква z звучит как [ts].",
+      "examples": [
+        {
+          "de": "Erst links, dann rechts.",
+          "ru": "Сначала налево, затем направо."
+        },
+        {
+          "de": "Gehen Sie zum Bahnhof.",
+          "ru": "Идите к вокзалу."
+        }
+      ],
+      "practice": {
+        "id": "practice.sound_directions",
+        "prompt": "С какого звука начинается zum?",
+        "choices": [
+          "[s]",
+          "[z]",
+          "[ts]"
+        ],
+        "correct_index": 2,
+        "explanation_ru": "Буква z в zum передаёт [ts]."
+      }
+    },
+    {
+      "id": "a1_train",
+      "module_id": "A1.08",
+      "category": "grammar",
+      "title_ru": "Билет и направление",
+      "body_ru": "Nach ставится перед городом назначения без артикля. Mit требует Dativ. У der Zug после mit получается mit dem Zug.",
+      "examples": [
+        {
+          "de": "Eine Fahrkarte nach Bonn, bitte.",
+          "ru": "Билет до Бонна, пожалуйста."
+        },
+        {
+          "de": "Ich fahre mit dem Zug von Gleis drei.",
+          "ru": "Я еду поездом с третьего пути."
+        }
+      ],
+      "practice": {
+        "id": "practice.a1_train",
+        "prompt": "Ich fahre ___ Hamburg.",
+        "choices": [
+          "nach",
+          "mit",
+          "zum"
+        ],
+        "correct_index": 0,
+        "explanation_ru": "Перед названием города назначения без артикля ставим nach."
+      }
+    },
+    {
+      "id": "sound_train",
+      "module_id": "A1.08",
+      "category": "phonetics",
+      "title_ru": "Как звучит g в Zug и Züge",
+      "body_ru": "В конце Zug буква g передаёт [k]. В Züge за ней идёт гласный, и мы слышим [g]. В Gleis в начале тоже слышно [g].",
+      "examples": [
+        {
+          "de": "Der Zug kommt.",
+          "ru": "Поезд прибывает."
+        },
+        {
+          "de": "Die Züge kommen.",
+          "ru": "Поезда прибывают."
+        }
+      ],
+      "practice": {
+        "id": "practice.sound_train",
+        "prompt": "В каком слове буква g звучит как [k]?",
+        "choices": [
+          "Gleis",
+          "Zug",
+          "Züge"
+        ],
+        "correct_index": 1,
+        "explanation_ru": "В Zug согласный оглушается в конце слова."
+      }
+    },
+    {
+      "id": "a1_location",
+      "module_id": "A1.09",
+      "category": "grammar",
+      "title_ru": "Где лежит вещь?",
+      "body_ru": "Для места после in, auf и unter используй Dativ. Der Tisch превращается в auf dem Tisch, die Küche — в in der Küche. Im объединяет in dem.",
+      "examples": [
+        {
+          "de": "Die Tasche liegt auf dem Tisch.",
+          "ru": "Сумка лежит на столе."
+        },
+        {
+          "de": "Der Tisch steht in der Küche.",
+          "ru": "Стол стоит на кухне."
+        }
+      ],
+      "practice": {
+        "id": "practice.a1_location",
+        "prompt": "Das Buch liegt auf ___ Tisch.",
+        "choices": [
+          "den",
+          "die",
+          "dem"
+        ],
+        "correct_index": 2,
+        "explanation_ru": "Отвечаем на Wo? После auf в этом случае нужен Dativ. Der Tisch даёт dem Tisch."
+      }
+    },
+    {
+      "id": "sound_location",
+      "module_id": "A1.09",
+      "category": "phonetics",
+      "title_ru": "Küche и Kuchen",
+      "body_ru": "В Küche произнеси короткое ü, в Kuchen — долгое u. В Schlüssel слышно короткое ü, как в Küche.",
+      "examples": [
+        {
+          "de": "Das ist die Küche.",
+          "ru": "Это кухня."
+        },
+        {
+          "de": "Das ist der Kuchen.",
+          "ru": "Это пирог."
+        }
+      ],
+      "practice": {
+        "id": "practice.sound_location",
+        "prompt": "В каком слове слышно долгое u?",
+        "choices": [
+          "Kuchen",
+          "Küche",
+          "Schlüssel"
+        ],
+        "correct_index": 0,
+        "explanation_ru": "В Kuchen гласный u долгий. В остальных словах ü короткий."
+      }
+    },
+    {
+      "id": "a1_plans",
+      "module_id": "A1.10",
+      "category": "grammar",
+      "title_ru": "Как предложить другое время",
+      "body_ru": "У können форма меняется по лицам. Ich kann, du kannst, wir können. Второй глагол в инфинитиве уходит в конец. Nicht отрицает действие.",
+      "examples": [
+        {
+          "de": "Kannst du heute ins Kino gehen?",
+          "ru": "Можешь сегодня пойти в кино?"
+        },
+        {
+          "de": "Wir können morgen spazieren gehen.",
+          "ru": "Мы можем завтра пойти гулять."
+        }
+      ],
+      "practice": {
+        "id": "practice.a1_plans",
+        "prompt": "Du ___ am Freitag kommen.",
+        "choices": [
+          "kann",
+          "kannst",
+          "können"
+        ],
+        "correct_index": 1,
+        "explanation_ru": "С du нужна форма kannst. Инфинитив kommen остаётся в конце."
+      }
+    },
+    {
+      "id": "sound_plans",
+      "module_id": "A1.10",
+      "category": "phonetics",
+      "title_ru": "Вопрос и отказ",
+      "body_ru": "Сравни, как заканчиваются реплики. В коротком переспросе Heute? голос может идти вверх. В спокойном отказе Heute leider nicht. голос к концу опускается.",
+      "examples": [
+        {
+          "de": "Heute leider nicht.",
+          "ru": "Сегодня, к сожалению, не получится."
+        },
+        {
+          "de": "Und morgen?",
+          "ru": "А завтра?"
+        }
+      ],
+      "practice": {
+        "id": "practice.sound_plans",
+        "prompt": "Какая реплика предлагает другой день вопросом?",
+        "choices": [
+          "Heute?",
+          "Heute leider nicht.",
+          "Und morgen?"
+        ],
+        "correct_index": 2,
+        "explanation_ru": "Und morgen? — встречный вопрос о завтрашнем дне."
+      }
+    },
+    {
+      "id": "a1_appointment",
+      "module_id": "A1.11",
+      "category": "grammar",
+      "title_ru": "Как записаться на приём",
+      "body_ru": "В Mir tut der Kopf weh слово Kopf определяет форму tut. Во множественном числе будет tun. В устойчивом выражении ich habe Schmerzen артикль обычно опускают. Для записи на приём спроси Haben Sie noch einen Termin? Сверь день и время.",
+      "examples": [
+        {
+          "de": "Mir tut der Kopf weh.",
+          "ru": "У меня болит голова."
+        },
+        {
+          "de": "Ich habe Halsschmerzen.",
+          "ru": "У меня болит горло."
+        }
+      ],
+      "practice": {
+        "id": "practice.a1_appointment",
+        "prompt": "Mir ___ die Füße weh.",
+        "choices": [
+          "tun",
+          "tut",
+          "tust"
+        ],
+        "correct_index": 0,
+        "explanation_ru": "Die Füße — множественное число, поэтому tun."
+      }
+    },
+    {
+      "id": "sound_appointment",
+      "module_id": "A1.11",
+      "category": "phonetics",
+      "title_ru": "Сочетания pf и sch",
+      "body_ru": "В конце Kopf сомкни губы для p и сразу переходи к f. Сравни с f в Hoffnung. В начале Schmerzen три буквы sch передают один звук [ʃ].",
+      "examples": [
+        {
+          "de": "Mein Kopf tut weh.",
+          "ru": "У меня болит голова."
+        },
+        {
+          "de": "Ich habe Schmerzen.",
+          "ru": "У меня боли."
+        }
+      ],
+      "practice": {
+        "id": "practice.sound_appointment",
+        "prompt": "В каком слове слышно сочетание [pf]?",
+        "choices": [
+          "Hoffnung",
+          "Kopf",
+          "Schmerzen"
+        ],
+        "correct_index": 1,
+        "explanation_ru": "В конце Kopf за смычкой p сразу слышно f."
+      }
+    },
+    {
+      "id": "a1_course",
+      "module_id": "A1.12",
+      "category": "grammar",
+      "title_ru": "Вопросы о курсе",
+      "body_ru": "В вопросе без вопросительного слова глагол выходит вперёд. У mitbringen отдели mit. В сочетании с muss оставь инфинитив mitbringen целиком. Чтобы записаться, скажи Ich möchte mich anmelden.",
+      "examples": [
+        {
+          "de": "Was muss ich mitbringen?",
+          "ru": "Что мне нужно принести с собой?"
+        },
+        {
+          "de": "Ist noch ein Platz frei?",
+          "ru": "Ещё есть свободное место?"
+        }
+      ],
+      "practice": {
+        "id": "practice.a1_course",
+        "prompt": "Was muss ich ___?",
+        "choices": [
+          "bringe mit",
+          "mitbringt",
+          "mitbringen"
+        ],
+        "correct_index": 2,
+        "explanation_ru": "После muss в конце предложения нужен целый инфинитив mitbringen."
+      }
+    },
+    {
+      "id": "sound_course",
+      "module_id": "A1.12",
+      "category": "phonetics",
+      "title_ru": "Приставка mit",
+      "body_ru": "В mitbringen выдели голосом mit. В просьбе Bringen Sie Ihr Handy mit. эта часть звучит отдельно в конце.",
+      "examples": [
+        {
+          "de": "Ich kann ein Buch mitbringen.",
+          "ru": "Я могу принести книгу."
+        },
+        {
+          "de": "Bringen Sie ein Buch mit.",
+          "ru": "Принесите с собой книгу."
+        }
+      ],
+      "practice": {
+        "id": "practice.sound_course",
+        "prompt": "Где слышно mit в просьбе Bringen Sie ein Buch mit?",
+        "choices": [
+          "В конце",
+          "Перед Sie",
+          "В начале"
+        ],
+        "correct_index": 0,
+        "explanation_ru": "В просьбе с Bringen Sie приставка стоит в конце."
+      }
+    },
+    {
+      "id": "a1_floor",
+      "module_id": "A1.07",
+      "category": "communication",
+      "title_ru": "Как найти комнату",
+      "body_ru": "Erdgeschoss — этаж на уровне входа. Erster Stock — этаж над ним. Links и rechts указывают сторону.",
+      "examples": [
+        {
+          "de": "Die Küche ist im Erdgeschoss.",
+          "ru": "Кухня на уровне входа."
+        },
+        {
+          "de": "Der Kursraum ist im zweiten Stock rechts.",
+          "ru": "Аудитория на втором этаже над входом справа."
+        }
+      ],
+      "practice": {
+        "id": "practice.a1_floor",
+        "prompt": "Im Erdgeschoss links. Где искать?",
+        "choices": [
+          "Выше входа справа",
+          "На уровне входа слева",
+          "На уровне входа справа"
+        ],
+        "correct_index": 1,
+        "explanation_ru": "Erdgeschoss указывает уровень входа, links — левую сторону."
+      }
+    },
+    {
+      "id": "a1_mail",
+      "module_id": "A1.12",
+      "category": "communication",
+      "title_ru": "Регистрация по почте",
+      "body_ru": "В объявлении bis вводит срок, per — способ связи. После angeben ищи, какие данные просят указать. Для тренировки придумай контактные данные.",
+      "examples": [
+        {
+          "de": "Anmeldung bis Dienstag per E-Mail.",
+          "ru": "Запись по электронной почте до вторника."
+        },
+        {
+          "de": "Bitte Namen und Adresse angeben.",
+          "ru": "Укажи имя и адрес."
+        }
+      ],
+      "practice": {
+        "id": "practice.a1_mail",
+        "prompt": "Anmeldung bis Freitag. Какой день назван последним для записи?",
+        "choices": [
+          "Среда",
+          "Четверг",
+          "Пятница"
+        ],
+        "correct_index": 2,
+        "explanation_ru": "Bis Freitag указывает срок до пятницы."
+      }
+    }
+  ],
+  "task_links": [
+    {
+      "task_id": "A1.02.01",
+      "skill": "listening",
+      "rule_ids": [
+        "a1_mine"
+      ],
+      "word_ids": [
+        "a1_brother",
+        "a1_book",
+        "a1_bag"
+      ]
+    },
+    {
+      "task_id": "A1.02.02",
+      "skill": "recognition",
+      "rule_ids": [
+        "a1_mine"
+      ],
+      "word_ids": [
+        "a1_brother",
+        "a1_sister",
+        "a1_book",
+        "a1_bag"
+      ]
+    },
+    {
+      "task_id": "A1.02.03",
+      "skill": "phonetics",
+      "rule_ids": [
+        "sound_mine"
+      ],
+      "word_ids": [
+        "a1_brother",
+        "a1_book"
+      ]
+    },
+    {
+      "task_id": "A1.02.04",
+      "skill": "grammar",
+      "rule_ids": [
+        "a1_mine"
+      ],
+      "word_ids": [
+        "a1_sister"
+      ]
+    },
+    {
+      "task_id": "A1.02.05",
+      "skill": "reading",
+      "rule_ids": [
+        "a1_mine"
+      ],
+      "word_ids": [
+        "a1_book",
+        "a1_bag"
+      ]
+    },
+    {
+      "task_id": "A1.02.06",
+      "skill": "recall",
+      "rule_ids": [
+        "a1_mine"
+      ],
+      "word_ids": [
+        "a1_brother",
+        "a1_sister",
+        "a1_book",
+        "a1_bag"
+      ]
+    },
+    {
+      "task_id": "A1.02.07",
+      "skill": "dialogue",
+      "rule_ids": [
+        "a1_mine"
+      ],
+      "word_ids": [
+        "a1_brother",
+        "a1_sister"
+      ]
+    },
+    {
+      "task_id": "A1.02.08",
+      "skill": "writing",
+      "rule_ids": [
+        "a1_mine"
+      ],
+      "word_ids": [
+        "a1_book",
+        "a1_bag"
+      ]
+    },
+    {
+      "task_id": "A1.03.01",
+      "skill": "listening",
+      "rule_ids": [
+        "a1_breakfast"
+      ],
+      "word_ids": [
+        "a1_coffee",
+        "a1_roll",
+        "a1_milk",
+        "a1_no_sugar"
+      ]
+    },
+    {
+      "task_id": "A1.03.02",
+      "skill": "recognition",
+      "rule_ids": [
+        "a1_breakfast"
+      ],
+      "word_ids": [
+        "a1_coffee",
+        "a1_roll",
+        "a1_milk",
+        "a1_no_sugar"
+      ]
+    },
+    {
+      "task_id": "A1.03.03",
+      "skill": "phonetics",
+      "rule_ids": [
+        "sound_breakfast"
+      ],
+      "word_ids": [
+        "a1_milk",
+        "a1_no_sugar"
+      ]
+    },
+    {
+      "task_id": "A1.03.04",
+      "skill": "grammar",
+      "rule_ids": [
+        "a1_breakfast"
+      ],
+      "word_ids": [
+        "a1_coffee"
+      ]
+    },
+    {
+      "task_id": "A1.03.05",
+      "skill": "dialogue",
+      "rule_ids": [
+        "a1_breakfast"
+      ],
+      "word_ids": [
+        "a1_coffee",
+        "a1_roll"
+      ]
+    },
+    {
+      "task_id": "A1.03.06",
+      "skill": "recall",
+      "rule_ids": [
+        "a1_breakfast"
+      ],
+      "word_ids": [
+        "a1_coffee",
+        "a1_roll",
+        "a1_milk",
+        "a1_no_sugar"
+      ]
+    },
+    {
+      "task_id": "A1.03.07",
+      "skill": "dialogue",
+      "rule_ids": [
+        "a1_breakfast"
+      ],
+      "word_ids": [
+        "a1_coffee",
+        "a1_roll",
+        "a1_milk"
+      ]
+    },
+    {
+      "task_id": "A1.03.08",
+      "skill": "writing",
+      "rule_ids": [
+        "a1_breakfast"
+      ],
+      "word_ids": [
+        "a1_no_sugar"
+      ]
+    },
+    {
+      "task_id": "A1.04.01",
+      "skill": "listening",
+      "rule_ids": [
+        "a1_prices"
+      ],
+      "word_ids": [
+        "a1_apple",
+        "a1_kilo",
+        "a1_price",
+        "a1_total"
+      ]
+    },
+    {
+      "task_id": "A1.04.02",
+      "skill": "recognition",
+      "rule_ids": [
+        "a1_prices"
+      ],
+      "word_ids": [
+        "a1_apple",
+        "a1_kilo",
+        "a1_price",
+        "a1_total"
+      ]
+    },
+    {
+      "task_id": "A1.04.03",
+      "skill": "phonetics",
+      "rule_ids": [
+        "sound_prices"
+      ],
+      "word_ids": []
+    },
+    {
+      "task_id": "A1.04.04",
+      "skill": "grammar",
+      "rule_ids": [
+        "a1_prices"
+      ],
+      "word_ids": []
+    },
+    {
+      "task_id": "A1.04.05",
+      "skill": "reading",
+      "rule_ids": [
+        "a1_prices"
+      ],
+      "word_ids": [
+        "a1_apple",
+        "a1_kilo"
+      ]
+    },
+    {
+      "task_id": "A1.04.06",
+      "skill": "recall",
+      "rule_ids": [
+        "a1_prices"
+      ],
+      "word_ids": [
+        "a1_apple",
+        "a1_kilo",
+        "a1_price",
+        "a1_total"
+      ]
+    },
+    {
+      "task_id": "A1.04.07",
+      "skill": "dialogue",
+      "rule_ids": [
+        "a1_prices"
+      ],
+      "word_ids": [
+        "a1_apple",
+        "a1_kilo",
+        "a1_price"
+      ]
+    },
+    {
+      "task_id": "A1.04.08",
+      "skill": "writing",
+      "rule_ids": [
+        "a1_prices"
+      ],
+      "word_ids": [
+        "a1_apple",
+        "a1_kilo"
+      ]
+    },
+    {
+      "task_id": "A1.05.01",
+      "skill": "listening",
+      "rule_ids": [
+        "a1_clock"
+      ],
+      "word_ids": [
+        "a1_friday",
+        "a1_seven",
+        "a1_half"
+      ]
+    },
+    {
+      "task_id": "A1.05.02",
+      "skill": "recognition",
+      "rule_ids": [
+        "a1_clock"
+      ],
+      "word_ids": [
+        "a1_monday",
+        "a1_friday",
+        "a1_seven",
+        "a1_half"
+      ]
+    },
+    {
+      "task_id": "A1.05.03",
+      "skill": "phonetics",
+      "rule_ids": [
+        "sound_clock"
+      ],
+      "word_ids": [
+        "a1_half"
+      ]
+    },
+    {
+      "task_id": "A1.05.04",
+      "skill": "grammar",
+      "rule_ids": [
+        "a1_clock"
+      ],
+      "word_ids": [
+        "a1_friday"
+      ]
+    },
+    {
+      "task_id": "A1.05.05",
+      "skill": "reading",
+      "rule_ids": [
+        "a1_clock"
+      ],
+      "word_ids": [
+        "a1_monday"
+      ]
+    },
+    {
+      "task_id": "A1.05.06",
+      "skill": "recall",
+      "rule_ids": [
+        "a1_clock"
+      ],
+      "word_ids": [
+        "a1_monday",
+        "a1_friday",
+        "a1_seven",
+        "a1_half"
+      ]
+    },
+    {
+      "task_id": "A1.05.07",
+      "skill": "dialogue",
+      "rule_ids": [
+        "a1_clock"
+      ],
+      "word_ids": []
+    },
+    {
+      "task_id": "A1.05.08",
+      "skill": "writing",
+      "rule_ids": [
+        "a1_clock"
+      ],
+      "word_ids": [
+        "a1_friday"
+      ]
+    },
+    {
+      "task_id": "A1.06.01",
+      "skill": "listening",
+      "rule_ids": [
+        "a1_morning"
+      ],
+      "word_ids": [
+        "a1_rise",
+        "a1_breakfast",
+        "a1_work",
+        "a1_shop"
+      ]
+    },
+    {
+      "task_id": "A1.06.02",
+      "skill": "recognition",
+      "rule_ids": [
+        "a1_morning"
+      ],
+      "word_ids": [
+        "a1_rise",
+        "a1_breakfast",
+        "a1_work",
+        "a1_shop"
+      ]
+    },
+    {
+      "task_id": "A1.06.03",
+      "skill": "phonetics",
+      "rule_ids": [
+        "sound_morning"
+      ],
+      "word_ids": [
+        "a1_rise",
+        "a1_breakfast",
+        "a1_shop"
+      ]
+    },
+    {
+      "task_id": "A1.06.04",
+      "skill": "grammar",
+      "rule_ids": [
+        "a1_morning"
+      ],
+      "word_ids": [
+        "a1_rise"
+      ]
+    },
+    {
+      "task_id": "A1.06.05",
+      "skill": "reading",
+      "rule_ids": [
+        "a1_morning"
+      ],
+      "word_ids": [
+        "a1_breakfast",
+        "a1_work",
+        "a1_shop"
+      ]
+    },
+    {
+      "task_id": "A1.06.06",
+      "skill": "recall",
+      "rule_ids": [
+        "a1_morning"
+      ],
+      "word_ids": [
+        "a1_rise",
+        "a1_breakfast",
+        "a1_work",
+        "a1_shop"
+      ]
+    },
+    {
+      "task_id": "A1.06.07",
+      "skill": "dialogue",
+      "rule_ids": [
+        "a1_morning"
+      ],
+      "word_ids": [
+        "a1_rise",
+        "a1_breakfast"
+      ]
+    },
+    {
+      "task_id": "A1.06.08",
+      "skill": "writing",
+      "rule_ids": [
+        "a1_morning"
+      ],
+      "word_ids": [
+        "a1_shop"
+      ]
+    },
+    {
+      "task_id": "A1.07.01",
+      "skill": "listening",
+      "rule_ids": [
+        "a1_directions"
+      ],
+      "word_ids": [
+        "a1_straight",
+        "a1_left",
+        "a1_right",
+        "a1_station"
+      ]
+    },
+    {
+      "task_id": "A1.07.02",
+      "skill": "recognition",
+      "rule_ids": [
+        "a1_directions"
+      ],
+      "word_ids": [
+        "a1_straight",
+        "a1_left",
+        "a1_right",
+        "a1_station"
+      ]
+    },
+    {
+      "task_id": "A1.07.03",
+      "skill": "phonetics",
+      "rule_ids": [
+        "sound_directions"
+      ],
+      "word_ids": [
+        "a1_straight",
+        "a1_left",
+        "a1_right"
+      ]
+    },
+    {
+      "task_id": "A1.07.04",
+      "skill": "grammar",
+      "rule_ids": [
+        "a1_directions"
+      ],
+      "word_ids": [
+        "a1_straight"
+      ]
+    },
+    {
+      "task_id": "A1.07.05",
+      "skill": "reading",
+      "rule_ids": [
+        "a1_directions"
+      ],
+      "word_ids": [
+        "a1_straight",
+        "a1_left",
+        "a1_right"
+      ]
+    },
+    {
+      "task_id": "A1.07.06",
+      "skill": "recall",
+      "rule_ids": [
+        "a1_directions"
+      ],
+      "word_ids": [
+        "a1_straight",
+        "a1_left",
+        "a1_right",
+        "a1_station"
+      ]
+    },
+    {
+      "task_id": "A1.07.07",
+      "skill": "dialogue",
+      "rule_ids": [
+        "a1_directions"
+      ],
+      "word_ids": [
+        "a1_station"
+      ]
+    },
+    {
+      "task_id": "A1.07.08",
+      "skill": "writing",
+      "rule_ids": [
+        "a1_directions"
+      ],
+      "word_ids": [
+        "a1_straight",
+        "a1_right"
+      ]
+    },
+    {
+      "task_id": "A1.08.01",
+      "skill": "listening",
+      "rule_ids": [
+        "a1_train"
+      ],
+      "word_ids": [
+        "a1_one_way",
+        "a1_round_trip",
+        "a1_track"
+      ]
+    },
+    {
+      "task_id": "A1.08.02",
+      "skill": "recognition",
+      "rule_ids": [
+        "a1_train"
+      ],
+      "word_ids": [
+        "a1_ticket",
+        "a1_one_way",
+        "a1_round_trip",
+        "a1_track"
+      ]
+    },
+    {
+      "task_id": "A1.08.03",
+      "skill": "phonetics",
+      "rule_ids": [
+        "sound_train"
+      ],
+      "word_ids": [
+        "a1_track"
+      ]
+    },
+    {
+      "task_id": "A1.08.04",
+      "skill": "grammar",
+      "rule_ids": [
+        "a1_train"
+      ],
+      "word_ids": []
+    },
+    {
+      "task_id": "A1.08.05",
+      "skill": "reading",
+      "rule_ids": [
+        "a1_train"
+      ],
+      "word_ids": [
+        "a1_one_way",
+        "a1_track"
+      ]
+    },
+    {
+      "task_id": "A1.08.06",
+      "skill": "recall",
+      "rule_ids": [
+        "a1_train"
+      ],
+      "word_ids": [
+        "a1_ticket",
+        "a1_one_way",
+        "a1_round_trip",
+        "a1_track"
+      ]
+    },
+    {
+      "task_id": "A1.08.07",
+      "skill": "dialogue",
+      "rule_ids": [
+        "a1_train"
+      ],
+      "word_ids": [
+        "a1_ticket",
+        "a1_round_trip",
+        "a1_track"
+      ]
+    },
+    {
+      "task_id": "A1.08.08",
+      "skill": "writing",
+      "rule_ids": [
+        "a1_train"
+      ],
+      "word_ids": [
+        "a1_track"
+      ]
+    },
+    {
+      "task_id": "A1.09.01",
+      "skill": "listening",
+      "rule_ids": [
+        "a1_location"
+      ],
+      "word_ids": [
+        "a1_key",
+        "a1_table",
+        "a1_kitchen",
+        "a1_chair"
+      ]
+    },
+    {
+      "task_id": "A1.09.02",
+      "skill": "recognition",
+      "rule_ids": [
+        "a1_location"
+      ],
+      "word_ids": [
+        "a1_key",
+        "a1_table",
+        "a1_kitchen",
+        "a1_chair"
+      ]
+    },
+    {
+      "task_id": "A1.09.03",
+      "skill": "phonetics",
+      "rule_ids": [
+        "sound_location"
+      ],
+      "word_ids": [
+        "a1_key",
+        "a1_kitchen"
+      ]
+    },
+    {
+      "task_id": "A1.09.04",
+      "skill": "grammar",
+      "rule_ids": [
+        "a1_location"
+      ],
+      "word_ids": [
+        "a1_table"
+      ]
+    },
+    {
+      "task_id": "A1.09.05",
+      "skill": "grammar",
+      "rule_ids": [
+        "a1_location",
+        "v2"
+      ],
+      "word_ids": [
+        "a1_key",
+        "a1_kitchen"
+      ]
+    },
+    {
+      "task_id": "A1.09.06",
+      "skill": "recall",
+      "rule_ids": [
+        "a1_location"
+      ],
+      "word_ids": [
+        "a1_key",
+        "a1_table",
+        "a1_kitchen",
+        "a1_chair"
+      ]
+    },
+    {
+      "task_id": "A1.09.07",
+      "skill": "dialogue",
+      "rule_ids": [
+        "a1_location"
+      ],
+      "word_ids": [
+        "a1_key",
+        "a1_table"
+      ]
+    },
+    {
+      "task_id": "A1.09.08",
+      "skill": "writing",
+      "rule_ids": [
+        "a1_location"
+      ],
+      "word_ids": [
+        "a1_kitchen",
+        "a1_chair"
+      ]
+    },
+    {
+      "task_id": "A1.10.01",
+      "skill": "listening",
+      "rule_ids": [
+        "a1_plans"
+      ],
+      "word_ids": [
+        "a1_sorry",
+        "a1_glad"
+      ]
+    },
+    {
+      "task_id": "A1.10.02",
+      "skill": "recognition",
+      "rule_ids": [
+        "a1_plans"
+      ],
+      "word_ids": [
+        "a1_cinema",
+        "a1_walk",
+        "a1_sorry",
+        "a1_glad"
+      ]
+    },
+    {
+      "task_id": "A1.10.03",
+      "skill": "phonetics",
+      "rule_ids": [
+        "sound_plans"
+      ],
+      "word_ids": [
+        "a1_sorry"
+      ]
+    },
+    {
+      "task_id": "A1.10.04",
+      "skill": "grammar",
+      "rule_ids": [
+        "a1_plans"
+      ],
+      "word_ids": []
+    },
+    {
+      "task_id": "A1.10.05",
+      "skill": "dialogue",
+      "rule_ids": [
+        "a1_plans"
+      ],
+      "word_ids": [
+        "a1_cinema",
+        "a1_sorry"
+      ]
+    },
+    {
+      "task_id": "A1.10.06",
+      "skill": "recall",
+      "rule_ids": [
+        "a1_plans"
+      ],
+      "word_ids": [
+        "a1_cinema",
+        "a1_walk",
+        "a1_sorry",
+        "a1_glad"
+      ]
+    },
+    {
+      "task_id": "A1.10.07",
+      "skill": "dialogue",
+      "rule_ids": [
+        "a1_plans"
+      ],
+      "word_ids": [
+        "a1_walk"
+      ]
+    },
+    {
+      "task_id": "A1.10.08",
+      "skill": "writing",
+      "rule_ids": [
+        "a1_plans"
+      ],
+      "word_ids": []
+    },
+    {
+      "task_id": "A1.11.01",
+      "skill": "listening",
+      "rule_ids": [
+        "a1_clock",
+        "a1_appointment"
+      ],
+      "word_ids": [
+        "a1_appointment",
+        "a1_throat"
+      ]
+    },
+    {
+      "task_id": "A1.11.02",
+      "skill": "recognition",
+      "rule_ids": [
+        "a1_appointment"
+      ],
+      "word_ids": [
+        "a1_appointment",
+        "a1_head",
+        "a1_throat",
+        "a1_afternoon"
+      ]
+    },
+    {
+      "task_id": "A1.11.03",
+      "skill": "phonetics",
+      "rule_ids": [
+        "sound_appointment"
+      ],
+      "word_ids": [
+        "a1_head",
+        "a1_throat"
+      ]
+    },
+    {
+      "task_id": "A1.11.04",
+      "skill": "grammar",
+      "rule_ids": [
+        "a1_appointment"
+      ],
+      "word_ids": [
+        "a1_head"
+      ]
+    },
+    {
+      "task_id": "A1.11.05",
+      "skill": "reading",
+      "rule_ids": [
+        "a1_clock",
+        "a1_appointment"
+      ],
+      "word_ids": [
+        "a1_appointment"
+      ]
+    },
+    {
+      "task_id": "A1.11.06",
+      "skill": "recall",
+      "rule_ids": [
+        "a1_appointment"
+      ],
+      "word_ids": [
+        "a1_appointment",
+        "a1_head",
+        "a1_throat",
+        "a1_afternoon"
+      ]
+    },
+    {
+      "task_id": "A1.11.07",
+      "skill": "dialogue",
+      "rule_ids": [
+        "a1_appointment"
+      ],
+      "word_ids": [
+        "a1_appointment",
+        "a1_head"
+      ]
+    },
+    {
+      "task_id": "A1.11.08",
+      "skill": "writing",
+      "rule_ids": [
+        "a1_clock",
+        "a1_appointment"
+      ],
+      "word_ids": [
+        "a1_appointment"
+      ]
+    },
+    {
+      "task_id": "A1.12.01",
+      "skill": "listening",
+      "rule_ids": [
+        "a1_course"
+      ],
+      "word_ids": [
+        "a1_course",
+        "a1_bring",
+        "a1_free"
+      ]
+    },
+    {
+      "task_id": "A1.12.02",
+      "skill": "recognition",
+      "rule_ids": [
+        "a1_course"
+      ],
+      "word_ids": [
+        "a1_course",
+        "a1_register",
+        "a1_bring",
+        "a1_free"
+      ]
+    },
+    {
+      "task_id": "A1.12.03",
+      "skill": "phonetics",
+      "rule_ids": [
+        "sound_course"
+      ],
+      "word_ids": [
+        "a1_bring"
+      ]
+    },
+    {
+      "task_id": "A1.12.04",
+      "skill": "grammar",
+      "rule_ids": [
+        "a1_course"
+      ],
+      "word_ids": [
+        "a1_bring"
+      ]
+    },
+    {
+      "task_id": "A1.12.05",
+      "skill": "reading",
+      "rule_ids": [
+        "a1_course"
+      ],
+      "word_ids": [
+        "a1_course"
+      ]
+    },
+    {
+      "task_id": "A1.12.06",
+      "skill": "recall",
+      "rule_ids": [
+        "a1_course"
+      ],
+      "word_ids": [
+        "a1_course",
+        "a1_register",
+        "a1_bring",
+        "a1_free"
+      ]
+    },
+    {
+      "task_id": "A1.12.07",
+      "skill": "dialogue",
+      "rule_ids": [
+        "a1_course"
+      ],
+      "word_ids": [
+        "a1_course",
+        "a1_bring",
+        "a1_free"
+      ]
+    },
+    {
+      "task_id": "A1.12.08",
+      "skill": "writing",
+      "rule_ids": [
+        "a1_course",
+        "a1_prices"
+      ],
+      "word_ids": [
+        "a1_course",
+        "a1_register"
+      ]
+    },
+    {
+      "task_id": "A1.check.1",
+      "skill": "listening",
+      "rule_ids": [
+        "a1_clock"
+      ],
+      "word_ids": []
+    },
+    {
+      "task_id": "A1.check.2",
+      "skill": "listening",
+      "rule_ids": [
+        "a1_floor"
+      ],
+      "word_ids": [
+        "a1_left"
+      ]
+    },
+    {
+      "task_id": "A1.check.3",
+      "skill": "reading",
+      "rule_ids": [
+        "a1_mail"
+      ],
+      "word_ids": [
+        "a1_register"
+      ]
+    },
+    {
+      "task_id": "A1.check.4",
+      "skill": "reading",
+      "rule_ids": [
+        "a1_mail"
+      ],
+      "word_ids": [
+        "name"
+      ]
+    },
+    {
+      "task_id": "A1.check.5",
+      "skill": "dialogue",
+      "rule_ids": [
+        "intro",
+        "a1_directions"
+      ],
+      "word_ids": [
+        "a1_book",
+        "a1_glad"
+      ]
+    },
+    {
+      "task_id": "A1.check.6",
+      "skill": "writing",
+      "rule_ids": [
+        "a1_mail",
+        "a1_course"
+      ],
+      "word_ids": [
+        "a1_register",
+        "a1_bring"
+      ]
+    }
+  ],
+  "phonetics_questions_ru": {
+    "A1.02.03": "Удалось сохранить округлённые губы и различить u и ü в обеих парах?",
+    "A1.03.03": "Удалось произнести Milch без лишнего слога после ch?",
+    "A1.04.03": "Получилось различить 14 и 40 и повторить три числа от последнего к первому?",
+    "A1.05.03": "Удалось различить на слух половину восьмого, восемь и половину девятого?",
+    "A1.06.03": "Получилось выделить голосом auf в aufstehen и ein в einkaufen?",
+    "A1.07.03": "Удалось произнести конечное s в rechts и links без лишнего слога?",
+    "A1.08.03": "Слышна ли разница между [k] в конце Zug и [g] в Züge?",
+    "A1.09.03": "Удалось отличить короткое ü в Küche от долгого u в Kuchen?",
+    "A1.10.03": "Получилось отличить по интонации отказ от встречного вопроса?",
+    "A1.11.03": "Получилось произнести pf в Kopf слитно и без добавочного гласного?",
+    "A1.12.03": "Удалось услышать mit в начале mitbringen и в конце просьбы?"
+  },
+  "pronunciation": [
+    {
+      "rule_id": "sound_mine",
+      "words": [
+        {
+          "text_de": "Bruder",
+          "path": "audio/A1.02.03_0.wav"
+        },
+        {
+          "text_de": "Brüder",
+          "path": "audio/A1.02.03_1.wav"
+        },
+        {
+          "text_de": "Buch",
+          "path": "audio/A1.02.03_2.wav"
+        },
+        {
+          "text_de": "Bücher",
+          "path": "audio/A1.02.03_3.wav"
+        }
+      ],
+      "examples": [
+        {
+          "text_de": "Das ist mein Bruder.",
+          "path": "audio/grammar/sound_mine_0.wav"
+        },
+        {
+          "text_de": "Ich habe zwei Brüder.",
+          "path": "audio/grammar/sound_mine_1.wav"
+        }
+      ]
+    },
+    {
+      "rule_id": "sound_breakfast",
+      "words": [
+        {
+          "text_de": "Milch",
+          "path": "audio/A1.03.03_0.wav"
+        },
+        {
+          "text_de": "möchte",
+          "path": "audio/A1.03.03_1.wav"
+        },
+        {
+          "text_de": "Zucker",
+          "path": "audio/A1.03.03_2.wav"
+        }
+      ],
+      "examples": [
+        {
+          "text_de": "Mit Milch, bitte.",
+          "path": "audio/grammar/sound_breakfast_0.wav"
+        },
+        {
+          "text_de": "Ich möchte einen Tee.",
+          "path": "audio/grammar/sound_breakfast_1.wav"
+        }
+      ]
+    },
+    {
+      "rule_id": "sound_prices",
+      "words": [
+        {
+          "text_de": "vierzehn",
+          "path": "audio/A1.04.03_0.wav"
+        },
+        {
+          "text_de": "vierzig",
+          "path": "audio/A1.04.03_1.wav"
+        },
+        {
+          "text_de": "vierundzwanzig",
+          "path": "audio/A1.04.03_2.wav"
+        }
+      ],
+      "examples": [
+        {
+          "text_de": "Das kostet vierzehn Euro.",
+          "path": "audio/grammar/sound_prices_0.wav"
+        },
+        {
+          "text_de": "Das kostet vierzig Euro.",
+          "path": "audio/grammar/sound_prices_1.wav"
+        }
+      ]
+    },
+    {
+      "rule_id": "sound_clock",
+      "words": [
+        {
+          "text_de": "halb acht",
+          "path": "audio/A1.05.03_0.wav"
+        },
+        {
+          "text_de": "acht Uhr",
+          "path": "audio/A1.05.03_1.wav"
+        },
+        {
+          "text_de": "halb neun",
+          "path": "audio/A1.05.03_2.wav"
+        }
+      ],
+      "examples": [
+        {
+          "text_de": "Es ist halb acht.",
+          "path": "audio/grammar/sound_clock_0.wav"
+        },
+        {
+          "text_de": "Es ist halb neun.",
+          "path": "audio/grammar/sound_clock_1.wav"
+        }
+      ]
+    },
+    {
+      "rule_id": "sound_morning",
+      "words": [
+        {
+          "text_de": "aufstehen",
+          "path": "audio/A1.06.03_0.wav"
+        },
+        {
+          "text_de": "einkaufen",
+          "path": "audio/A1.06.03_1.wav"
+        },
+        {
+          "text_de": "frühstücken",
+          "path": "audio/A1.06.03_2.wav"
+        }
+      ],
+      "examples": [
+        {
+          "text_de": "Ich muss früh aufstehen.",
+          "path": "audio/grammar/sound_morning_0.wav"
+        },
+        {
+          "text_de": "Wir gehen einkaufen.",
+          "path": "audio/grammar/sound_morning_1.wav"
+        }
+      ]
+    },
+    {
+      "rule_id": "sound_directions",
+      "words": [
+        {
+          "text_de": "rechts",
+          "path": "audio/A1.07.03_0.wav"
+        },
+        {
+          "text_de": "links",
+          "path": "audio/A1.07.03_1.wav"
+        },
+        {
+          "text_de": "geradeaus",
+          "path": "audio/A1.07.03_2.wav"
+        },
+        {
+          "text_de": "zum",
+          "path": "audio/grammar/zum.wav"
+        }
+      ],
+      "examples": [
+        {
+          "text_de": "Erst links, dann rechts.",
+          "path": "audio/grammar/sound_directions_0.wav"
+        },
+        {
+          "text_de": "Gehen Sie zum Bahnhof.",
+          "path": "audio/grammar/sound_directions_1.wav"
+        }
+      ]
+    },
+    {
+      "rule_id": "sound_train",
+      "words": [
+        {
+          "text_de": "Zug",
+          "path": "audio/A1.08.03_0.wav"
+        },
+        {
+          "text_de": "Züge",
+          "path": "audio/A1.08.03_1.wav"
+        },
+        {
+          "text_de": "Gleis",
+          "path": "audio/A1.08.03_2.wav"
+        }
+      ],
+      "examples": [
+        {
+          "text_de": "Der Zug kommt.",
+          "path": "audio/grammar/sound_train_0.wav"
+        },
+        {
+          "text_de": "Die Züge kommen.",
+          "path": "audio/grammar/sound_train_1.wav"
+        }
+      ]
+    },
+    {
+      "rule_id": "sound_location",
+      "words": [
+        {
+          "text_de": "Küche",
+          "path": "audio/A1.09.03_0.wav"
+        },
+        {
+          "text_de": "Kuchen",
+          "path": "audio/A1.09.03_1.wav"
+        },
+        {
+          "text_de": "Schlüssel",
+          "path": "audio/A1.09.03_2.wav"
+        }
+      ],
+      "examples": [
+        {
+          "text_de": "Das ist die Küche.",
+          "path": "audio/grammar/sound_location_0.wav"
+        },
+        {
+          "text_de": "Das ist der Kuchen.",
+          "path": "audio/grammar/sound_location_1.wav"
+        }
+      ]
+    },
+    {
+      "rule_id": "sound_plans",
+      "words": [
+        {
+          "text_de": "Heute?",
+          "path": "audio/A1.10.03_0.wav"
+        },
+        {
+          "text_de": "Heute leider nicht.",
+          "path": "audio/A1.10.03_1.wav"
+        },
+        {
+          "text_de": "Und morgen?",
+          "path": "audio/A1.10.03_2.wav"
+        }
+      ],
+      "examples": [
+        {
+          "text_de": "Heute leider nicht.",
+          "path": "audio/A1.10.03_1.wav"
+        },
+        {
+          "text_de": "Und morgen?",
+          "path": "audio/A1.10.03_2.wav"
+        }
+      ]
+    },
+    {
+      "rule_id": "sound_appointment",
+      "words": [
+        {
+          "text_de": "Kopf",
+          "path": "audio/A1.11.03_0.wav"
+        },
+        {
+          "text_de": "Hoffnung",
+          "path": "audio/A1.11.03_1.wav"
+        },
+        {
+          "text_de": "Schmerzen",
+          "path": "audio/A1.11.03_2.wav"
+        }
+      ],
+      "examples": [
+        {
+          "text_de": "Mein Kopf tut weh.",
+          "path": "audio/grammar/sound_appointment_0.wav"
+        },
+        {
+          "text_de": "Ich habe Schmerzen.",
+          "path": "audio/grammar/sound_appointment_1.wav"
+        }
+      ]
+    },
+    {
+      "rule_id": "sound_course",
+      "words": [
+        {
+          "text_de": "mitbringen",
+          "path": "audio/A1.12.03_0.wav"
+        },
+        {
+          "text_de": "Bringen Sie Ihr Handy mit.",
+          "path": "audio/A1.12.03_1.wav"
+        }
+      ],
+      "examples": [
+        {
+          "text_de": "Ich kann ein Buch mitbringen.",
+          "path": "audio/grammar/sound_course_0.wav"
+        },
+        {
+          "text_de": "Bringen Sie ein Buch mit.",
+          "path": "audio/grammar/sound_course_1.wav"
+        }
+      ]
+    }
+  ],
+  "lesson_audio": {
+    "A1.02.01": [
+      {
+        "text_de": "Ist das deine Tasche?",
+        "path": "audio/A1.02.01_0.wav"
+      },
+      {
+        "text_de": "Nein, das ist Miras Tasche. Das Buch ist von meinem Bruder Ben.",
+        "path": "audio/A1.02.01_1.wav"
+      }
+    ],
+    "A1.02.03": [
+      {
+        "text_de": "Bruder",
+        "path": "audio/A1.02.03_0.wav"
+      },
+      {
+        "text_de": "Brüder",
+        "path": "audio/A1.02.03_1.wav"
+      },
+      {
+        "text_de": "Buch",
+        "path": "audio/A1.02.03_2.wav"
+      },
+      {
+        "text_de": "Bücher",
+        "path": "audio/A1.02.03_3.wav"
+      }
+    ],
+    "A1.03.01": [
+      {
+        "text_de": "Was möchten Sie?",
+        "path": "audio/A1.03.01_0.wav"
+      },
+      {
+        "text_de": "Einen Kaffee mit Milch und ein Brötchen, bitte.",
+        "path": "audio/A1.03.01_1.wav"
+      },
+      {
+        "text_de": "Mit Zucker?",
+        "path": "audio/A1.03.01_2.wav"
+      },
+      {
+        "text_de": "Nein, ohne Zucker.",
+        "path": "audio/A1.03.01_3.wav"
+      }
+    ],
+    "A1.03.03": [
+      {
+        "text_de": "Milch",
+        "path": "audio/A1.03.03_0.wav"
+      },
+      {
+        "text_de": "möchte",
+        "path": "audio/A1.03.03_1.wav"
+      },
+      {
+        "text_de": "Zucker",
+        "path": "audio/A1.03.03_2.wav"
+      }
+    ],
+    "A1.04.01": [
+      {
+        "text_de": "Was kostet ein Kilo Äpfel?",
+        "path": "audio/A1.04.01_0.wav"
+      },
+      {
+        "text_de": "Zwei Euro vierzig.",
+        "path": "audio/A1.04.01_1.wav"
+      },
+      {
+        "text_de": "Dann zwei Kilo, bitte.",
+        "path": "audio/A1.04.01_2.wav"
+      },
+      {
+        "text_de": "Das macht vier Euro achtzig.",
+        "path": "audio/A1.04.01_3.wav"
+      }
+    ],
+    "A1.04.03": [
+      {
+        "text_de": "vierzehn",
+        "path": "audio/A1.04.03_0.wav"
+      },
+      {
+        "text_de": "vierzig",
+        "path": "audio/A1.04.03_1.wav"
+      },
+      {
+        "text_de": "vierundzwanzig",
+        "path": "audio/A1.04.03_2.wav"
+      }
+    ],
+    "A1.05.01": [
+      {
+        "text_de": "Treffen wir uns am Freitag um sieben Uhr morgens?",
+        "path": "audio/A1.05.01_0.wav"
+      },
+      {
+        "text_de": "Lieber um halb acht.",
+        "path": "audio/A1.05.01_1.wav"
+      },
+      {
+        "text_de": "Gut, dann um halb acht.",
+        "path": "audio/A1.05.01_2.wav"
+      }
+    ],
+    "A1.05.03": [
+      {
+        "text_de": "halb acht",
+        "path": "audio/A1.05.03_0.wav"
+      },
+      {
+        "text_de": "acht Uhr",
+        "path": "audio/A1.05.03_1.wav"
+      },
+      {
+        "text_de": "halb neun",
+        "path": "audio/A1.05.03_2.wav"
+      }
+    ],
+    "A1.06.01": [
+      {
+        "text_de": "Ich stehe um sechs auf. Um halb sieben frühstücke ich. Dann arbeite ich bis drei. Danach kaufe ich ein.",
+        "path": "audio/A1.06.01_0.wav"
+      }
+    ],
+    "A1.06.03": [
+      {
+        "text_de": "aufstehen",
+        "path": "audio/A1.06.03_0.wav"
+      },
+      {
+        "text_de": "einkaufen",
+        "path": "audio/A1.06.03_1.wav"
+      },
+      {
+        "text_de": "frühstücken",
+        "path": "audio/A1.06.03_2.wav"
+      }
+    ],
+    "A1.07.01": [
+      {
+        "text_de": "Entschuldigung, wie komme ich zum Bahnhof?",
+        "path": "audio/A1.07.01_0.wav"
+      },
+      {
+        "text_de": "Gehen Sie geradeaus und dann nach links. Der Bahnhof ist rechts.",
+        "path": "audio/A1.07.01_1.wav"
+      }
+    ],
+    "A1.07.03": [
+      {
+        "text_de": "rechts",
+        "path": "audio/A1.07.03_0.wav"
+      },
+      {
+        "text_de": "links",
+        "path": "audio/A1.07.03_1.wav"
+      },
+      {
+        "text_de": "geradeaus",
+        "path": "audio/A1.07.03_2.wav"
+      }
+    ],
+    "A1.08.01": [
+      {
+        "text_de": "Einmal nach Bonn, bitte.",
+        "path": "audio/A1.08.01_0.wav"
+      },
+      {
+        "text_de": "Hin und zurück?",
+        "path": "audio/A1.08.01_1.wav"
+      },
+      {
+        "text_de": "Nein, einfach.",
+        "path": "audio/A1.08.01_2.wav"
+      },
+      {
+        "text_de": "Der Zug fährt heute von Gleis sieben.",
+        "path": "audio/A1.08.01_3.wav"
+      }
+    ],
+    "A1.08.03": [
+      {
+        "text_de": "Zug",
+        "path": "audio/A1.08.03_0.wav"
+      },
+      {
+        "text_de": "Züge",
+        "path": "audio/A1.08.03_1.wav"
+      },
+      {
+        "text_de": "Gleis",
+        "path": "audio/A1.08.03_2.wav"
+      }
+    ],
+    "A1.09.01": [
+      {
+        "text_de": "Wo ist der Schlüssel?",
+        "path": "audio/A1.09.01_0.wav"
+      },
+      {
+        "text_de": "Auf dem Tisch?",
+        "path": "audio/A1.09.01_1.wav"
+      },
+      {
+        "text_de": "Nein, da liegt nur das Handy. Der Schlüssel liegt unter dem Stuhl in der Küche.",
+        "path": "audio/A1.09.01_2.wav"
+      }
+    ],
+    "A1.09.03": [
+      {
+        "text_de": "Küche",
+        "path": "audio/A1.09.03_0.wav"
+      },
+      {
+        "text_de": "Kuchen",
+        "path": "audio/A1.09.03_1.wav"
+      },
+      {
+        "text_de": "Schlüssel",
+        "path": "audio/A1.09.03_2.wav"
+      }
+    ],
+    "A1.10.01": [
+      {
+        "text_de": "Kannst du am Samstag mitkommen?",
+        "path": "audio/A1.10.01_0.wav"
+      },
+      {
+        "text_de": "Leider nicht. Ich muss arbeiten. Geht es am Sonntag?",
+        "path": "audio/A1.10.01_1.wav"
+      },
+      {
+        "text_de": "Ja, gern. Dann gehen wir in den Park.",
+        "path": "audio/A1.10.01_2.wav"
+      }
+    ],
+    "A1.10.03": [
+      {
+        "text_de": "Heute?",
+        "path": "audio/A1.10.03_0.wav"
+      },
+      {
+        "text_de": "Heute leider nicht.",
+        "path": "audio/A1.10.03_1.wav"
+      },
+      {
+        "text_de": "Und morgen?",
+        "path": "audio/A1.10.03_2.wav"
+      }
+    ],
+    "A1.11.01": [
+      {
+        "text_de": "Praxis Berger, guten Tag.",
+        "path": "audio/A1.11.01_0.wav"
+      },
+      {
+        "text_de": "Ich habe Halsschmerzen. Haben Sie heute noch einen Termin?",
+        "path": "audio/A1.11.01_1.wav"
+      },
+      {
+        "text_de": "Heute nicht, aber morgen um zehn.",
+        "path": "audio/A1.11.01_2.wav"
+      },
+      {
+        "text_de": "Ja, danke.",
+        "path": "audio/A1.11.01_3.wav"
+      }
+    ],
+    "A1.11.03": [
+      {
+        "text_de": "Kopf",
+        "path": "audio/A1.11.03_0.wav"
+      },
+      {
+        "text_de": "Hoffnung",
+        "path": "audio/A1.11.03_1.wav"
+      },
+      {
+        "text_de": "Schmerzen",
+        "path": "audio/A1.11.03_2.wav"
+      }
+    ],
+    "A1.12.01": [
+      {
+        "text_de": "Guten Tag, ist im Fotokurs noch ein Platz frei?",
+        "path": "audio/A1.12.01_0.wav"
+      },
+      {
+        "text_de": "Ja, am Mittwoch um sechs. Bitte bringen Sie Ihr Handy mit. Eine Kamera brauchen Sie nicht.",
+        "path": "audio/A1.12.01_1.wav"
+      }
+    ],
+    "A1.12.03": [
+      {
+        "text_de": "mitbringen",
+        "path": "audio/A1.12.03_0.wav"
+      },
+      {
+        "text_de": "Bringen Sie Ihr Handy mit.",
+        "path": "audio/A1.12.03_1.wav"
+      }
+    ],
+    "A1.check": [
+      {
+        "text_de": "Hallo, hier ist Lina vom Buchclub. Wir treffen uns am Samstag nicht um elf, sondern schon um halb elf. Der Raum ist im ersten Stock, gleich links. Bitte bringt ein Buch und etwas zu trinken mit. Bis Samstag!",
+        "path": "audio/A1.check_0.wav"
+      }
+    ]
+  },
+  "bonus_finish": {
+    "id": "hof8.finish",
+    "type": "reply_tiles",
+    "grading": "key",
+    "prompt_ru": "Гость спрашивает «Wann beginnt der Fotokurs? Wo ist der Schlüssel?» Сначала назови время начала курса, затем скажи, что ключ у тебя.",
+    "tiles": [
+      "um halb neun.",
+      "Ich habe",
+      "Der Fotokurs",
+      "den Schlüssel.",
+      "Ben hat",
+      "beginnt",
+      "um neun."
+    ],
+    "pick": 5,
+    "accepted_orders": [
+      [
+        "Der Fotokurs",
+        "beginnt",
+        "um neun.",
+        "Ich habe",
+        "den Schlüssel."
+      ]
+    ],
+    "explanation_ru": "Мира просила прийти в 08:30. Сам курс начинается в 09:00. Ключ уже у тебя, поэтому скажи Ich habe den Schlüssel."
+  },
+  "prompt_overrides_ru": {
+    "A1.10.03": "Послушай отказ и встречный вопрос. Сравни, как меняется голос в конце реплик. Повтори по желанию.",
+    "A1.06.05": "Расположи дела по порядку.",
+    "A1.07.05": "Восстанови маршрут от первого шага до последнего."
+  }
+}

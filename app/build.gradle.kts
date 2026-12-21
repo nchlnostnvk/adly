@@ -1,6 +1,7 @@
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.plugin.compose")
+    id("org.jetbrains.kotlin.plugin.serialization")
     id("com.google.devtools.ksp")
 }
 
@@ -11,11 +12,12 @@ android {
         applicationId = "de.adly"
         minSdk = 26
         targetSdk = 37
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 9
+        versionName = "0.6.0"
         testInstrumentationRunner = "de.adly.AdlyTestRunner"
     }
     buildFeatures { compose = true }
+    sourceSets["androidTest"].assets.directories.add("schemas")
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17

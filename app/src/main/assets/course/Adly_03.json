@@ -1,0 +1,154 @@
+{
+  "base_version": "0.1.0",
+  "addon_revision": "02R.1",
+  "pilot_revision": "03.1",
+  "route": [
+    "A0.01",
+    "A0.02",
+    "A0.03",
+    "A0.04",
+    "A0.check",
+    "A1.01"
+  ],
+  "dictations": {
+    "A0.02.08": {
+      "prompt_ru": "Прослушай фамилию по буквам и впиши её в поле Name.",
+      "transcript_de": "M, E, I, E, R."
+    },
+    "A0.03.08": {
+      "prompt_ru": "Прослушай код Бена и запиши четыре цифры по порядку. Можно написать словами.",
+      "transcript_de": "Sechs, eins, neun, vier."
+    }
+  },
+  "phonetics_questions_ru": {
+    "A0.02.03": "Удалось разделить слова на две пары по звучанию гласного?",
+    "A0.03.03": "Получилось начать vier и fünf с одного звука [f], а zehn — с [ts]?",
+    "A0.04.03": "Получилось произнести долгий гласный в Tee и короткий в bitte?",
+    "A1.01.03": "Получилось начать все три слова со звука [v] и выделить второй слог в woher?"
+  },
+  "checkpoint": {
+    "id": "A0.check",
+    "base_variant_id": "tom",
+    "base_prompt_overrides_ru": {
+      "A0.check.6": "Перенеси фамилию и номер стола с карточки в мини-анкету. Коротко попрощайся с Томом."
+    },
+    "variants": [
+      {
+        "variant_id": "nora",
+        "voice_a": "high",
+        "voice_b": "low",
+        "listening_de": [
+          {
+            "speaker": "A",
+            "text_de": "Hallo, ich bin Nora. Dein Code ist null, vier, sieben, sechs."
+          },
+          {
+            "speaker": "B",
+            "text_de": "Wie bitte?"
+          },
+          {
+            "speaker": "A",
+            "text_de": "Null, vier, sieben, sechs. Tschüss!"
+          }
+        ],
+        "tasks": {
+          "A0.check.1": {
+            "choices": [
+              "Nina",
+              "Lena",
+              "Nora"
+            ],
+            "correct_index": 2
+          },
+          "A0.check.2": {
+            "choices": [
+              "0746",
+              "0476",
+              "0467"
+            ],
+            "correct_index": 1
+          },
+          "A0.check.6": {
+            "prompt_ru": "Перенеси фамилию и номер стола с карточки в мини-анкету. Коротко попрощайся с Норой.",
+            "example_de": "Name: Mai. Tisch: 5. Tschüss, Nora!",
+            "checks": [
+              {
+                "key": "c1",
+                "question_ru": "В анкете стоит фамилия Mai?",
+                "tip_ru": "Сверь написание фамилии с карточкой."
+              },
+              {
+                "key": "c2",
+                "question_ru": "Указан стол 5?",
+                "tip_ru": "В поле Tisch должна стоять цифра 5."
+              },
+              {
+                "key": "c3",
+                "question_ru": "Есть прощание с Норой?",
+                "tip_ru": "Например, Tschüss, Nora!"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "variant_id": "paul",
+        "voice_a": "low",
+        "voice_b": "high",
+        "listening_de": [
+          {
+            "speaker": "A",
+            "text_de": "Hallo, ich bin Paul. Dein Code ist sieben, drei, eins, fünf."
+          },
+          {
+            "speaker": "B",
+            "text_de": "Wie bitte?"
+          },
+          {
+            "speaker": "A",
+            "text_de": "Sieben, drei, eins, fünf. Tschüss!"
+          }
+        ],
+        "tasks": {
+          "A0.check.1": {
+            "choices": [
+              "Paul",
+              "Jan",
+              "Emil"
+            ],
+            "correct_index": 0
+          },
+          "A0.check.2": {
+            "choices": [
+              "7315",
+              "7135",
+              "7351"
+            ],
+            "correct_index": 0
+          },
+          "A0.check.6": {
+            "prompt_ru": "Перенеси фамилию и номер стола с карточки в мини-анкету. Коротко попрощайся с Паулем.",
+            "example_de": "Name: Mai. Tisch: 5. Tschüss, Paul!",
+            "checks": [
+              {
+                "key": "c1",
+                "question_ru": "В анкете стоит фамилия Mai?",
+                "tip_ru": "Сверь написание фамилии с карточкой."
+              },
+              {
+                "key": "c2",
+                "question_ru": "Указан стол 5?",
+                "tip_ru": "В поле Tisch должна стоять цифра 5."
+              },
+              {
+                "key": "c3",
+                "question_ru": "Есть прощание с Паулем?",
+                "tip_ru": "Например, Tschüss, Paul!"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

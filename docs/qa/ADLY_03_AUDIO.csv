@@ -1,0 +1,43 @@
+﻿source,index,role,text_de,apk_path
+A0.01.01,0,A,Hallo! Ich heiße Ben. Und du?,assets/audio/A0.01.01_0.wav
+A0.01.01,1,B,"Hallo, Ben! Ich bin Mira.",assets/audio/A0.01.01_1.wav
+A0.01.03,0,model,Ich heiße Mira.,assets/audio/A0.01.03_0.wav
+A0.01.03,1,model,Ich bin Ben.,assets/audio/A0.01.03_1.wav
+A0.02.01,0,A,"Ihr Name, bitte?",assets/audio/A0.02.01_0.wav
+A0.02.01,1,B,Klein.,assets/audio/A0.02.01_1.wav
+A0.02.01,2,A,Wie bitte?,assets/audio/A0.02.01_2.wav
+A0.02.01,3,B,"Klein. K, L, E, I, N.",assets/audio/A0.02.01_3.wav
+A0.02.03,0,model,Sie,assets/audio/A0.02.03_0.wav
+A0.02.03,1,model,mein,assets/audio/A0.02.03_1.wav
+A0.02.03,2,model,wie,assets/audio/A0.02.03_2.wav
+A0.02.03,3,model,klein,assets/audio/A0.02.03_3.wav
+A0.02.08,0,B,"M, E, I, E, R.",assets/audio/A0.02.08_0.wav
+A0.03.01,0,A,Der Code?,assets/audio/A0.03.01_0.wav
+A0.03.01,1,B,"Zwei, null, fünf, acht.",assets/audio/A0.03.01_1.wav
+A0.03.01,2,A,Danke!,assets/audio/A0.03.01_2.wav
+A0.03.03,0,model,vier,assets/audio/A0.03.03_0.wav
+A0.03.03,1,model,fünf,assets/audio/A0.03.03_1.wav
+A0.03.03,2,model,sieben,assets/audio/A0.03.03_2.wav
+A0.03.03,3,model,zehn,assets/audio/A0.03.03_3.wav
+A0.03.08,0,A,"Sechs, eins, neun, vier.",assets/audio/A0.03.08_0.wav
+A0.04.01,0,A,Einen Tee?,assets/audio/A0.04.01_0.wav
+A0.04.01,1,B,"Nein, danke. Ein Wasser, bitte.",assets/audio/A0.04.01_1.wav
+A0.04.01,2,A,"Hier, bitte.",assets/audio/A0.04.01_2.wav
+A0.04.03,0,model,Tee,assets/audio/A0.04.03_0.wav
+A0.04.03,1,model,Wasser,assets/audio/A0.04.03_1.wav
+A0.04.03,2,model,bitte,assets/audio/A0.04.03_2.wav
+A0.check,0,A,"Hallo, ich bin Tom. Dein Code ist drei, acht, null, zwei.",assets/audio/A0.check_0.wav
+A0.check,1,B,Wie bitte?,assets/audio/A0.check_1.wav
+A0.check,2,A,"Drei, acht, null, zwei. Tschüss!",assets/audio/A0.check_2.wav
+A1.01.01,0,A,"Woher kommst du, Mira?",assets/audio/A1.01.01_0.wav
+A1.01.01,1,B,Ich komme aus Wien. Jetzt wohne ich in Köln. Und du?,assets/audio/A1.01.01_1.wav
+A1.01.01,2,A,Ich wohne auch in Köln.,assets/audio/A1.01.01_2.wav
+A1.01.03,0,model,Wien,assets/audio/A1.01.03_0.wav
+A1.01.03,1,model,wohnen,assets/audio/A1.01.03_1.wav
+A1.01.03,2,model,woher,assets/audio/A1.01.03_2.wav
+A0.check.nora,0,A,"Hallo, ich bin Nora. Dein Code ist null, vier, sieben, sechs.",assets/audio/A0.check.nora_0.wav
+A0.check.nora,1,B,Wie bitte?,assets/audio/A0.check.nora_1.wav
+A0.check.nora,2,A,"Null, vier, sieben, sechs. Tschüss!",assets/audio/A0.check.nora_2.wav
+A0.check.paul,0,A,"Hallo, ich bin Paul. Dein Code ist sieben, drei, eins, fünf.",assets/audio/A0.check.paul_0.wav
+A0.check.paul,1,B,Wie bitte?,assets/audio/A0.check.paul_1.wav
+A0.check.paul,2,A,"Sieben, drei, eins, fünf. Tschüss!",assets/audio/A0.check.paul_2.wav

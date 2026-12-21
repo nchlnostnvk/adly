@@ -1,0 +1,1192 @@
+{
+  "version": "04.1",
+  "base_version": "0.1.0",
+  "addon_revision": "02R.1",
+  "pilot_revision": "03.1",
+  "words": [
+    {
+      "id": "hello",
+      "module_id": "A0.01",
+      "lexicon_index": 0,
+      "de": "Hallo!",
+      "ru": "Привет!",
+      "example_de": "Hallo, Ben!",
+      "example_ru": "Привет, Бен!",
+      "rule_id": "greet",
+      "audio_path": "audio/words/hello.wav",
+      "spoken_de": "Hallo!"
+    },
+    {
+      "id": "my_name",
+      "module_id": "A0.01",
+      "lexicon_index": 1,
+      "de": "Ich heiße …",
+      "ru": "Меня зовут …",
+      "example_de": "Ich heiße Mira.",
+      "example_ru": "Меня зовут Мира.",
+      "rule_id": "intro",
+      "audio_path": "audio/words/my_name.wav",
+      "spoken_de": "Ich heiße Mira."
+    },
+    {
+      "id": "and_you",
+      "module_id": "A0.01",
+      "lexicon_index": 2,
+      "de": "Und du?",
+      "ru": "А ты?",
+      "example_de": "Ich bin Alex. Und du?",
+      "example_ru": "Я Алекс. А ты?",
+      "rule_id": "intro",
+      "audio_path": "audio/words/and_you.wav",
+      "spoken_de": "Und du?"
+    },
+    {
+      "id": "bye",
+      "module_id": "A0.01",
+      "lexicon_index": 3,
+      "de": "Tschüss!",
+      "ru": "Пока!",
+      "example_de": "Tschüss, Lina!",
+      "example_ru": "Пока, Лина!",
+      "rule_id": "greet",
+      "audio_path": "audio/words/bye.wav",
+      "spoken_de": "Tschüss!"
+    },
+    {
+      "id": "name",
+      "module_id": "A0.02",
+      "lexicon_index": 0,
+      "de": "der Name",
+      "ru": "имя",
+      "example_de": "Ihr Name, bitte?",
+      "example_ru": "Ваша фамилия, пожалуйста.",
+      "rule_id": "spelling",
+      "audio_path": "audio/words/name.wav",
+      "spoken_de": "der Name"
+    },
+    {
+      "id": "pardon",
+      "module_id": "A0.02",
+      "lexicon_index": 1,
+      "de": "Wie bitte?",
+      "ru": "Простите, что вы сказали?",
+      "example_de": "Wie bitte? Noch einmal, bitte.",
+      "example_ru": "Простите, что вы сказали? Повторите, пожалуйста.",
+      "rule_id": "repeat",
+      "audio_path": "audio/words/pardon.wav",
+      "spoken_de": "Wie bitte?"
+    },
+    {
+      "id": "slowly",
+      "module_id": "A0.02",
+      "lexicon_index": 2,
+      "de": "Bitte langsam.",
+      "ru": "Помедленнее, пожалуйста.",
+      "example_de": "Bitte langsam. Ich lerne Deutsch.",
+      "example_ru": "Помедленнее, пожалуйста. Я учу немецкий.",
+      "rule_id": "repeat",
+      "audio_path": "audio/words/slowly.wav",
+      "spoken_de": "Bitte langsam."
+    },
+    {
+      "id": "thanks",
+      "module_id": "A0.02",
+      "lexicon_index": 3,
+      "de": "Danke!",
+      "ru": "Спасибо!",
+      "example_de": "Danke, Mira!",
+      "example_ru": "Спасибо, Мира!",
+      "rule_id": "repeat",
+      "audio_path": "audio/words/thanks.wav",
+      "spoken_de": "Danke!"
+    },
+    {
+      "id": "zero",
+      "module_id": "A0.03",
+      "lexicon_index": 0,
+      "de": "null",
+      "ru": "ноль",
+      "example_de": "Die erste Ziffer ist null.",
+      "example_ru": "Первая цифра — ноль.",
+      "rule_id": "digits",
+      "audio_path": "audio/words/zero.wav",
+      "spoken_de": "null"
+    },
+    {
+      "id": "two",
+      "module_id": "A0.03",
+      "lexicon_index": 1,
+      "de": "zwei",
+      "ru": "два",
+      "example_de": "Die zweite Ziffer ist zwei.",
+      "example_ru": "Вторая цифра — два.",
+      "rule_id": "digits",
+      "audio_path": "audio/words/two.wav",
+      "spoken_de": "zwei"
+    },
+    {
+      "id": "five",
+      "module_id": "A0.03",
+      "lexicon_index": 2,
+      "de": "fünf",
+      "ru": "пять",
+      "example_de": "Die letzte Ziffer ist fünf.",
+      "example_ru": "Последняя цифра — пять.",
+      "rule_id": "digits",
+      "audio_path": "audio/words/five.wav",
+      "spoken_de": "fünf"
+    },
+    {
+      "id": "eight",
+      "module_id": "A0.03",
+      "lexicon_index": 3,
+      "de": "acht",
+      "ru": "восемь",
+      "example_de": "Der Code endet mit acht.",
+      "example_ru": "Код заканчивается восьмёркой.",
+      "rule_id": "digits",
+      "audio_path": "audio/words/eight.wav",
+      "spoken_de": "acht"
+    },
+    {
+      "id": "tea",
+      "module_id": "A0.04",
+      "lexicon_index": 0,
+      "de": "einen Tee",
+      "ru": "чай, одну порцию",
+      "example_de": "Einen Tee, bitte.",
+      "example_ru": "Один чай, пожалуйста.",
+      "rule_id": "order",
+      "audio_path": "audio/words/tea.wav",
+      "spoken_de": "einen Tee"
+    },
+    {
+      "id": "water",
+      "module_id": "A0.04",
+      "lexicon_index": 1,
+      "de": "ein Wasser",
+      "ru": "воду, одну порцию",
+      "example_de": "Ein Wasser, bitte.",
+      "example_ru": "Одну воду, пожалуйста.",
+      "rule_id": "order",
+      "audio_path": "audio/words/water.wav",
+      "spoken_de": "ein Wasser"
+    },
+    {
+      "id": "accept",
+      "module_id": "A0.04",
+      "lexicon_index": 2,
+      "de": "ja, bitte",
+      "ru": "да, пожалуйста",
+      "example_de": "Noch einen Tee? – Ja, bitte.",
+      "example_ru": "Ещё чаю? — Да, пожалуйста.",
+      "rule_id": "answer",
+      "audio_path": "audio/words/accept.wav",
+      "spoken_de": "ja, bitte"
+    },
+    {
+      "id": "decline",
+      "module_id": "A0.04",
+      "lexicon_index": 3,
+      "de": "nein, danke",
+      "ru": "нет, спасибо",
+      "example_de": "Noch ein Wasser? – Nein, danke.",
+      "example_ru": "Ещё воды? — Нет, спасибо.",
+      "rule_id": "answer",
+      "audio_path": "audio/words/decline.wav",
+      "spoken_de": "nein, danke"
+    },
+    {
+      "id": "origin_q",
+      "module_id": "A1.01",
+      "lexicon_index": 0,
+      "de": "Woher kommst du?",
+      "ru": "Откуда ты?",
+      "example_de": "Woher kommst du, Ben?",
+      "example_ru": "Откуда ты, Бен?",
+      "rule_id": "place",
+      "audio_path": "audio/words/origin_q.wav",
+      "spoken_de": "Woher kommst du?"
+    },
+    {
+      "id": "home_q",
+      "module_id": "A1.01",
+      "lexicon_index": 1,
+      "de": "Wo wohnst du?",
+      "ru": "Где ты живёшь?",
+      "example_de": "Wo wohnst du jetzt?",
+      "example_ru": "Где ты сейчас живёшь?",
+      "rule_id": "wohnen",
+      "audio_path": "audio/words/home_q.wav",
+      "spoken_de": "Wo wohnst du?"
+    },
+    {
+      "id": "from_vienna",
+      "module_id": "A1.01",
+      "lexicon_index": 2,
+      "de": "aus Wien",
+      "ru": "из Вены",
+      "example_de": "Ich komme aus Wien.",
+      "example_ru": "Я из Вены.",
+      "rule_id": "place",
+      "audio_path": "audio/words/from_vienna.wav",
+      "spoken_de": "aus Wien"
+    },
+    {
+      "id": "in_cologne",
+      "module_id": "A1.01",
+      "lexicon_index": 3,
+      "de": "in Köln",
+      "ru": "в Кёльне",
+      "example_de": "Ich wohne in Köln.",
+      "example_ru": "Я живу в Кёльне.",
+      "rule_id": "place",
+      "audio_path": "audio/words/in_cologne.wav",
+      "spoken_de": "in Köln"
+    }
+  ],
+  "rules": [
+    {
+      "id": "greet",
+      "module_id": "A0.01",
+      "category": "communication",
+      "title_ru": "Приветствие и прощание",
+      "body_ru": "При встрече с другом скажи Hallo! Уходя, можно сказать Tschüss!",
+      "examples": [
+        {
+          "de": "Hallo, Felix!",
+          "ru": "Привет, Феликс!"
+        },
+        {
+          "de": "Tschüss, Mia!",
+          "ru": "Пока, Миа!"
+        }
+      ],
+      "practice": {
+        "id": "practice.greet",
+        "prompt": "Занятие закончилось. Попрощайся с Беном.",
+        "choices": [
+          "Hallo, Ben!",
+          "Tschüss, Ben!",
+          "Und du?"
+        ],
+        "correct_index": 1,
+        "explanation_ru": "Tschüss говорят при расставании."
+      }
+    },
+    {
+      "id": "intro",
+      "module_id": "A0.01",
+      "category": "grammar",
+      "title_ru": "Как представиться",
+      "body_ru": "После ich можно сказать bin или heiße и добавить имя. С du используй bist или heißt. Короткий встречный вопрос — Und du?",
+      "examples": [
+        {
+          "de": "Ich bin Mia.",
+          "ru": "Я Миа."
+        },
+        {
+          "de": "Wie heißt du?",
+          "ru": "Как тебя зовут?"
+        }
+      ],
+      "practice": {
+        "id": "practice.intro",
+        "prompt": "Ich ___ Felix.",
+        "choices": [
+          "bist",
+          "ist",
+          "bin"
+        ],
+        "correct_index": 2,
+        "explanation_ru": "К ich подходит bin. С du употребляется bist."
+      }
+    },
+    {
+      "id": "ich",
+      "module_id": "A0.01",
+      "category": "phonetics",
+      "title_ru": "Мягкий звук в ich",
+      "body_ru": "В ich сочетание ch передаёт мягкий звук [ç]. Слегка подними середину языка к нёбу и пропусти воздух. Произнеси ich вместе со следующим словом.",
+      "examples": [
+        {
+          "de": "Ich bin Lea.",
+          "ru": "Я Леа."
+        },
+        {
+          "de": "Ich heiße Ben.",
+          "ru": "Меня зовут Бен."
+        }
+      ],
+      "practice": {
+        "id": "practice.ich",
+        "prompt": "Какие буквы передают звук [ç] в слове ich?",
+        "choices": [
+          "ch",
+          "i",
+          "h"
+        ],
+        "correct_index": 0,
+        "explanation_ru": "В ich две буквы ch вместе передают один звук."
+      }
+    },
+    {
+      "id": "repeat",
+      "module_id": "A0.02",
+      "category": "communication",
+      "title_ru": "Как переспросить",
+      "body_ru": "Если не расслышал, скажи Wie bitte? Чтобы собеседник говорил медленнее, попроси Bitte langsam. После повтора поблагодари его.",
+      "examples": [
+        {
+          "de": "Wie bitte?",
+          "ru": "Простите, что вы сказали?"
+        },
+        {
+          "de": "Bitte langsam. Danke!",
+          "ru": "Помедленнее, пожалуйста. Спасибо!"
+        }
+      ],
+      "practice": {
+        "id": "practice.repeat",
+        "prompt": "Ты не расслышал фамилию. Переспроси.",
+        "choices": [
+          "Danke!",
+          "Wie bitte?",
+          "Tschüss!"
+        ],
+        "correct_index": 1,
+        "explanation_ru": "Wie bitte? просит повторить сказанное."
+      }
+    },
+    {
+      "id": "spelling",
+      "module_id": "A0.02",
+      "category": "communication",
+      "title_ru": "Фамилия по буквам",
+      "body_ru": "В анкете смотри, какое имя запрашивает поле. Если фамилию диктуют по буквам, запиши их в том же порядке и начни с заглавной.",
+      "examples": [
+        {
+          "de": "M, A, I → Mai",
+          "ru": "Фамилия Май."
+        },
+        {
+          "de": "B, E, R, G → Berg",
+          "ru": "Фамилия Берг."
+        }
+      ],
+      "practice": {
+        "id": "practice.spelling",
+        "prompt": "Как записать фамилию B, A, U, E, R?",
+        "choices": [
+          "Brauer",
+          "Baur",
+          "Bauer"
+        ],
+        "correct_index": 2,
+        "explanation_ru": "После B идут A и U, затем E и R."
+      }
+    },
+    {
+      "id": "ie_ei",
+      "module_id": "A0.02",
+      "category": "phonetics",
+      "title_ru": "Чем отличаются ie и ei",
+      "body_ru": "В словах wie и sie сочетание ie звучит как долгое «и». В mein и klein буквы ei передают звук, близкий к «ай».",
+      "examples": [
+        {
+          "de": "Wie bitte?",
+          "ru": "Простите, что вы сказали?"
+        },
+        {
+          "de": "Mein Name ist Klein.",
+          "ru": "Моя фамилия Кляйн."
+        }
+      ],
+      "practice": {
+        "id": "practice.ie_ei",
+        "prompt": "В каком слове слышится долгое «и»?",
+        "choices": [
+          "mein",
+          "wie",
+          "klein"
+        ],
+        "correct_index": 1,
+        "explanation_ru": "В wie буква i стоит перед e."
+      }
+    },
+    {
+      "id": "digits",
+      "module_id": "A0.03",
+      "category": "communication",
+      "title_ru": "Как понять код",
+      "body_ru": "Слушай цифры по одной и сохраняй их порядок. Ноль в начале тоже входит в код. Ноль — null, один — eins, два — zwei, три — drei, четыре — vier, пять — fünf, шесть — sechs, семь — sieben, восемь — acht, девять — neun.",
+      "examples": [
+        {
+          "de": "Null, zwei, acht.",
+          "ru": "028"
+        },
+        {
+          "de": "Vier, eins, sieben.",
+          "ru": "417"
+        }
+      ],
+      "practice": {
+        "id": "practice.digits",
+        "prompt": "Как записать «null, acht, zwei, fünf»?",
+        "choices": [
+          "0825",
+          "8025",
+          "0852"
+        ],
+        "correct_index": 0,
+        "explanation_ru": "Начни с нуля и поставь zwei перед fünf."
+      }
+    },
+    {
+      "id": "numbers_sound",
+      "module_id": "A0.03",
+      "category": "phonetics",
+      "title_ru": "Звуки в названиях чисел",
+      "body_ru": "В vier и fünf слышен один и тот же начальный звук [f]. В zehn начни с [ts]. Для ü в fünf попробуй произнести «и» с округлёнными губами.",
+      "examples": [
+        {
+          "de": "vier und fünf",
+          "ru": "четыре и пять"
+        },
+        {
+          "de": "zehn",
+          "ru": "десять"
+        }
+      ],
+      "practice": {
+        "id": "practice.numbers_sound",
+        "prompt": "Какие два слова начинаются с одного звука?",
+        "choices": [
+          "vier и zehn",
+          "fünf и zehn",
+          "vier и fünf"
+        ],
+        "correct_index": 2,
+        "explanation_ru": "В этих словах v и f звучат как [f]."
+      }
+    },
+    {
+      "id": "order",
+      "module_id": "A0.04",
+      "category": "grammar",
+      "title_ru": "Einen Tee или ein Wasser",
+      "body_ru": "При заказе запоминай напиток вместе с формой артикля. Для der Tee в роли дополнения нужно einen Tee. Для das Wasser — ein Wasser.",
+      "examples": [
+        {
+          "de": "Ich möchte einen Tee.",
+          "ru": "Я хочу чай."
+        },
+        {
+          "de": "Ein Wasser, bitte.",
+          "ru": "Одну воду, пожалуйста."
+        }
+      ],
+      "practice": {
+        "id": "practice.order",
+        "prompt": "Ich möchte ___ Wasser.",
+        "choices": [
+          "einen",
+          "ein",
+          "eine"
+        ],
+        "correct_index": 1,
+        "explanation_ru": "У Wasser средний род. Здесь подходит ein."
+      }
+    },
+    {
+      "id": "answer",
+      "module_id": "A0.04",
+      "category": "communication",
+      "title_ru": "Согласие и отказ",
+      "body_ru": "Когда тебе что-то предлагают, Ja, bitte означает согласие, а Nein, danke — вежливый отказ. Слушай, не последует ли за отказом другой заказ.",
+      "examples": [
+        {
+          "de": "Noch einen Tee? – Ja, bitte.",
+          "ru": "Ещё чаю? — Да, пожалуйста."
+        },
+        {
+          "de": "Nein, danke. Ein Wasser, bitte.",
+          "ru": "Нет, спасибо. Одну воду, пожалуйста."
+        }
+      ],
+      "practice": {
+        "id": "practice.answer",
+        "prompt": "Тебе предлагают воду. Согласись.",
+        "choices": [
+          "Nein, danke.",
+          "Tschüss!",
+          "Ja, bitte."
+        ],
+        "correct_index": 2,
+        "explanation_ru": "Ja подтверждает согласие, bitte делает ответ вежливым."
+      }
+    },
+    {
+      "id": "length",
+      "module_id": "A0.04",
+      "category": "phonetics",
+      "title_ru": "Долгий и короткий гласный",
+      "body_ru": "В Tee удержи гласный [eː]. В bitte первый гласный короткий. Попробуй сказать заказ целиком и сохранить разницу в длительности.",
+      "examples": [
+        {
+          "de": "Tee, bitte.",
+          "ru": "Чай, пожалуйста."
+        },
+        {
+          "de": "Bitte langsam.",
+          "ru": "Помедленнее, пожалуйста."
+        }
+      ],
+      "practice": {
+        "id": "practice.length",
+        "prompt": "В каком слове нужно дольше тянуть первый гласный?",
+        "choices": [
+          "Tee",
+          "bitte"
+        ],
+        "correct_index": 0,
+        "explanation_ru": "В Tee сочетание ee обозначает долгий гласный."
+      }
+    },
+    {
+      "id": "place",
+      "module_id": "A1.01",
+      "category": "grammar",
+      "title_ru": "Woher и wo",
+      "body_ru": "Woher спрашивает, откуда человек родом. Перед названием города в ответе ставь aus. Wo спрашивает, где он живёт. Для города используй in. В анкете Wohnort — нынешнее место жительства.",
+      "examples": [
+        {
+          "de": "Ich komme aus Graz.",
+          "ru": "Я из Граца."
+        },
+        {
+          "de": "Ich wohne in Bonn.",
+          "ru": "Я живу в Бонне."
+        }
+      ],
+      "practice": {
+        "id": "practice.place",
+        "prompt": "Woher kommst du? – Ich komme ___ Berlin.",
+        "choices": [
+          "in",
+          "aus",
+          "um"
+        ],
+        "correct_index": 1,
+        "explanation_ru": "На вопрос Woher? здесь отвечаем aus Berlin."
+      }
+    },
+    {
+      "id": "wohnen",
+      "module_id": "A1.01",
+      "category": "grammar",
+      "title_ru": "Ich wohne и du wohnst",
+      "body_ru": "У глагола wohnen после ich окончание -e, после du — -st. В вопросе с wo глагол ставится перед du.",
+      "examples": [
+        {
+          "de": "Ich wohne in Hamburg.",
+          "ru": "Я живу в Гамбурге."
+        },
+        {
+          "de": "Wo wohnst du?",
+          "ru": "Где ты живёшь?"
+        }
+      ],
+      "practice": {
+        "id": "practice.wohnen",
+        "prompt": "___ du in Dresden?",
+        "choices": [
+          "Wohnst",
+          "Wohne",
+          "Wohnt"
+        ],
+        "correct_index": 0,
+        "explanation_ru": "С du используем wohnst."
+      }
+    },
+    {
+      "id": "v2",
+      "module_id": "A1.01",
+      "category": "grammar",
+      "title_ru": "Порядок слов после Jetzt",
+      "body_ru": "В обычном немецком утверждении спрягаемый глагол стоит на втором месте. Если в начале уже есть Jetzt, следом ставь глагол, а за ним подлежащее.",
+      "examples": [
+        {
+          "de": "Jetzt wohne ich in Berlin.",
+          "ru": "Теперь я живу в Берлине."
+        },
+        {
+          "de": "Heute lerne ich Deutsch.",
+          "ru": "Сегодня я учу немецкий."
+        }
+      ],
+      "practice": {
+        "id": "practice.v2",
+        "prompt": "Выбери обычное утверждение с Jetzt.",
+        "choices": [
+          "Jetzt ich wohne in Kiel.",
+          "Jetzt wohne ich in Kiel.",
+          "Jetzt in Kiel ich wohne."
+        ],
+        "correct_index": 1,
+        "explanation_ru": "Jetzt занимает первую позицию, wohne — вторую."
+      }
+    },
+    {
+      "id": "w",
+      "module_id": "A1.01",
+      "category": "phonetics",
+      "title_ru": "Немецкая буква w",
+      "body_ru": "В словах Wien, wohnen и woher буква w звучит как звонкий [v]. В woher выдели второй слог.",
+      "examples": [
+        {
+          "de": "Woher kommst du?",
+          "ru": "Откуда ты?"
+        },
+        {
+          "de": "Ich wohne in Wien.",
+          "ru": "Я живу в Вене."
+        }
+      ],
+      "practice": {
+        "id": "practice.w",
+        "prompt": "Как звучит w в слове wohnen?",
+        "choices": [
+          "[f]",
+          "[b]",
+          "[v]"
+        ],
+        "correct_index": 2,
+        "explanation_ru": "В начале wohnen произнеси звонкий [v]."
+      }
+    }
+  ],
+  "task_links": [
+    {
+      "task_id": "A0.01.01",
+      "skill": "listening",
+      "rule_ids": [
+        "intro"
+      ],
+      "word_ids": [
+        "hello",
+        "my_name",
+        "and_you"
+      ]
+    },
+    {
+      "task_id": "A0.01.02",
+      "skill": "recognition",
+      "rule_ids": [
+        "greet",
+        "intro"
+      ],
+      "word_ids": [
+        "hello",
+        "my_name",
+        "and_you",
+        "bye"
+      ]
+    },
+    {
+      "task_id": "A0.01.03",
+      "skill": "phonetics",
+      "rule_ids": [
+        "ich"
+      ],
+      "word_ids": [
+        "my_name"
+      ]
+    },
+    {
+      "task_id": "A0.01.04",
+      "skill": "grammar",
+      "rule_ids": [
+        "intro"
+      ],
+      "word_ids": []
+    },
+    {
+      "task_id": "A0.01.05",
+      "skill": "dialogue",
+      "rule_ids": [
+        "greet"
+      ],
+      "word_ids": [
+        "bye"
+      ]
+    },
+    {
+      "task_id": "A0.01.06",
+      "skill": "recall",
+      "rule_ids": [
+        "greet",
+        "intro"
+      ],
+      "word_ids": [
+        "hello",
+        "my_name",
+        "and_you",
+        "bye"
+      ]
+    },
+    {
+      "task_id": "A0.01.07",
+      "skill": "dialogue",
+      "rule_ids": [
+        "intro",
+        "greet"
+      ],
+      "word_ids": [
+        "hello",
+        "my_name"
+      ]
+    },
+    {
+      "task_id": "A0.01.08",
+      "skill": "writing",
+      "rule_ids": [
+        "intro",
+        "greet"
+      ],
+      "word_ids": [
+        "hello",
+        "my_name"
+      ]
+    },
+    {
+      "task_id": "A0.02.01",
+      "skill": "listening",
+      "rule_ids": [
+        "spelling",
+        "ie_ei"
+      ],
+      "word_ids": [
+        "name",
+        "pardon"
+      ]
+    },
+    {
+      "task_id": "A0.02.02",
+      "skill": "recognition",
+      "rule_ids": [
+        "repeat",
+        "spelling"
+      ],
+      "word_ids": [
+        "name",
+        "pardon",
+        "slowly",
+        "thanks"
+      ]
+    },
+    {
+      "task_id": "A0.02.03",
+      "skill": "phonetics",
+      "rule_ids": [
+        "ie_ei"
+      ],
+      "word_ids": [
+        "pardon"
+      ]
+    },
+    {
+      "task_id": "A0.02.04",
+      "skill": "dialogue",
+      "rule_ids": [
+        "repeat"
+      ],
+      "word_ids": [
+        "pardon"
+      ]
+    },
+    {
+      "task_id": "A0.02.05",
+      "skill": "reading",
+      "rule_ids": [
+        "ie_ei",
+        "spelling"
+      ],
+      "word_ids": [
+        "name"
+      ]
+    },
+    {
+      "task_id": "A0.02.06",
+      "skill": "recall",
+      "rule_ids": [
+        "repeat",
+        "spelling"
+      ],
+      "word_ids": [
+        "name",
+        "pardon",
+        "slowly",
+        "thanks"
+      ]
+    },
+    {
+      "task_id": "A0.02.07",
+      "skill": "dialogue",
+      "rule_ids": [
+        "repeat"
+      ],
+      "word_ids": [
+        "slowly",
+        "thanks"
+      ]
+    },
+    {
+      "task_id": "A0.02.08",
+      "skill": "writing",
+      "rule_ids": [
+        "spelling",
+        "ie_ei"
+      ],
+      "word_ids": [
+        "name"
+      ]
+    },
+    {
+      "task_id": "A0.03.01",
+      "skill": "listening",
+      "rule_ids": [
+        "digits"
+      ],
+      "word_ids": [
+        "two",
+        "zero",
+        "five",
+        "eight"
+      ]
+    },
+    {
+      "task_id": "A0.03.02",
+      "skill": "recognition",
+      "rule_ids": [
+        "digits"
+      ],
+      "word_ids": [
+        "zero",
+        "two",
+        "five",
+        "eight"
+      ]
+    },
+    {
+      "task_id": "A0.03.03",
+      "skill": "phonetics",
+      "rule_ids": [
+        "numbers_sound"
+      ],
+      "word_ids": [
+        "five"
+      ]
+    },
+    {
+      "task_id": "A0.03.04",
+      "skill": "recognition",
+      "rule_ids": [
+        "digits"
+      ],
+      "word_ids": []
+    },
+    {
+      "task_id": "A0.03.05",
+      "skill": "reading",
+      "rule_ids": [
+        "digits"
+      ],
+      "word_ids": [
+        "zero"
+      ]
+    },
+    {
+      "task_id": "A0.03.06",
+      "skill": "recall",
+      "rule_ids": [
+        "digits"
+      ],
+      "word_ids": [
+        "zero",
+        "two",
+        "five",
+        "eight"
+      ]
+    },
+    {
+      "task_id": "A0.03.07",
+      "skill": "dialogue",
+      "rule_ids": [
+        "digits"
+      ],
+      "word_ids": [
+        "five",
+        "two",
+        "zero"
+      ]
+    },
+    {
+      "task_id": "A0.03.08",
+      "skill": "writing",
+      "rule_ids": [
+        "digits"
+      ],
+      "word_ids": []
+    },
+    {
+      "task_id": "A0.04.01",
+      "skill": "listening",
+      "rule_ids": [
+        "answer",
+        "order"
+      ],
+      "word_ids": [
+        "tea",
+        "decline",
+        "water"
+      ]
+    },
+    {
+      "task_id": "A0.04.02",
+      "skill": "recognition",
+      "rule_ids": [
+        "order",
+        "answer"
+      ],
+      "word_ids": [
+        "tea",
+        "water",
+        "accept",
+        "decline"
+      ]
+    },
+    {
+      "task_id": "A0.04.03",
+      "skill": "phonetics",
+      "rule_ids": [
+        "length"
+      ],
+      "word_ids": [
+        "tea"
+      ]
+    },
+    {
+      "task_id": "A0.04.04",
+      "skill": "grammar",
+      "rule_ids": [
+        "order"
+      ],
+      "word_ids": [
+        "tea"
+      ]
+    },
+    {
+      "task_id": "A0.04.05",
+      "skill": "dialogue",
+      "rule_ids": [
+        "answer"
+      ],
+      "word_ids": [
+        "decline",
+        "tea"
+      ]
+    },
+    {
+      "task_id": "A0.04.06",
+      "skill": "recall",
+      "rule_ids": [
+        "order",
+        "answer"
+      ],
+      "word_ids": [
+        "tea",
+        "water",
+        "accept",
+        "decline"
+      ]
+    },
+    {
+      "task_id": "A0.04.07",
+      "skill": "dialogue",
+      "rule_ids": [
+        "order",
+        "repeat"
+      ],
+      "word_ids": [
+        "tea",
+        "thanks"
+      ]
+    },
+    {
+      "task_id": "A0.04.08",
+      "skill": "writing",
+      "rule_ids": [
+        "order"
+      ],
+      "word_ids": [
+        "water"
+      ]
+    },
+    {
+      "task_id": "A0.check.1",
+      "skill": "listening",
+      "rule_ids": [
+        "intro"
+      ],
+      "word_ids": [
+        "hello"
+      ]
+    },
+    {
+      "task_id": "A0.check.2",
+      "skill": "listening",
+      "rule_ids": [
+        "digits"
+      ],
+      "word_ids": []
+    },
+    {
+      "task_id": "A0.check.3",
+      "skill": "reading",
+      "rule_ids": [
+        "spelling"
+      ],
+      "word_ids": [
+        "name"
+      ]
+    },
+    {
+      "task_id": "A0.check.4",
+      "skill": "reading",
+      "rule_ids": [
+        "order"
+      ],
+      "word_ids": [
+        "tea"
+      ]
+    },
+    {
+      "task_id": "A0.check.5",
+      "skill": "dialogue",
+      "rule_ids": [
+        "repeat",
+        "intro"
+      ],
+      "word_ids": [
+        "hello",
+        "my_name",
+        "pardon",
+        "thanks"
+      ]
+    },
+    {
+      "task_id": "A0.check.6",
+      "skill": "writing",
+      "rule_ids": [
+        "spelling",
+        "greet"
+      ],
+      "word_ids": [
+        "name",
+        "bye"
+      ]
+    },
+    {
+      "task_id": "A1.01.01",
+      "skill": "listening",
+      "rule_ids": [
+        "place"
+      ],
+      "word_ids": [
+        "origin_q",
+        "from_vienna",
+        "in_cologne"
+      ]
+    },
+    {
+      "task_id": "A1.01.02",
+      "skill": "recognition",
+      "rule_ids": [
+        "place",
+        "wohnen"
+      ],
+      "word_ids": [
+        "origin_q",
+        "home_q",
+        "from_vienna",
+        "in_cologne"
+      ]
+    },
+    {
+      "task_id": "A1.01.03",
+      "skill": "phonetics",
+      "rule_ids": [
+        "w"
+      ],
+      "word_ids": [
+        "origin_q",
+        "home_q"
+      ]
+    },
+    {
+      "task_id": "A1.01.04",
+      "skill": "grammar",
+      "rule_ids": [
+        "wohnen"
+      ],
+      "word_ids": [
+        "home_q"
+      ]
+    },
+    {
+      "task_id": "A1.01.05",
+      "skill": "grammar",
+      "rule_ids": [
+        "v2",
+        "wohnen"
+      ],
+      "word_ids": []
+    },
+    {
+      "task_id": "A1.01.06",
+      "skill": "recall",
+      "rule_ids": [
+        "place",
+        "wohnen"
+      ],
+      "word_ids": [
+        "origin_q",
+        "home_q",
+        "from_vienna",
+        "in_cologne"
+      ]
+    },
+    {
+      "task_id": "A1.01.07",
+      "skill": "dialogue",
+      "rule_ids": [
+        "place"
+      ],
+      "word_ids": [
+        "and_you"
+      ]
+    },
+    {
+      "task_id": "A1.01.08",
+      "skill": "writing",
+      "rule_ids": [
+        "place"
+      ],
+      "word_ids": [
+        "from_vienna",
+        "in_cologne"
+      ]
+    }
+  ]
+}

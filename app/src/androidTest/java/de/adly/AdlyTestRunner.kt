@@ -15,3 +15,10 @@ class TestApplication : AdlyApplication() {
         Room.inMemoryDatabaseBuilder(this, ProgressDatabase::class.java).build()
     }
 }
+
+fun testCourse(context: Context): Course {
+    fun asset(path: String) = context.assets.open(path).bufferedReader().use { it.readText() }
+    return readCourse(asset(COURSE_ASSET)).revised(asset(REVISION_ASSET))
+}
+
+fun testLesson(context: Context) = testCourse(context).firstMission()

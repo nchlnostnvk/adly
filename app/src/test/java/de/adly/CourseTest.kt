@@ -38,10 +38,11 @@ class CourseTest {
     }
 
     @Test fun gradesOriginalIndicesAcrossPermutations() {
-        val lesson = readCourse(source).preview()
+        val lesson = readCourse(source).revised(revisionSource).firstMission()
         assertEquals("У двери во двор", lesson.mission.title)
-        val question = lesson.question
-        assertEquals("A0.01.04", question.id)
+        val exercise = lesson.exercises.single { it.type == "cloze" }
+        val question = exercise.content as Question
+        assertEquals("A0.01.04", exercise.id)
         assertEquals("Ich ___ Ben.", question.prompt)
         assertEquals("bin", question.choices[question.correctIndex])
         val orders = (0..30).map { question.choices.indices.shuffled(Random(it)) }.distinct()
@@ -57,13 +58,13 @@ class CourseTest {
     @Test fun gradingFollowsData() {
         val changed = compact.replaceFirst(""""choices":["bist","bin","ist"],"correct_index":1""",
             """"choices":["bist","bin","ist"],"correct_index":2""")
-        assertTrue(readCourse(changed).preview().question.grade(2))
+        assertTrue((readCourse(changed).revised(revisionSource).firstMission().exercise("A0.01.04").content as Question).grade(2))
     }
 
     private fun rejects(original: String, replacement: String, field: String) {
         val changed = compact.replaceFirst(original, replacement)
         assertNotEquals(original, compact, changed)
-        val error = assertThrows(CourseError::class.java) { readCourse(changed).preview() }
+        val error = assertThrows(CourseError::class.java) { readCourse(changed).revised(revisionSource).firstMission() }
         assertTrue(error.location, field in error.location)
     }
 
@@ -98,3 +99,5 @@ class CourseTest {
             assertThrows(CourseError::class.java) { readCourse(brokenFinish) }.location)
     }
 }
+
+val revisionSource get() = File("src/main/assets/$REVISION_ASSET").readText()

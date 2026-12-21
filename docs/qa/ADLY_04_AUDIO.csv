@@ -1,0 +1,21 @@
+﻿id,module_id,spoken_de,audio_path
+hello,A0.01,Hallo!,audio/words/hello.wav
+my_name,A0.01,Ich heiße Mira.,audio/words/my_name.wav
+and_you,A0.01,Und du?,audio/words/and_you.wav
+bye,A0.01,Tschüss!,audio/words/bye.wav
+name,A0.02,der Name,audio/words/name.wav
+pardon,A0.02,Wie bitte?,audio/words/pardon.wav
+slowly,A0.02,Bitte langsam.,audio/words/slowly.wav
+thanks,A0.02,Danke!,audio/words/thanks.wav
+zero,A0.03,null,audio/words/zero.wav
+two,A0.03,zwei,audio/words/two.wav
+five,A0.03,fünf,audio/words/five.wav
+eight,A0.03,acht,audio/words/eight.wav
+tea,A0.04,einen Tee,audio/words/tea.wav
+water,A0.04,ein Wasser,audio/words/water.wav
+accept,A0.04,"ja, bitte",audio/words/accept.wav
+decline,A0.04,"nein, danke",audio/words/decline.wav
+origin_q,A1.01,Woher kommst du?,audio/words/origin_q.wav
+home_q,A1.01,Wo wohnst du?,audio/words/home_q.wav
+from_vienna,A1.01,aus Wien,audio/words/from_vienna.wav
+in_cologne,A1.01,in Köln,audio/words/in_cologne.wav

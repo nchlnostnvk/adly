@@ -1,64 +1,81 @@
 package de.adly
 
 import java.time.Clock
-import java.util.UUID
+import kotlinx.serialization.json.Json
 import kotlin.random.Random
-
-sealed interface Action {
-    data object Open : Action
-    data object Back : Action
-    data class Select(val originalIndex: Int) : Action
-    data object Submit : Action
-    data object Retry : Action
-}
 
 class LessonRepository(
     val lesson: Lesson,
     private val dao: ProgressDao,
     private val clock: Clock = Clock.systemDefaultZone(),
-    private val random: Random = Random.Default,
+    random: Random = Random.Default,
+    private val practice: DailyRepository? = null,
 ) {
-    private val question = lesson.question
-
-    private fun fresh(open: Boolean) = Session(
-        question.id, lesson.version, UUID.randomUUID().toString(),
-        question.choices.indices.shuffled(random), open
-    )
+    private val flow = MissionFlow(lesson, random)
 
     fun resume(): Session {
-        val state = dao.current()
-        if (state == null || state.taskId != question.id || state.courseVersion != lesson.version) {
-            return dao.commit(state, fresh(false), null)
+        val stored = dao.current(lesson.mission.id, lesson.version) ?: return flow.home()
+        if (stored.completedAt != null) return stored
+        if (stored.variantId != lesson.variantId || stored.plays !in 0..lesson.sceneLimit)
+            throw CourseError("${stored.missionId} · variantId/plays")
+        val state = flow.upgrade(stored)
+        lesson.exercise(state.taskId)
+        check(state.taskId in state.steps)
+        for ((id, step) in state.steps) {
+            val data = lesson.exercise(id).content
+            val valid = when (data) {
+                is Question -> step.order.sorted() == data.choices.indices.toList() &&
+                    (step.selected == null || step.selected in step.order) &&
+                    (!step.result || step.selected?.let(data::grade) == step.done)
+                is Correction -> step.order.sorted() == data.choices.indices.toList() &&
+                    (step.fragment == null || step.fragment in data.fragments) &&
+                    (step.selected == null || (step.fragment != null && step.selected in step.order)) &&
+                    (!step.result || (step.fragment != null && step.selected != null &&
+                        data.grade(step.fragment, step.selected) == step.done))
+                is Matching -> step.order.sorted() == data.left.indices.toList() &&
+                    step.rightOrder.sorted() == data.right.indices.toList() &&
+                    step.pairs.all { it.left in step.order && it.right in step.rightOrder &&
+                        (data.keys[it.left] == it.right) == it.correct }
+                is Recall -> step.ratings.size in 0..data.cards.size && step.done == (step.ratings.size == data.cards.size)
+                is Phonetics -> step.ratings.size == if (step.done) 1 else 0
+                is ReplyTiles -> step.order.sorted() == data.tiles.indices.toList() &&
+                    step.sequence.size <= data.pick && step.sequence.distinct() == step.sequence &&
+                    step.sequence.all { it in step.order } &&
+                    (step.insertAt == null || step.insertAt in 0..step.sequence.size) &&
+                    (!step.result || (step.sequence.size == data.pick && data.grade(step.sequence) == step.done))
+                is Writing -> step.checks.keys.all { key -> data.checks.any { it.key == key } } &&
+                    (!step.revealed || (step.draft.isNotBlank() && step.compared)) &&
+                    (!step.done || (step.revealed && data.checks.all { it.key in step.checks }))
+            }
+            if (!valid) throw CourseError("$id · progress")
         }
-        check(state.optionOrder.sorted() == question.choices.indices.toList())
-        check(state.selectedIndex == null || state.selectedIndex in question.choices.indices)
-        check(state.correct == null || state.selectedIndex != null)
-        return state
+        if (state.summary && lesson.exercises.any { state.steps[it.id]?.done != true })
+            throw CourseError("${state.taskId} · summary")
+        return if (stored == state) state else dao.commit(stored, state, null)
     }
 
     fun apply(state: Session, action: Action): Session {
-        if (!state.inExercise && action != Action.Open) return state
-        val next = when (action) {
-            Action.Open -> state.copy(inExercise = true)
-            Action.Back -> state.copy(inExercise = false)
-            Action.Retry -> if (state.correct != null) fresh(true) else return state
-            is Action.Select -> {
-                if (state.correct != null || action.originalIndex !in state.optionOrder) return state
-                state.copy(selectedIndex = action.originalIndex)
+        val now = clock.instant()
+        val next = flow.transition(state, action, now.toEpochMilli())
+        if (state == next) return state
+        val step = next.steps[state.taskId]
+        val attempt = if (state.inExercise && !state.summary && !state.current.result && step?.result == true) {
+            val task = lesson.exercise(state.taskId)
+            val answer = when (val content = task.content) {
+                is Question -> content.choices[checkNotNull(step.selected)]
+                is Correction -> Json.encodeToString(checkNotNull(step.fragment))
+                is ReplyTiles -> Json.encodeToString(step.sequence)
+                is Writing -> step.draft
+                else -> null
             }
-            Action.Submit -> {
-                val index = state.selectedIndex ?: return state
-                if (state.correct != null) return state
-                val correct = question.grade(index)
-                val now = clock.instant()
-                val attempt = Attempt(
-                    state.attemptId, question.id, lesson.version, now.toEpochMilli(),
-                    now.atZone(clock.zone).toLocalDate().toString(), question.grading,
-                    index, question.choices[index], correct, hintUsed = false
-                )
-                return dao.commit(state, state.copy(correct = correct), attempt)
-            }
+            Attempt(step.attemptId, task.id, lesson.version, now.toEpochMilli(),
+                now.atZone(clock.zone).toLocalDate().toString(), task.grading, step.selected, answer,
+                step.done.takeIf { task.grading == "key" }, step.hintUsed, state.runId,
+                state.current.errors > 0, state.revision,
+                if (task.content is Writing) Json.encodeToString(step.checks) else null)
+        } else null
+        return dao.commit(state, next, attempt) {
+            practice?.observe(lesson, state, next, now.atZone(clock.zone).toLocalDate().toEpochDay())
         }
-        return dao.commit(state, next, null)
     }
 }
